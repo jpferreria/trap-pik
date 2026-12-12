@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { CITY_LIST, DEFAULT_CITY, getCitySummary, loadCityById } from '../data/cities';
+import { expandBboxForScope } from './osmParser';
 import { buildRoadGraph } from './roadGraph';
 import { TrafficSimulation } from './simulation';
 
@@ -195,5 +196,17 @@ describe('TrafficSimulation Core Engine (Philippines Starter)', () => {
       .getSnapshot()
       .pedestrians.filter((p) => p.state !== 'struck');
     expect(remainingActive.length).toBe(0);
+  });
+
+  it('expands city bbox and scales officers for 6–10 block expanded scope', () => {
+    const [minLon, minLat, maxLon, maxLat] = DEFAULT_CITY.bbox;
+    const expanded = expandBboxForScope(DEFAULT_CITY.bbox, 1.72);
+    expect(expanded[2] - expanded[0]).toBeCloseTo((maxLon - minLon) * 1.72, 4);
+    expect(expanded[3] - expanded[1]).toBeCloseTo((maxLat - minLat) * 1.72, 4);
+
+    const stdSim = new TrafficSimulation(DEFAULT_CITY, 'standard');
+    const expSim = new TrafficSimulation(DEFAULT_CITY, 'expanded');
+    expect(stdSim.getSnapshot().officers.length).toBe(4);
+    expect(expSim.getSnapshot().officers.length).toBe(6);
   });
 });

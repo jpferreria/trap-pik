@@ -113,7 +113,7 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
       const metersPerWorld = 40075016.686 * Math.cos((centerLat * Math.PI) / 180);
       // MapLibre GL uses a 512px world base tile size
       const computedZoom = Math.log2((targetPxPerMeter * metersPerWorld) / 512);
-      targetZoom = Math.max(15.8, Math.min(17.4, computedZoom));
+      targetZoom = Math.max(15.0, Math.min(17.4, computedZoom));
     }
 
     map.resize();
@@ -142,7 +142,7 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
       style: OSM_RASTER_STYLE,
       center: initialCenter,
       zoom: 16.7,
-      minZoom: 14.5,
+      minZoom: 13.8,
       maxZoom: 19.2,
       pitchWithRotate: false,
       dragRotate: false,

@@ -3,6 +3,7 @@ import type {
   CityDataset,
   CollisionIncident,
   LightColor,
+  MapScope,
   Pedestrian,
   PedestrianKind,
   PoliceOfficer,
@@ -141,6 +142,7 @@ export interface SavedSignalRule {
 export class TrafficSimulation {
   public readonly graph: RoadGraph;
   public readonly city: CityDataset;
+  public readonly scope: MapScope;
 
   private vehicles = new Map<string, Vehicle>();
   private pedestrians = new Map<string, Pedestrian>();
@@ -172,9 +174,10 @@ export class TrafficSimulation {
   // Optional callback when an incident occurs (for DB logging / UI toast)
   public onIncident?: (incident: CollisionIncident) => void;
 
-  constructor(city: CityDataset) {
+  constructor(city: CityDataset, scope: MapScope = 'standard') {
     this.city = city;
-    this.graph = buildRoadGraph(city);
+    this.scope = scope;
+    this.graph = buildRoadGraph(city, scope === 'expanded' ? 28 : 14);
     this.initSignals();
     this.initOfficers();
     this.precomputeRoutes();
@@ -217,8 +220,13 @@ export class TrafficSimulation {
   }
 
   private initOfficers(): void {
-    const names =
+    const baseNames =
       OFFICER_NAMES_BY_COUNTRY[this.city.countryCode] ?? DEFAULT_OFFICER_NAMES;
+    const prefix = baseNames[0]?.split(' ')[0] ?? 'Ofc.';
+    const names =
+      this.scope === 'expanded'
+        ? [...baseNames, `${prefix} Unit 5`, `${prefix} Unit 6`]
+        : baseNames;
     names.forEach((name, idx) => {
       const id = `ofc_${idx + 1}`;
       this.officers.set(id, {
@@ -270,15 +278,18 @@ export class TrafficSimulation {
 
   private seedInitialVehicles(): void {
     // Spawn a lively initial set of vehicles so the city is immediately in motion
-    for (let i = 0; i < 14; i++) {
+    const count = this.scope === 'expanded' ? 24 : 14;
+    for (let i = 0; i < count; i++) {
       this.trySpawnVehicle(true);
     }
   }
 
   private seedInitialPedestrians(): void {
     if (!this.pedestriansEnabled) return;
-    for (let i = 0; i < 10; i++) {
-      this.trySpawnPedestrian(i < 8 ? 'regular' : 'jaywalker');
+    const total = this.scope === 'expanded' ? 18 : 10;
+    const regularCount = this.scope === 'expanded' ? 14 : 8;
+    for (let i = 0; i < total; i++) {
+      this.trySpawnPedestrian(i < regularCount ? 'regular' : 'jaywalker');
     }
   }
 
@@ -687,10 +698,14 @@ export class TrafficSimulation {
   }
 
   private updateSpawning(dt: number): void {
-    const ratePerSec = (this.city.trafficProfile.spawnRatePerMin / 60) * this.spawnDemandMultiplier;
+    const scopeMult = this.scope === 'expanded' ? 1.55 : 1.0;
+    const ratePerSec =
+      (this.city.trafficProfile.spawnRatePerMin / 60) *
+      this.spawnDemandMultiplier *
+      scopeMult;
     this.spawnAccumulator += dt * ratePerSec;
 
-    const maxVehicles = 95;
+    const maxVehicles = this.scope === 'expanded' ? 170 : 95;
     while (this.spawnAccumulator >= 1 && this.vehicles.size < maxVehicles) {
       this.spawnAccumulator -= 1;
       this.trySpawnVehicle(false);
@@ -714,10 +729,12 @@ export class TrafficSimulation {
       spawnRatePerMin: 22,
       jaywalkRatio: 0.2,
     };
-    const ratePerSec = (profile.spawnRatePerMin / 60) * this.spawnDemandMultiplier;
+    const scopeMult = this.scope === 'expanded' ? 1.5 : 1.0;
+    const ratePerSec =
+      (profile.spawnRatePerMin / 60) * this.spawnDemandMultiplier * scopeMult;
     this.pedSpawnAccumulator += dt * ratePerSec;
 
-    const maxPedestrians = 45;
+    const maxPedestrians = this.scope === 'expanded' ? 80 : 45;
     while (this.pedSpawnAccumulator >= 1 && this.pedestrians.size < maxPedestrians) {
       this.pedSpawnAccumulator -= 1;
       const kind: PedestrianKind =

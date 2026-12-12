@@ -5,6 +5,7 @@ export type PedestrianState = 'waiting' | 'crossing' | 'struck';
 export type SignalMode = 'manual' | 'timer' | 'adaptive';
 export type LightColor = 'green' | 'yellow' | 'red';
 export type MapRenderMode = 'vector' | 'osm';
+export type MapScope = 'standard' | 'expanded';
 
 export interface TrafficProfile {
   spawnRatePerMin: number;

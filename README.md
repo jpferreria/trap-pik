@@ -36,6 +36,8 @@ Take command of real 3–5 block city districts, control traffic lights manually
   - **New Zealand** *(**Left-Hand Traffic**)* — Queen St / CBD (Auckland), Te Aro / Courtenay (Wellington), Cathedral Square / CBD (Christchurch)
   - **Spain** *(Right-Hand Traffic)* — Salamanca (Madrid), Eixample / Gràcia (Barcelona), Eixample / Ruzafa (Valencia)
   - **Sweden** *(Right-Hand Traffic)* — Östermalm / Norrmalm (Stockholm), Inom Vallgraven (Gothenburg), Gamla Staden / Triangeln (Malmö)
+- **Dual District Scope Toggle (`3–5 Blk` Default ↔ `6–10 Blk` Expanded)**
+  - Starts in the focused **3–5 block** district by default, with a one-click **6–10 Blk** toggle that fetches and caches the expanded real OpenStreetMap neighborhood (up to 28 signalized intersections, 170 vehicles, 80 walkers, and 6 Traffic Police officers).
 - **Dual Map Modes with Instant Toggle**
   - **Vector SVG Mode**: Crisp OSM-derived roads, lane markings, building footprints, parks, and street labels.
   - **OSM Map Mode**: Live MapLibre OpenStreetMap raster tiles synced 1:1 underneath the SVG simulation overlay.

@@ -41,7 +41,7 @@ function classifyPhaseGroup(endBearing: number): 'A' | 'B' {
   return distToVertical < Math.PI / 4 ? 'A' : 'B';
 }
 
-export function buildRoadGraph(city: CityDataset): RoadGraph {
+export function buildRoadGraph(city: CityDataset, maxSignals = 14): RoadGraph {
   const [centerLon, centerLat] = city.center;
   const nodes = new Map<string, GraphNode>();
   const edges = new Map<string, DirectedEdge>();
@@ -237,8 +237,8 @@ export function buildRoadGraph(city: CityDataset): RoadGraph {
     }
   }
 
-  // Cap signalized intersections to the most significant 14 so the 3-5 block map stays clean & playable
-  if (signalNodeIds.length > 14) {
+  // Cap signalized intersections to keep the map clean & playable (14 for 3-5 blocks, 28 for 6-10 blocks)
+  if (signalNodeIds.length > maxSignals) {
     signalNodeIds.sort((a, b) => {
       const na = nodes.get(a)!;
       const nb = nodes.get(b)!;
@@ -246,14 +246,14 @@ export function buildRoadGraph(city: CityDataset): RoadGraph {
       const scoreB = nb.inEdges.length + nb.outEdges.length;
       return scoreB - scoreA;
     });
-    const keep = new Set(signalNodeIds.slice(0, 14));
+    const keep = new Set(signalNodeIds.slice(0, maxSignals));
     for (const id of signalNodeIds) {
       if (!keep.has(id)) {
         const n = nodes.get(id);
         if (n) n.isSignalized = false;
       }
     }
-    signalNodeIds.length = 14;
+    signalNodeIds.length = maxSignals;
   }
 
   // 4. Generate crosswalks at signalized intersection approaches

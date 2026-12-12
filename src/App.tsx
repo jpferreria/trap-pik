@@ -23,9 +23,11 @@ import {
   loadCityById,
 } from './data/cities';
 import { TrafficSimulation } from './engine/simulation';
+import { fetchExpandedCityDataset } from './engine/osmParser';
 import { db, type IncidentRecord } from './db/database';
 import type {
   MapRenderMode,
+  MapScope,
   SignalMode,
   SimulationSnapshot,
 } from './types/game';
@@ -62,6 +64,8 @@ const COUNTRY_FLAGS: Record<string, string> = {
 
 export function App() {
   const [cityId, setCityId] = useState<string>(DEFAULT_CITY_ID);
+  const [mapScope, setMapScope] = useState<MapScope>('standard');
+  const [isLoadingScope, setIsLoadingScope] = useState<boolean>(false);
   const [mapMode, setMapMode] = useState<MapRenderMode>('vector');
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
   const [simSpeed, setSimSpeed] = useState<number>(1);
@@ -118,23 +122,49 @@ export function App() {
     [showToast]
   );
 
-  // Race-safe city loader & SQLite hydration (guarded by loadSeqRef)
+  // Race-safe city & scope loader + SQLite hydration (guarded by loadSeqRef)
   const loadAndResetCity = useCallback(
-    async (targetCityId: string, rebuildSim: boolean) => {
+    async (targetCityId: string, targetScope: MapScope, rebuildSim: boolean) => {
       const seq = ++loadSeqRef.current;
+      if (targetScope === 'expanded') setIsLoadingScope(true);
 
-      const [label, dataset] = await Promise.all([db.init(), loadCityById(targetCityId)]);
+      let dataset = await loadCityById(targetCityId);
+      const label = await db.init();
       if (seq !== loadSeqRef.current) return;
       setDbLabel(label);
 
+      let effectiveScope: MapScope = targetScope;
+      if (targetScope === 'expanded') {
+        try {
+          dataset = await fetchExpandedCityDataset(dataset);
+        } catch {
+          if (seq !== loadSeqRef.current) return;
+          effectiveScope = 'standard';
+          setMapScope('standard');
+          showToast('Could not fetch 6–10 block OSM area — using 3–5 blocks');
+        }
+      }
+      if (seq !== loadSeqRef.current) return;
+      setIsLoadingScope(false);
+
       let sim = simRef.current;
-      if (rebuildSim || !sim || sim.city.id !== targetCityId) {
-        sim = new TrafficSimulation(dataset);
+      if (
+        rebuildSim ||
+        !sim ||
+        sim.city.id !== targetCityId ||
+        sim.scope !== effectiveScope
+      ) {
+        sim = new TrafficSimulation(dataset, effectiveScope);
         sim.setDemandMultiplier(demandRef.current);
         sim.setPedestriansEnabled(pedEnabledRef.current);
         simRef.current = sim;
         setSelectedNodeId(null);
         setDeployingOfficerId(null);
+        if (effectiveScope === 'expanded') {
+          showToast(
+            `Expanded 6–10 blocks loaded (${sim.graph.signalNodeIds.length} lights, ${sim.getSnapshot().officers.length} officers)`
+          );
+        }
       }
       attachIncidentHandler(sim, targetCityId);
 
@@ -154,17 +184,23 @@ export function App() {
       setRecentIncidents(incidents);
       setSnapshot(sim.getSnapshot());
     },
-    [attachIncidentHandler]
+    [attachIncidentHandler, showToast]
   );
 
   // Hydrate initial starter city once on mount
   useEffect(() => {
-    void loadAndResetCity(DEFAULT_CITY_ID, false);
+    void loadAndResetCity(DEFAULT_CITY_ID, 'standard', false);
   }, [loadAndResetCity]);
 
   const handleCityChange = (nextCityId: string) => {
     setCityId(nextCityId);
-    void loadAndResetCity(nextCityId, true);
+    void loadAndResetCity(nextCityId, mapScope, true);
+  };
+
+  const handleScopeChange = (nextScope: MapScope) => {
+    if (nextScope === mapScope || isLoadingScope) return;
+    setMapScope(nextScope);
+    void loadAndResetCity(cityId, nextScope, true);
   };
 
   // Main 60 FPS animation loop
@@ -393,6 +429,39 @@ export function App() {
 
           {/* Center: Map Layer Toggle & Playback Controls */}
           <div className="pointer-events-auto flex items-center gap-2 bg-slate-900/92 backdrop-blur-md border border-slate-700/80 rounded-xl px-2.5 py-1.5 shadow-xl">
+            {/* District Scope Toggle: 3–5 Blocks (default) vs 6–10 Blocks (expanded) */}
+            <div
+              className="flex items-center bg-slate-950/80 p-0.5 rounded-lg border border-slate-800"
+              title="Switch between default 3–5 block district and expanded 6–10 block district"
+            >
+              <button
+                type="button"
+                disabled={isLoadingScope}
+                onClick={() => handleScopeChange('standard')}
+                className={`px-2 py-1 rounded-md text-[11px] font-semibold transition ${
+                  mapScope === 'standard'
+                    ? 'bg-sky-500 text-slate-950 shadow'
+                    : 'text-slate-300 hover:text-white'
+                }`}
+              >
+                3–5 Blk
+              </button>
+              <button
+                type="button"
+                disabled={isLoadingScope}
+                onClick={() => handleScopeChange('expanded')}
+                className={`px-2 py-1 rounded-md text-[11px] font-semibold transition ${
+                  mapScope === 'expanded'
+                    ? 'bg-violet-500 text-white shadow'
+                    : 'text-slate-300 hover:text-white'
+                }`}
+              >
+                {isLoadingScope ? 'Loading…' : '6–10 Blk'}
+              </button>
+            </div>
+
+            <div className="w-px h-5 bg-slate-700" />
+
             {/* Vector SVG vs OSM Tile Overlay Toggle */}
             <div className="flex items-center bg-slate-950/80 p-0.5 rounded-lg border border-slate-800">
               <button
@@ -500,7 +569,7 @@ export function App() {
 
             <button
               type="button"
-              onClick={() => void loadAndResetCity(cityId, true)}
+              onClick={() => void loadAndResetCity(cityId, mapScope, true)}
               className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition"
               title="Reset district simulation"
             >
