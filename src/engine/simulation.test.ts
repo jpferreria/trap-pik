@@ -1,12 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { CITIES, getCityById } from '../data/cities';
+import { CITY_LIST, DEFAULT_CITY, getCitySummary, loadCityById } from '../data/cities';
 import { buildRoadGraph } from './roadGraph';
 import { TrafficSimulation } from './simulation';
 
 describe('OSM Road Graphs (All 25 Countries, 75 Cities)', () => {
-  it('builds valid road graphs with signals and portals for all 75 cities (3 per country)', () => {
-    expect(CITIES.length).toBe(75);
-    for (const city of CITIES) {
+  it('builds valid road graphs with signals and portals for all 75 lazy-loaded cities (3 per country)', async () => {
+    expect(CITY_LIST.length).toBe(75);
+    for (const meta of CITY_LIST) {
+      const city = await loadCityById(meta.id);
       const graph = buildRoadGraph(city);
       expect(graph.nodes.size).toBeGreaterThan(8);
       expect(graph.edges.size).toBeGreaterThan(8);
@@ -16,37 +17,37 @@ describe('OSM Road Graphs (All 25 Countries, 75 Cities)', () => {
   });
 
   it('sets left-hand drive for IN, UK, SG, JM, JP, ID, ZA, AU, ZW, NZ and right-hand drive for the rest', () => {
-    expect(getCityById('ph-bgc').drivingSide).toBe('right');
-    expect(getCityById('in-indiranagar').drivingSide).toBe('left');
-    expect(getCityById('us-manhattan').drivingSide).toBe('right');
-    expect(getCityById('cn-shanghai').drivingSide).toBe('right');
-    expect(getCityById('ru-moscow').drivingSide).toBe('right');
-    expect(getCityById('uk-soho').drivingSide).toBe('left');
-    expect(getCityById('sg-cbd').drivingSide).toBe('left');
-    expect(getCityById('jm-kingston').drivingSide).toBe('left');
-    expect(getCityById('jp-ginza').drivingSide).toBe('left');
-    expect(getCityById('kr-gangnam').drivingSide).toBe('right');
-    expect(getCityById('id-jakarta').drivingSide).toBe('left');
-    expect(getCityById('mx-cdmx').drivingSide).toBe('right');
-    expect(getCityById('fr-paris').drivingSide).toBe('right');
-    expect(getCityById('de-berlin').drivingSide).toBe('right');
-    expect(getCityById('za-capetown').drivingSide).toBe('left');
-    expect(getCityById('au-sydney').drivingSide).toBe('left');
-    expect(getCityById('zw-harare').drivingSide).toBe('left');
-    expect(getCityById('cl-santiago').drivingSide).toBe('right');
-    expect(getCityById('br-saopaulo').drivingSide).toBe('right');
-    expect(getCityById('co-bogota').drivingSide).toBe('right');
-    expect(getCityById('td-ndjamena').drivingSide).toBe('right');
-    expect(getCityById('ml-bamako').drivingSide).toBe('right');
-    expect(getCityById('nz-auckland').drivingSide).toBe('left');
-    expect(getCityById('es-madrid').drivingSide).toBe('right');
-    expect(getCityById('se-stockholm').drivingSide).toBe('right');
+    expect(getCitySummary('ph-bgc').drivingSide).toBe('right');
+    expect(getCitySummary('in-indiranagar').drivingSide).toBe('left');
+    expect(getCitySummary('us-manhattan').drivingSide).toBe('right');
+    expect(getCitySummary('cn-shanghai').drivingSide).toBe('right');
+    expect(getCitySummary('ru-moscow').drivingSide).toBe('right');
+    expect(getCitySummary('uk-soho').drivingSide).toBe('left');
+    expect(getCitySummary('sg-cbd').drivingSide).toBe('left');
+    expect(getCitySummary('jm-kingston').drivingSide).toBe('left');
+    expect(getCitySummary('jp-ginza').drivingSide).toBe('left');
+    expect(getCitySummary('kr-gangnam').drivingSide).toBe('right');
+    expect(getCitySummary('id-jakarta').drivingSide).toBe('left');
+    expect(getCitySummary('mx-cdmx').drivingSide).toBe('right');
+    expect(getCitySummary('fr-paris').drivingSide).toBe('right');
+    expect(getCitySummary('de-berlin').drivingSide).toBe('right');
+    expect(getCitySummary('za-capetown').drivingSide).toBe('left');
+    expect(getCitySummary('au-sydney').drivingSide).toBe('left');
+    expect(getCitySummary('zw-harare').drivingSide).toBe('left');
+    expect(getCitySummary('cl-santiago').drivingSide).toBe('right');
+    expect(getCitySummary('br-saopaulo').drivingSide).toBe('right');
+    expect(getCitySummary('co-bogota').drivingSide).toBe('right');
+    expect(getCitySummary('td-ndjamena').drivingSide).toBe('right');
+    expect(getCitySummary('ml-bamako').drivingSide).toBe('right');
+    expect(getCitySummary('nz-auckland').drivingSide).toBe('left');
+    expect(getCitySummary('es-madrid').drivingSide).toBe('right');
+    expect(getCitySummary('se-stockholm').drivingSide).toBe('right');
   });
 });
 
 describe('TrafficSimulation Core Engine (Philippines Starter)', () => {
   it('spawns independent vehicles and advances traffic flow', () => {
-    const sim = new TrafficSimulation(getCityById('ph-bgc'));
+    const sim = new TrafficSimulation(DEFAULT_CITY);
     const initialSnap = sim.getSnapshot();
     expect(initialSnap.vehicles.length).toBeGreaterThan(0);
 
@@ -60,7 +61,7 @@ describe('TrafficSimulation Core Engine (Philippines Starter)', () => {
   });
 
   it('allows conflicting green manual overrides and flags isConflicting', () => {
-    const sim = new TrafficSimulation(getCityById('ph-bgc'));
+    const sim = new TrafficSimulation(DEFAULT_CITY);
     const firstSignalId = sim.graph.signalNodeIds[0];
     sim.setManualPhases(firstSignalId, 'green', 'green');
 
@@ -72,7 +73,7 @@ describe('TrafficSimulation Core Engine (Philippines Starter)', () => {
   });
 
   it('supports deploying and recalling traffic police officers', () => {
-    const sim = new TrafficSimulation(getCityById('ph-bgc'));
+    const sim = new TrafficSimulation(DEFAULT_CITY);
     const firstSignalId = sim.graph.signalNodeIds[0];
     const officerId = sim.getSnapshot().officers[0].id;
 
@@ -91,7 +92,7 @@ describe('TrafficSimulation Core Engine (Philippines Starter)', () => {
   });
 
   it('independently auto-deploys and recalls multiple officers to distinct intersections', () => {
-    const sim = new TrafficSimulation(getCityById('ph-bgc'));
+    const sim = new TrafficSimulation(DEFAULT_CITY);
     const [o1, o2, o3] = sim.getSnapshot().officers;
 
     const r1 = sim.autoDeployOfficer(o1.id);
@@ -108,7 +109,6 @@ describe('TrafficSimulation Core Engine (Philippines Starter)', () => {
     );
     expect(new Set(assignedNodes).size).toBe(3);
 
-    // Recalling o2 leaves o1 and o3 deployed
     sim.recallOfficer(o2.id);
     const afterRecall = sim.getSnapshot();
     expect(afterRecall.officers.find((o) => o.id === o1.id)?.assignedNodeId).not.toBeNull();
@@ -116,46 +116,84 @@ describe('TrafficSimulation Core Engine (Philippines Starter)', () => {
     expect(afterRecall.officers.find((o) => o.id === o3.id)?.assignedNodeId).not.toBeNull();
   });
 
-  it('assigns country-specific traffic police names for each city', () => {
-    expect(new TrafficSimulation(getCityById('ph-bgc')).getSnapshot().officers[0].name).toBe('Ofc. Reyes');
-    expect(new TrafficSimulation(getCityById('in-indiranagar')).getSnapshot().officers[0].name).toBe('Ofc. Sharma');
-    expect(new TrafficSimulation(getCityById('us-manhattan')).getSnapshot().officers[0].name).toBe('Ofc. Miller');
-    expect(new TrafficSimulation(getCityById('cn-shanghai')).getSnapshot().officers[0].name).toBe('Ofc. Wang');
-    expect(new TrafficSimulation(getCityById('ru-moscow')).getSnapshot().officers[0].name).toBe('Ofc. Ivanov');
-    expect(new TrafficSimulation(getCityById('uk-soho')).getSnapshot().officers[0].name).toBe('PC Smith');
-    expect(new TrafficSimulation(getCityById('sg-cbd')).getSnapshot().officers[0].name).toBe('Ofc. Tan');
-    expect(new TrafficSimulation(getCityById('jm-kingston')).getSnapshot().officers[0].name).toBe('Cst. Brown');
-    expect(new TrafficSimulation(getCityById('jp-ginza')).getSnapshot().officers[0].name).toBe('Ofc. Sato');
-    expect(new TrafficSimulation(getCityById('kr-gangnam')).getSnapshot().officers[0].name).toBe('Ofc. Kim');
-    expect(new TrafficSimulation(getCityById('id-jakarta')).getSnapshot().officers[0].name).toBe('Ofc. Pratama');
-    expect(new TrafficSimulation(getCityById('mx-cdmx')).getSnapshot().officers[0].name).toBe('Ofc. Hernandez');
-    expect(new TrafficSimulation(getCityById('fr-paris')).getSnapshot().officers[0].name).toBe('Ofc. Martin');
-    expect(new TrafficSimulation(getCityById('de-berlin')).getSnapshot().officers[0].name).toBe('Ofc. Müller');
-    expect(new TrafficSimulation(getCityById('za-capetown')).getSnapshot().officers[0].name).toBe('Ofc. Dlamini');
-    expect(new TrafficSimulation(getCityById('au-sydney')).getSnapshot().officers[0].name).toBe('Ofc. Wilson');
-    expect(new TrafficSimulation(getCityById('zw-harare')).getSnapshot().officers[0].name).toBe('Cst. Moyo');
-    expect(new TrafficSimulation(getCityById('cl-santiago')).getSnapshot().officers[0].name).toBe('Ofc. González');
-    expect(new TrafficSimulation(getCityById('br-saopaulo')).getSnapshot().officers[0].name).toBe('Ofc. Silva');
-    expect(new TrafficSimulation(getCityById('co-bogota')).getSnapshot().officers[0].name).toBe('Ofc. Rodríguez');
-    expect(new TrafficSimulation(getCityById('td-ndjamena')).getSnapshot().officers[0].name).toBe('Ofc. Mahamat');
-    expect(new TrafficSimulation(getCityById('ml-bamako')).getSnapshot().officers[0].name).toBe('Ofc. Traoré');
-    expect(new TrafficSimulation(getCityById('nz-auckland')).getSnapshot().officers[0].name).toBe('Cst. Smith');
-    expect(new TrafficSimulation(getCityById('es-madrid')).getSnapshot().officers[0].name).toBe('Ofc. García');
-    expect(new TrafficSimulation(getCityById('se-stockholm')).getSnapshot().officers[0].name).toBe('Ofc. Andersson');
+  it('assigns country-specific traffic police names for each city', async () => {
+    const checks: [string, string][] = [
+      ['ph-bgc', 'Ofc. Reyes'],
+      ['in-indiranagar', 'Ofc. Sharma'],
+      ['us-manhattan', 'Ofc. Miller'],
+      ['cn-shanghai', 'Ofc. Wang'],
+      ['ru-moscow', 'Ofc. Ivanov'],
+      ['uk-soho', 'PC Smith'],
+      ['sg-cbd', 'Ofc. Tan'],
+      ['jm-kingston', 'Cst. Brown'],
+      ['jp-ginza', 'Ofc. Sato'],
+      ['kr-gangnam', 'Ofc. Kim'],
+      ['id-jakarta', 'Ofc. Pratama'],
+      ['mx-cdmx', 'Ofc. Hernandez'],
+      ['fr-paris', 'Ofc. Martin'],
+      ['de-berlin', 'Ofc. Müller'],
+      ['za-capetown', 'Ofc. Dlamini'],
+      ['au-sydney', 'Ofc. Wilson'],
+      ['zw-harare', 'Cst. Moyo'],
+      ['cl-santiago', 'Ofc. González'],
+      ['br-saopaulo', 'Ofc. Silva'],
+      ['co-bogota', 'Ofc. Rodríguez'],
+      ['td-ndjamena', 'Ofc. Mahamat'],
+      ['ml-bamako', 'Ofc. Traoré'],
+      ['nz-auckland', 'Cst. Smith'],
+      ['es-madrid', 'Ofc. García'],
+      ['se-stockholm', 'Ofc. Andersson'],
+    ];
+    for (const [id, expected] of checks) {
+      const city = await loadCityById(id);
+      expect(new TrafficSimulation(city).getSnapshot().officers[0].name).toBe(expected);
+    }
   });
 
   it('exports and imports signal rules for SQLite persistence', () => {
-    const sim = new TrafficSimulation(getCityById('ph-bgc'));
+    const sim = new TrafficSimulation(DEFAULT_CITY);
     const nodeId = sim.graph.signalNodeIds[0];
     sim.setSignalMode(nodeId, 'adaptive');
     sim.updateAdaptiveConfig(nodeId, { queueThreshold: 7 });
 
     const exported = sim.exportSignalRules();
-    const sim2 = new TrafficSimulation(getCityById('ph-bgc'));
+    const sim2 = new TrafficSimulation(DEFAULT_CITY);
     sim2.importSignalRules(exported);
 
     const restored = sim2.getSnapshot().signals.find((s) => s.nodeId === nodeId);
     expect(restored?.mode).toBe('adaptive');
     expect(restored?.adaptiveConfig.queueThreshold).toBe(7);
+  });
+
+  it('generates crosswalks and lets regular pedestrians cross on All-Red scramble', () => {
+    const sim = new TrafficSimulation(DEFAULT_CITY);
+    expect(sim.graph.crosswalks.length).toBeGreaterThan(0);
+
+    const ped = sim.trySpawnPedestrian('regular');
+    expect(ped).not.toBeNull();
+    expect(ped!.nodeId).not.toBeNull();
+
+    sim.setManualPhases(ped!.nodeId!, 'red', 'red');
+    sim.step(0.2);
+
+    const updated = sim.getSnapshot().pedestrians.find((p) => p.id === ped!.id);
+    expect(updated?.state).toBe('crossing');
+  });
+
+  it('spawns mid-block jaywalkers and supports toggling pedestrians off', () => {
+    const sim = new TrafficSimulation(DEFAULT_CITY);
+    const jw = sim.trySpawnPedestrian('jaywalker');
+    expect(jw).not.toBeNull();
+    expect(jw!.kind).toBe('jaywalker');
+
+    for (let i = 0; i < 25; i++) sim.step(0.05);
+    const active = sim.getSnapshot().pedestrians.find((p) => p.id === jw!.id);
+    expect(active === undefined || active.state === 'crossing' || active.state === 'struck').toBe(true);
+
+    sim.setPedestriansEnabled(false);
+    const remainingActive = sim
+      .getSnapshot()
+      .pedestrians.filter((p) => p.state !== 'struck');
+    expect(remainingActive.length).toBe(0);
   });
 });

@@ -79,6 +79,7 @@ function isTauriDesktop(): boolean {
 
 /**
  * Native desktop SQLite adapter powered by Tauri v2 + bundled `rusqlite`.
+ * Uses fixed, typed Tauri IPC commands (no arbitrary SQL strings sent over IPC).
  * Stores data natively on disk in `trap-pik.db` inside the OS app data directory
  * on both macOS and Windows.
  */
@@ -104,60 +105,35 @@ class TauriSqliteAdapter implements StorageAdapter {
     return this.engineLabel;
   }
 
-  private async execSql(sql: string, params: unknown[] = []): Promise<void> {
+  private async callCmd<T>(cmd: string, args?: Record<string, unknown>): Promise<T> {
     if (!this.invokeFn) await this.init();
-    await this.invokeFn!('db_execute', { sql, params });
-  }
-
-  private async querySql<T>(sql: string, params: unknown[] = []): Promise<T[]> {
-    if (!this.invokeFn) await this.init();
-    return await this.invokeFn!<T[]>('db_query', { sql, params });
+    return await this.invokeFn!<T>(cmd, args);
   }
 
   public async saveSignalRules(cityId: string, rules: SavedSignalRule[]): Promise<void> {
-    const now = new Date().toISOString();
-    await this.execSql(
-      `INSERT OR REPLACE INTO intersection_rules (city_id, rules_json, updated_at) VALUES (?1, ?2, ?3)`,
-      [cityId, JSON.stringify(rules), now]
-    );
+    await this.callCmd<void>('save_signal_rules', {
+      cityId,
+      rulesJson: JSON.stringify(rules),
+      updatedAt: new Date().toISOString(),
+    });
   }
 
   public async loadSignalRules(cityId: string): Promise<SavedSignalRule[] | null> {
-    const rows = await this.querySql<{ rules_json: string }>(
-      `SELECT rules_json FROM intersection_rules WHERE city_id = ?1`,
-      [cityId]
-    );
-    if (rows.length > 0) {
-      return JSON.parse(rows[0].rules_json) as SavedSignalRule[];
-    }
-    return null;
+    const raw = await this.callCmd<string | null>('load_signal_rules', { cityId });
+    return raw ? (JSON.parse(raw) as SavedSignalRule[]) : null;
   }
 
   public async saveCityScore(cityId: string, score: number, exited: number): Promise<void> {
-    const now = new Date().toISOString();
-    const existing = (await this.getCityScores()).find((s) => s.cityId === cityId);
-    const bestScore = Math.max(score, existing?.bestScore ?? 0);
-    const bestExited = Math.max(exited, existing?.bestExited ?? 0);
-
-    await this.execSql(
-      `INSERT OR REPLACE INTO city_scores (city_id, best_score, best_exited, updated_at) VALUES (?1, ?2, ?3, ?4)`,
-      [cityId, bestScore, bestExited, now]
-    );
+    await this.callCmd<void>('save_city_score', {
+      cityId,
+      score: Math.round(score),
+      exited: Math.round(exited),
+      updatedAt: new Date().toISOString(),
+    });
   }
 
   public async getCityScores(): Promise<CityScoreRecord[]> {
-    const rows = await this.querySql<{
-      city_id: string;
-      best_score: number;
-      best_exited: number;
-      updated_at: string;
-    }>(`SELECT city_id, best_score, best_exited, updated_at FROM city_scores`);
-    return rows.map((r) => ({
-      cityId: r.city_id,
-      bestScore: r.best_score,
-      bestExited: r.best_exited,
-      updatedAt: r.updated_at,
-    }));
+    return await this.callCmd<CityScoreRecord[]>('get_city_scores');
   }
 
   public async logIncident(
@@ -166,32 +142,20 @@ class TauriSqliteAdapter implements StorageAdapter {
     simTimeSec: number,
     cause: string
   ): Promise<void> {
-    const now = new Date().toISOString();
-    const uid = `${cityId}_${id}_${Date.now()}`;
-    await this.execSql(
-      `INSERT OR REPLACE INTO incident_log (id, city_id, sim_time_sec, cause, created_at) VALUES (?1, ?2, ?3, ?4, ?5)`,
-      [uid, cityId, simTimeSec, cause, now]
-    );
+    await this.callCmd<void>('log_incident', {
+      id: `${cityId}_${id}_${Date.now()}`,
+      cityId,
+      simTimeSec,
+      cause,
+      createdAt: new Date().toISOString(),
+    });
   }
 
   public async getRecentIncidents(cityId: string, limit = 8): Promise<IncidentRecord[]> {
-    const rows = await this.querySql<{
-      id: string;
-      city_id: string;
-      sim_time_sec: number;
-      cause: string;
-      created_at: string;
-    }>(
-      `SELECT id, city_id, sim_time_sec, cause, created_at FROM incident_log WHERE city_id = ?1 ORDER BY created_at DESC LIMIT ?2`,
-      [cityId, limit]
-    );
-    return rows.map((r) => ({
-      id: r.id,
-      cityId: r.city_id,
-      simTimeSec: r.sim_time_sec,
-      cause: r.cause,
-      createdAt: r.created_at,
-    }));
+    return await this.callCmd<IncidentRecord[]>('get_recent_incidents', {
+      cityId,
+      limit,
+    });
   }
 }
 

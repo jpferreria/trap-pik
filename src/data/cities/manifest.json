@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ph-bgc",
+    "name": "Bonifacio Global City",
+    "city": "Taguig, Metro Manila",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "drivingSide": "right"
+  },
+  {
+    "id": "ph-makati",
+    "name": "Makati CBD (Salcedo)",
+    "city": "Makati, Metro Manila",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "drivingSide": "right"
+  },
+  {
+    "id": "ph-cebu",
+    "name": "Cebu IT Park",
+    "city": "Cebu City",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "drivingSide": "right"
+  },
+  {
+    "id": "in-indiranagar",
+    "name": "Indiranagar 100ft Rd",
+    "city": "Bengaluru",
+    "country": "India",
+    "countryCode": "IN",
+    "drivingSide": "left"
+  },
+  {
+    "id": "in-mumbai",
+    "name": "Bandra West",
+    "city": "Mumbai",
+    "country": "India",
+    "countryCode": "IN",
+    "drivingSide": "left"
+  },
+  {
+    "id": "in-delhi",
+    "name": "Karol Bagh",
+    "city": "New Delhi",
+    "country": "India",
+    "countryCode": "IN",
+    "drivingSide": "left"
+  },
+  {
+    "id": "us-manhattan",
+    "name": "Midtown Manhattan",
+    "city": "New York City",
+    "country": "USA",
+    "countryCode": "US",
+    "drivingSide": "right"
+  },
+  {
+    "id": "us-chicago",
+    "name": "The Loop",
+    "city": "Chicago",
+    "country": "USA",
+    "countryCode": "US",
+    "drivingSide": "right"
+  },
+  {
+    "id": "us-sf",
+    "name": "Financial District",
+    "city": "San Francisco",
+    "country": "USA",
+    "countryCode": "US",
+    "drivingSide": "right"
+  },
+  {
+    "id": "cn-shanghai",
+    "name": "Jing'an District",
+    "city": "Shanghai",
+    "country": "China",
+    "countryCode": "CN",
+    "drivingSide": "right"
+  },
+  {
+    "id": "cn-beijing",
+    "name": "Sanlitun / Chaoyang",
+    "city": "Beijing",
+    "country": "China",
+    "countryCode": "CN",
+    "drivingSide": "right"
+  },
+  {
+    "id": "cn-shenzhen",
+    "name": "Futian CBD",
+    "city": "Shenzhen",
+    "country": "China",
+    "countryCode": "CN",
+    "drivingSide": "right"
+  },
+  {
+    "id": "ru-moscow",
+    "name": "Patriarch's District",
+    "city": "Moscow",
+    "country": "Russia",
+    "countryCode": "RU",
+    "drivingSide": "right"
+  },
+  {
+    "id": "ru-spb",
+    "name": "Nevsky / Liteyny",
+    "city": "Saint Petersburg",
+    "country": "Russia",
+    "countryCode": "RU",
+    "drivingSide": "right"
+  },
+  {
+    "id": "ru-kazan",
+    "name": "Vakhitovsky Center",
+    "city": "Kazan",
+    "country": "Russia",
+    "countryCode": "RU",
+    "drivingSide": "right"
+  },
+  {
+    "id": "uk-soho",
+    "name": "Soho & Broadwick",
+    "city": "London",
+    "country": "UK",
+    "countryCode": "GB",
+    "drivingSide": "left"
+  },
+  {
+    "id": "uk-manchester",
+    "name": "Northern Quarter",
+    "city": "Manchester",
+    "country": "UK",
+    "countryCode": "GB",
+    "drivingSide": "left"
+  },
+  {
+    "id": "uk-edinburgh",
+    "name": "New Town (George St)",
+    "city": "Edinburgh",
+    "country": "UK",
+    "countryCode": "GB",
+    "drivingSide": "left"
+  },
+  {
+    "id": "sg-cbd",
+    "name": "Tanjong Pagar / CBD",
+    "city": "Singapore",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "drivingSide": "left"
+  },
+  {
+    "id": "sg-bugis",
+    "name": "Bugis / Kampong Glam",
+    "city": "Singapore",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "drivingSide": "left"
+  },
+  {
+    "id": "sg-orchard",
+    "name": "Orchard / Somerset",
+    "city": "Singapore",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "drivingSide": "left"
+  },
+  {
+    "id": "jm-kingston",
+    "name": "Downtown (King St)",
+    "city": "Kingston",
+    "country": "Jamaica",
+    "countryCode": "JM",
+    "drivingSide": "left"
+  },
+  {
+    "id": "jm-newkingston",
+    "name": "New Kingston (Knutsford)",
+    "city": "Kingston",
+    "country": "Jamaica",
+    "countryCode": "JM",
+    "drivingSide": "left"
+  },
+  {
+    "id": "jm-mobay",
+    "name": "Sam Sharpe Square",
+    "city": "Montego Bay",
+    "country": "Jamaica",
+    "countryCode": "JM",
+    "drivingSide": "left"
+  },
+  {
+    "id": "jp-ginza",
+    "name": "Ginza (Chuo-dori)",
+    "city": "Tokyo",
+    "country": "Japan",
+    "countryCode": "JP",
+    "drivingSide": "left"
+  },
+  {
+    "id": "jp-osaka",
+    "name": "Shinsaibashi / Namba",
+    "city": "Osaka",
+    "country": "Japan",
+    "countryCode": "JP",
+    "drivingSide": "left"
+  },
+  {
+    "id": "jp-kyoto",
+    "name": "Shijo-Karasuma",
+    "city": "Kyoto",
+    "country": "Japan",
+    "countryCode": "JP",
+    "drivingSide": "left"
+  },
+  {
+    "id": "kr-gangnam",
+    "name": "Gangnam / Teheran-ro",
+    "city": "Seoul",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "drivingSide": "right"
+  },
+  {
+    "id": "kr-myeongdong",
+    "name": "Euljiro / Myeongdong",
+    "city": "Seoul",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "drivingSide": "right"
+  },
+  {
+    "id": "kr-busan",
+    "name": "Seomyeon Center",
+    "city": "Busan",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "drivingSide": "right"
+  },
+  {
+    "id": "id-jakarta",
+    "name": "SCBD / Sudirman",
+    "city": "Jakarta",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "drivingSide": "left"
+  },
+  {
+    "id": "id-bandung",
+    "name": "Braga / Asia Afrika",
+    "city": "Bandung",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "drivingSide": "left"
+  },
+  {
+    "id": "id-surabaya",
+    "name": "Tunjungan Center",
+    "city": "Surabaya",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "drivingSide": "left"
+  },
+  {
+    "id": "mx-cdmx",
+    "name": "Roma Norte",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "drivingSide": "right"
+  },
+  {
+    "id": "mx-gdl",
+    "name": "Centro Historico",
+    "city": "Guadalajara",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "drivingSide": "right"
+  },
+  {
+    "id": "mx-mty",
+    "name": "Centro / Barrio Antiguo",
+    "city": "Monterrey",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "drivingSide": "right"
+  },
+  {
+    "id": "fr-paris",
+    "name": "Opéra / Saint-Honoré",
+    "city": "Paris",
+    "country": "France",
+    "countryCode": "FR",
+    "drivingSide": "right"
+  },
+  {
+    "id": "fr-lyon",
+    "name": "Presqu'île / Bellecour",
+    "city": "Lyon",
+    "country": "France",
+    "countryCode": "FR",
+    "drivingSide": "right"
+  },
+  {
+    "id": "fr-marseille",
+    "name": "Vieux-Port / Castellane",
+    "city": "Marseille",
+    "country": "France",
+    "countryCode": "FR",
+    "drivingSide": "right"
+  },
+  {
+    "id": "de-berlin",
+    "name": "Mitte / Friedrichstraße",
+    "city": "Berlin",
+    "country": "Germany",
+    "countryCode": "DE",
+    "drivingSide": "right"
+  },
+  {
+    "id": "de-munich",
+    "name": "Maxvorstadt",
+    "city": "Munich",
+    "country": "Germany",
+    "countryCode": "DE",
+    "drivingSide": "right"
+  },
+  {
+    "id": "de-hamburg",
+    "name": "Neustadt / Altstadt",
+    "city": "Hamburg",
+    "country": "Germany",
+    "countryCode": "DE",
+    "drivingSide": "right"
+  },
+  {
+    "id": "za-capetown",
+    "name": "City Bowl (Long St)",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "drivingSide": "left"
+  },
+  {
+    "id": "za-joburg",
+    "name": "Sandton CBD",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "drivingSide": "left"
+  },
+  {
+    "id": "za-durban",
+    "name": "Durban Central",
+    "city": "Durban",
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "drivingSide": "left"
+  },
+  {
+    "id": "au-sydney",
+    "name": "Sydney CBD (George St)",
+    "city": "Sydney",
+    "country": "Australia",
+    "countryCode": "AU",
+    "drivingSide": "left"
+  },
+  {
+    "id": "au-melbourne",
+    "name": "Hoddle Grid (Collins St)",
+    "city": "Melbourne",
+    "country": "Australia",
+    "countryCode": "AU",
+    "drivingSide": "left"
+  },
+  {
+    "id": "au-brisbane",
+    "name": "Brisbane CBD (Queen St)",
+    "city": "Brisbane",
+    "country": "Australia",
+    "countryCode": "AU",
+    "drivingSide": "left"
+  },
+  {
+    "id": "zw-harare",
+    "name": "Harare CBD (Samora Machel)",
+    "city": "Harare",
+    "country": "Zimbabwe",
+    "countryCode": "ZW",
+    "drivingSide": "left"
+  },
+  {
+    "id": "zw-bulawayo",
+    "name": "Bulawayo CBD (Fife St)",
+    "city": "Bulawayo",
+    "country": "Zimbabwe",
+    "countryCode": "ZW",
+    "drivingSide": "left"
+  },
+  {
+    "id": "zw-mutare",
+    "name": "Mutare CBD (Chitepo St)",
+    "city": "Mutare",
+    "country": "Zimbabwe",
+    "countryCode": "ZW",
+    "drivingSide": "left"
+  },
+  {
+    "id": "cl-santiago",
+    "name": "Santiago Centro",
+    "city": "Santiago",
+    "country": "Chile",
+    "countryCode": "CL",
+    "drivingSide": "right"
+  },
+  {
+    "id": "cl-valparaiso",
+    "name": "El Almendral",
+    "city": "Valparaíso",
+    "country": "Chile",
+    "countryCode": "CL",
+    "drivingSide": "right"
+  },
+  {
+    "id": "cl-concepcion",
+    "name": "Plaza Independencia",
+    "city": "Concepción",
+    "country": "Chile",
+    "countryCode": "CL",
+    "drivingSide": "right"
+  },
+  {
+    "id": "br-saopaulo",
+    "name": "Avenida Paulista",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "drivingSide": "right"
+  },
+  {
+    "id": "br-rio",
+    "name": "Copacabana",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "drivingSide": "right"
+  },
+  {
+    "id": "br-bh",
+    "name": "Savassi / Funcionários",
+    "city": "Belo Horizonte",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "drivingSide": "right"
+  },
+  {
+    "id": "co-bogota",
+    "name": "Chapinero / Zona T",
+    "city": "Bogotá",
+    "country": "Colombia",
+    "countryCode": "CO",
+    "drivingSide": "right"
+  },
+  {
+    "id": "co-medellin",
+    "name": "Laureles / Estadio",
+    "city": "Medellín",
+    "country": "Colombia",
+    "countryCode": "CO",
+    "drivingSide": "right"
+  },
+  {
+    "id": "co-cartagena",
+    "name": "Centro Histórico",
+    "city": "Cartagena",
+    "country": "Colombia",
+    "countryCode": "CO",
+    "drivingSide": "right"
+  },
+  {
+    "id": "td-ndjamena",
+    "name": "Avenue Charles de Gaulle",
+    "city": "N'Djamena",
+    "country": "Chad",
+    "countryCode": "TD",
+    "drivingSide": "right"
+  },
+  {
+    "id": "td-moundou",
+    "name": "Moundou Centre",
+    "city": "Moundou",
+    "country": "Chad",
+    "countryCode": "TD",
+    "drivingSide": "right"
+  },
+  {
+    "id": "td-sarh",
+    "name": "Sarh Centre",
+    "city": "Sarh",
+    "country": "Chad",
+    "countryCode": "TD",
+    "drivingSide": "right"
+  },
+  {
+    "id": "ml-bamako",
+    "name": "Commune III / Centre",
+    "city": "Bamako",
+    "country": "Mali",
+    "countryCode": "ML",
+    "drivingSide": "right"
+  },
+  {
+    "id": "ml-sikasso",
+    "name": "Sikasso Centre",
+    "city": "Sikasso",
+    "country": "Mali",
+    "countryCode": "ML",
+    "drivingSide": "right"
+  },
+  {
+    "id": "ml-segou",
+    "name": "Ségou Centre",
+    "city": "Ségou",
+    "country": "Mali",
+    "countryCode": "ML",
+    "drivingSide": "right"
+  },
+  {
+    "id": "nz-auckland",
+    "name": "Queen St / CBD",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "drivingSide": "left"
+  },
+  {
+    "id": "nz-wellington",
+    "name": "Te Aro / Courtenay",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "drivingSide": "left"
+  },
+  {
+    "id": "nz-christchurch",
+    "name": "Cathedral Square / CBD",
+    "city": "Christchurch",
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "drivingSide": "left"
+  },
+  {
+    "id": "es-madrid",
+    "name": "Salamanca",
+    "city": "Madrid",
+    "country": "Spain",
+    "countryCode": "ES",
+    "drivingSide": "right"
+  },
+  {
+    "id": "es-barcelona",
+    "name": "Eixample (Gràcia)",
+    "city": "Barcelona",
+    "country": "Spain",
+    "countryCode": "ES",
+    "drivingSide": "right"
+  },
+  {
+    "id": "es-valencia",
+    "name": "Eixample / Ruzafa",
+    "city": "Valencia",
+    "country": "Spain",
+    "countryCode": "ES",
+    "drivingSide": "right"
+  },
+  {
+    "id": "se-stockholm",
+    "name": "Östermalm / Norrmalm",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "countryCode": "SE",
+    "drivingSide": "right"
+  },
+  {
+    "id": "se-gothenburg",
+    "name": "Inom Vallgraven",
+    "city": "Gothenburg",
+    "country": "Sweden",
+    "countryCode": "SE",
+    "drivingSide": "right"
+  },
+  {
+    "id": "se-malmo",
+    "name": "Gamla Staden / Triangeln",
+    "city": "Malmö",
+    "country": "Sweden",
+    "countryCode": "SE",
+    "drivingSide": "right"
+  }
+]

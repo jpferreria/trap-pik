@@ -10,6 +10,7 @@ import { metersToLngLat } from '../engine/geo';
 import {
   IncidentMarker,
   OfficerSprite,
+  PedestrianSprite,
   SignalBadge,
   VehicleSprite,
 } from './SvgSprites';
@@ -142,7 +143,7 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
   const blinkOn = Math.floor(snapshot.stats.simTimeSec * 2.5) % 2 === 0;
 
   // Pre-build static SVG path strings whenever projection changes
-  const { parkPolys, buildingPolys, roadPaths, streetLabels } = useMemo(() => {
+  const { parkPolys, buildingPolys, roadPaths, crosswalkLines, streetLabels } = useMemo(() => {
     const ptsToStr = (pts: MeterPoint[]) =>
       pts
         .map((p) => {
@@ -224,10 +225,17 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
       }
     }
 
+    const cwLines = graph.crosswalks.map((cw) => {
+      const [x1, y1] = toScreen(cw.p1);
+      const [x2, y2] = toScreen(cw.p2);
+      return { id: cw.id, x1, y1, x2, y2 };
+    });
+
     return {
       parkPolys: pPolys,
       buildingPolys: bPolys,
       roadPaths: rPaths,
+      crosswalkLines: cwLines,
       streetLabels: labels,
     };
   }, [graph, proj, pxPerMeter]);
@@ -359,6 +367,22 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
           </g>
         )}
 
+        {/* Zebra Crosswalk Markings */}
+        <g opacity={mapMode === 'osm' ? 0.5 : 0.72}>
+          {crosswalkLines.map((cw) => (
+            <line
+              key={cw.id}
+              x1={cw.x1}
+              y1={cw.y1}
+              x2={cw.x2}
+              y2={cw.y2}
+              stroke="#e2e8f0"
+              strokeWidth={Math.max(2.6, 2.2 * pxPerMeter)}
+              strokeDasharray={`${Math.max(1.8, 1.1 * pxPerMeter).toFixed(1)} ${Math.max(1.8, 1.1 * pxPerMeter).toFixed(1)}`}
+            />
+          ))}
+        </g>
+
         {/* Independent Vehicles Layer */}
         <g>
           {snapshot.vehicles.map((v) => {
@@ -374,6 +398,25 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
                 sy={sy}
                 pxPerMeter={pxPerMeter}
                 blinkOn={blinkOn}
+              />
+            );
+          })}
+        </g>
+
+        {/* Pedestrians (Regular & Jaywalkers) Layer */}
+        <g>
+          {snapshot.pedestrians.map((ped) => {
+            const [sx, sy] = toScreen({ x: ped.x, y: ped.y });
+            if (sx < -20 || sx > proj.width + 20 || sy < -20 || sy > proj.height + 20) {
+              return null;
+            }
+            return (
+              <PedestrianSprite
+                key={ped.id}
+                pedestrian={ped}
+                sx={sx}
+                sy={sy}
+                pxPerMeter={pxPerMeter}
               />
             );
           })}

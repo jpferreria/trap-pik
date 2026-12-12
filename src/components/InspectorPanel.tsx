@@ -20,6 +20,7 @@ import type {
 interface InspectorPanelProps {
   node: GraphNode;
   signal: SignalState;
+  waitingPedestrians: number;
   stationedOfficer: PoliceOfficer | null;
   availableOfficers: PoliceOfficer[];
   onClose: () => void;
@@ -41,6 +42,7 @@ const LIGHT_BTNS: { color: LightColor; label: string; activeClass: string }[] = 
 export const InspectorPanel: React.FC<InspectorPanelProps> = ({
   node,
   signal,
+  waitingPedestrians,
   stationedOfficer,
   availableOfficers,
   onClose,
@@ -64,7 +66,8 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
             {node.label}
           </h3>
           <div className="text-[11px] text-slate-400 mt-0.5">
-            {node.inEdges.length} incoming · {node.outEdges.length} outgoing
+            {node.inEdges.length} incoming · {node.outEdges.length} outgoing ·{' '}
+            <span className="text-sky-300 font-medium">{waitingPedestrians} waiting walkers</span>
           </div>
         </div>
         <button
@@ -185,8 +188,9 @@ export const InspectorPanel: React.FC<InspectorPanelProps> = ({
               type="button"
               onClick={() => onSetManualPhases('red', 'red')}
               className="py-1.5 rounded bg-rose-950/80 hover:bg-rose-900 text-rose-200 border border-rose-800/70 text-[11px] font-medium"
+              title="Stop all vehicles & trigger Pedestrian Scramble across all crosswalks"
             >
-              All Red
+              All Red (Walk)
             </button>
             <button
               type="button"

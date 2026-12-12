@@ -1,12 +1,13 @@
 import type {
   CityDataset,
+  Crosswalk,
   DirectedEdge,
   GraphNode,
   MeterPoint,
   ProjectedPolygon,
   RoadGraph,
 } from '../types/game';
-import { distMeters, lngLatToMeters, offsetPolyline } from './geo';
+import { distMeters, lngLatToMeters, offsetPolyline, samplePolyline } from './geo';
 
 const HIGHWAY_SPEED_KMH: Record<string, number> = {
   primary: 48,
@@ -255,7 +256,43 @@ export function buildRoadGraph(city: CityDataset): RoadGraph {
     signalNodeIds.length = 14;
   }
 
-  // 4. Project buildings & parks
+  // 4. Generate crosswalks at signalized intersection approaches
+  const crosswalks: Crosswalk[] = [];
+  const seenCrosswalkSegAtNode = new Set<string>();
+
+  for (const nodeId of signalNodeIds) {
+    const node = nodes.get(nodeId);
+    if (!node) continue;
+
+    for (const eid of node.inEdges) {
+      const edge = edges.get(eid);
+      if (!edge || edge.lengthM < 12) continue;
+      const dedupeKey = `${nodeId}_${edge.segmentId}`;
+      if (seenCrosswalkSegAtNode.has(dedupeKey)) continue;
+      seenCrosswalkSegAtNode.add(dedupeKey);
+
+      const distFromStart = Math.max(4, edge.lengthM - 6.2);
+      const centerSample = samplePolyline(edge.points, edge.cumulativeLengths, distFromStart, 0);
+      // Perpendicular normal to road heading
+      const nx = Math.sin(centerSample.heading);
+      const ny = -Math.cos(centerSample.heading);
+      const halfSpan = edge.lanes > 1 ? 4.4 : 3.6;
+
+      crosswalks.push({
+        id: `cw_${crosswalks.length + 1}`,
+        nodeId,
+        edgeId: eid,
+        phaseGroup: edge.phaseGroup,
+        center: { x: centerSample.x, y: centerSample.y },
+        p1: { x: centerSample.x - nx * halfSpan, y: centerSample.y - ny * halfSpan },
+        p2: { x: centerSample.x + nx * halfSpan, y: centerSample.y + ny * halfSpan },
+        angle: centerSample.heading,
+        distFromEdgeStart: distFromStart,
+      });
+    }
+  }
+
+  // 5. Project buildings & parks
   const buildings: ProjectedPolygon[] = city.buildings.map((b) => ({
     id: b.id,
     name: b.name,
@@ -274,6 +311,7 @@ export function buildRoadGraph(city: CityDataset): RoadGraph {
     edges,
     signalNodeIds,
     portalNodeIds,
+    crosswalks,
     buildings,
     parks,
     boundsMeters: { minX, maxX, minY, maxY },

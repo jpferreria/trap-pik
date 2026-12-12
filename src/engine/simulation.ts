@@ -3,6 +3,8 @@ import type {
   CityDataset,
   CollisionIncident,
   LightColor,
+  Pedestrian,
+  PedestrianKind,
   PoliceOfficer,
   RoadGraph,
   SignalMode,
@@ -92,6 +94,41 @@ const OFFICER_NAMES_BY_COUNTRY: Record<string, string[]> = {
 
 const DEFAULT_OFFICER_NAMES = OFFICER_NAMES_BY_COUNTRY.PH;
 
+const PEDESTRIAN_PROFILE_BY_COUNTRY: Record<
+  string,
+  { spawnRatePerMin: number; jaywalkRatio: number }
+> = {
+  PH: { spawnRatePerMin: 26, jaywalkRatio: 0.30 },
+  IN: { spawnRatePerMin: 28, jaywalkRatio: 0.34 },
+  ID: { spawnRatePerMin: 26, jaywalkRatio: 0.32 },
+  MX: { spawnRatePerMin: 24, jaywalkRatio: 0.28 },
+  BR: { spawnRatePerMin: 24, jaywalkRatio: 0.26 },
+  CO: { spawnRatePerMin: 24, jaywalkRatio: 0.28 },
+  TD: { spawnRatePerMin: 20, jaywalkRatio: 0.30 },
+  ML: { spawnRatePerMin: 22, jaywalkRatio: 0.32 },
+  JM: { spawnRatePerMin: 22, jaywalkRatio: 0.26 },
+  ZA: { spawnRatePerMin: 22, jaywalkRatio: 0.24 },
+  ZW: { spawnRatePerMin: 20, jaywalkRatio: 0.24 },
+  CL: { spawnRatePerMin: 22, jaywalkRatio: 0.20 },
+  US: { spawnRatePerMin: 24, jaywalkRatio: 0.22 },
+  GB: { spawnRatePerMin: 22, jaywalkRatio: 0.18 },
+  FR: { spawnRatePerMin: 24, jaywalkRatio: 0.22 },
+  ES: { spawnRatePerMin: 24, jaywalkRatio: 0.20 },
+  CN: { spawnRatePerMin: 26, jaywalkRatio: 0.16 },
+  RU: { spawnRatePerMin: 20, jaywalkRatio: 0.16 },
+  KR: { spawnRatePerMin: 24, jaywalkRatio: 0.14 },
+  JP: { spawnRatePerMin: 26, jaywalkRatio: 0.06 },
+  SG: { spawnRatePerMin: 24, jaywalkRatio: 0.07 },
+  DE: { spawnRatePerMin: 20, jaywalkRatio: 0.08 },
+  SE: { spawnRatePerMin: 18, jaywalkRatio: 0.06 },
+  AU: { spawnRatePerMin: 20, jaywalkRatio: 0.10 },
+  NZ: { spawnRatePerMin: 18, jaywalkRatio: 0.09 },
+};
+
+const REGULAR_PED_COLORS = ['#38bdf8', '#94a3b8', '#a78bfa', '#2dd4bf', '#e2e8f0'];
+const JAYWALKER_COLORS = ['#fb923c', '#f59e0b', '#f97316'];
+const POLICE_DETERRENCE_RADIUS_M = 45;
+
 export interface SavedSignalRule {
   nodeId: string;
   mode: SignalMode;
@@ -106,6 +143,7 @@ export class TrafficSimulation {
   public readonly city: CityDataset;
 
   private vehicles = new Map<string, Vehicle>();
+  private pedestrians = new Map<string, Pedestrian>();
   private signals = new Map<string, SignalState>();
   private incidents = new Map<string, CollisionIncident>();
   private officers = new Map<string, PoliceOfficer>();
@@ -113,17 +151,23 @@ export class TrafficSimulation {
 
   private simTimeSec = 0;
   private spawnAccumulator = 0;
+  private pedSpawnAccumulator = 0;
   private telemetryTimer = 0;
   private nextVehicleSeq = 1;
+  private nextPedestrianSeq = 1;
   private nextIncidentSeq = 1;
 
   private exitedVehicles = 0;
+  private pedestriansCrossed = 0;
   private collisionsTotal = 0;
+  private pedestrianCollisionsTotal = 0;
   private totalCompletedWaitSec = 0;
   private spawnDemandMultiplier = 1.0;
+  private pedestriansEnabled = true;
 
-  // Precomputed valid portal routes for fast spawning
+  // Precomputed valid portal routes & mid-block jaywalking edges
   private cachedRoutes: string[][] = [];
+  private jaywalkableEdgeIds: string[] = [];
 
   // Optional callback when an incident occurs (for DB logging / UI toast)
   public onIncident?: (incident: CollisionIncident) => void;
@@ -134,7 +178,11 @@ export class TrafficSimulation {
     this.initSignals();
     this.initOfficers();
     this.precomputeRoutes();
+    this.jaywalkableEdgeIds = Array.from(this.graph.edges.values())
+      .filter((e) => e.lengthM >= 28)
+      .map((e) => e.id);
     this.seedInitialVehicles();
+    this.seedInitialPedestrians();
   }
 
   private initSignals(): void {
@@ -225,6 +273,38 @@ export class TrafficSimulation {
     for (let i = 0; i < 14; i++) {
       this.trySpawnVehicle(true);
     }
+  }
+
+  private seedInitialPedestrians(): void {
+    if (!this.pedestriansEnabled) return;
+    for (let i = 0; i < 10; i++) {
+      this.trySpawnPedestrian(i < 8 ? 'regular' : 'jaywalker');
+    }
+  }
+
+  public setPedestriansEnabled(enabled: boolean): void {
+    this.pedestriansEnabled = enabled;
+    if (!enabled) {
+      for (const [id, p] of this.pedestrians.entries()) {
+        if (p.state !== 'struck') {
+          this.pedestrians.delete(id);
+        }
+      }
+    } else if (this.pedestrians.size === 0) {
+      this.seedInitialPedestrians();
+    }
+  }
+
+  public getPedestriansEnabled(): boolean {
+    return this.pedestriansEnabled;
+  }
+
+  public getWaitingPedestriansAtNode(nodeId: string): number {
+    let count = 0;
+    for (const p of this.pedestrians.values()) {
+      if (p.nodeId === nodeId && p.state === 'waiting') count++;
+    }
+    return count;
   }
 
   public setDemandMultiplier(mult: number): void {
@@ -470,8 +550,11 @@ export class TrafficSimulation {
     this.updateOfficers(dt);
     this.updateSignals(dt);
     this.updateSpawning(dt);
+    this.updatePedestrianSpawning(dt);
+    this.updatePedestrians(dt);
     this.updateVehicles(dt);
     this.detectCollisions();
+    this.detectPedestrianCollisions();
     this.updateIncidents(dt);
     this.updateTelemetry(dt);
   }
@@ -611,6 +694,190 @@ export class TrafficSimulation {
     while (this.spawnAccumulator >= 1 && this.vehicles.size < maxVehicles) {
       this.spawnAccumulator -= 1;
       this.trySpawnVehicle(false);
+    }
+  }
+
+  private isOfficerNear(x: number, y: number, radiusM = POLICE_DETERRENCE_RADIUS_M): boolean {
+    const r2 = radiusM * radiusM;
+    for (const o of this.officers.values()) {
+      if (!o.assignedNodeId && !o.assignedIncidentId) continue;
+      const dx = o.x - x;
+      const dy = o.y - y;
+      if (dx * dx + dy * dy <= r2) return true;
+    }
+    return false;
+  }
+
+  private updatePedestrianSpawning(dt: number): void {
+    if (!this.pedestriansEnabled) return;
+    const profile = PEDESTRIAN_PROFILE_BY_COUNTRY[this.city.countryCode] ?? {
+      spawnRatePerMin: 22,
+      jaywalkRatio: 0.2,
+    };
+    const ratePerSec = (profile.spawnRatePerMin / 60) * this.spawnDemandMultiplier;
+    this.pedSpawnAccumulator += dt * ratePerSec;
+
+    const maxPedestrians = 45;
+    while (this.pedSpawnAccumulator >= 1 && this.pedestrians.size < maxPedestrians) {
+      this.pedSpawnAccumulator -= 1;
+      const kind: PedestrianKind =
+        Math.random() < profile.jaywalkRatio ? 'jaywalker' : 'regular';
+      this.trySpawnPedestrian(kind);
+    }
+  }
+
+  public trySpawnPedestrian(kind: PedestrianKind): Pedestrian | null {
+    if (kind === 'regular' || this.jaywalkableEdgeIds.length === 0) {
+      const cws = this.graph.crosswalks;
+      if (cws.length === 0) return null;
+      const cw = cws[Math.floor(Math.random() * cws.length)];
+      const flip = Math.random() < 0.5;
+      const start = flip ? cw.p2 : cw.p1;
+      const end = flip ? cw.p1 : cw.p2;
+      const jitter = (Math.random() - 0.5) * 1.4;
+      const sx = start.x + Math.cos(cw.angle) * jitter;
+      const sy = start.y + Math.sin(cw.angle) * jitter;
+      const ex = end.x + Math.cos(cw.angle) * jitter;
+      const ey = end.y + Math.sin(cw.angle) * jitter;
+
+      const id = `ped_${this.nextPedestrianSeq++}`;
+      const ped: Pedestrian = {
+        id,
+        kind: 'regular',
+        state: 'waiting',
+        edgeId: cw.edgeId,
+        nodeId: cw.nodeId,
+        phaseGroup: cw.phaseGroup,
+        crosswalkId: cw.id,
+        distAlongEdge: cw.distFromEdgeStart,
+        startX: sx,
+        startY: sy,
+        endX: ex,
+        endY: ey,
+        progress: 0,
+        speed: 1.35 + Math.random() * 0.3,
+        x: sx,
+        y: sy,
+        heading: Math.atan2(ey - sy, ex - sx),
+        color: REGULAR_PED_COLORS[Math.floor(Math.random() * REGULAR_PED_COLORS.length)],
+        waitTimeSec: 0,
+        animPhase: Math.random() * Math.PI * 2,
+        incidentId: null,
+      };
+      this.pedestrians.set(id, ped);
+      return ped;
+    }
+
+    // Jaywalker: mid-block crossing on an edge > 28m
+    for (let attempt = 0; attempt < 5; attempt++) {
+      const edgeId =
+        this.jaywalkableEdgeIds[Math.floor(Math.random() * this.jaywalkableEdgeIds.length)];
+      const edge = this.graph.edges.get(edgeId);
+      if (!edge) continue;
+
+      const distAlong = 10 + Math.random() * Math.max(4, edge.lengthM - 20);
+      const sample = samplePolyline(edge.points, edge.cumulativeLengths, distAlong, 0);
+
+      // Police deterrence: jaywalkers won't step off curb within 45m of a deployed officer
+      if (this.isOfficerNear(sample.x, sample.y, POLICE_DETERRENCE_RADIUS_M)) {
+        continue;
+      }
+
+      const nx = Math.sin(sample.heading);
+      const ny = -Math.cos(sample.heading);
+      const halfSpan = edge.lanes > 1 ? 4.2 : 3.5;
+      const flip = Math.random() < 0.5;
+      const sSign = flip ? 1 : -1;
+      const sx = sample.x + nx * halfSpan * sSign;
+      const sy = sample.y + ny * halfSpan * sSign;
+      const ex = sample.x - nx * halfSpan * sSign;
+      const ey = sample.y - ny * halfSpan * sSign;
+
+      const id = `ped_${this.nextPedestrianSeq++}`;
+      const ped: Pedestrian = {
+        id,
+        kind: 'jaywalker',
+        state: 'waiting',
+        edgeId,
+        nodeId: null,
+        phaseGroup: null,
+        crosswalkId: null,
+        distAlongEdge: distAlong,
+        startX: sx,
+        startY: sy,
+        endX: ex,
+        endY: ey,
+        progress: 0,
+        speed: 1.85 + Math.random() * 0.5,
+        x: sx,
+        y: sy,
+        heading: Math.atan2(ey - sy, ex - sx),
+        color: JAYWALKER_COLORS[Math.floor(Math.random() * JAYWALKER_COLORS.length)],
+        waitTimeSec: 0,
+        animPhase: Math.random() * Math.PI * 2,
+        incidentId: null,
+      };
+      this.pedestrians.set(id, ped);
+      return ped;
+    }
+
+    return null;
+  }
+
+  private updatePedestrians(dt: number): void {
+    const completed: string[] = [];
+
+    for (const ped of this.pedestrians.values()) {
+      if (ped.state === 'struck') {
+        ped.waitTimeSec += dt;
+        continue;
+      }
+
+      if (ped.state === 'waiting') {
+        ped.waitTimeSec += dt;
+
+        if (ped.kind === 'regular' && ped.nodeId && ped.phaseGroup) {
+          const sig = this.signals.get(ped.nodeId);
+          if (!sig) {
+            ped.state = 'crossing';
+          } else {
+            const vehicleLight =
+              ped.phaseGroup === 'A' ? sig.phaseA : sig.phaseB;
+            const isAllRedScramble = sig.phaseA === 'red' && sig.phaseB === 'red';
+            if (isAllRedScramble || vehicleLight === 'red') {
+              ped.state = 'crossing';
+            }
+          }
+        } else if (ped.kind === 'jaywalker') {
+          // Police deterrence holds jaywalkers on the curb
+          if (this.isOfficerNear(ped.x, ped.y, POLICE_DETERRENCE_RADIUS_M)) {
+            if (ped.waitTimeSec > 18) completed.push(ped.id);
+            continue;
+          }
+          // Jaywalkers dart out after a brief glance (0.6-1.8s) even with live traffic
+          if (ped.waitTimeSec >= 0.8) {
+            ped.state = 'crossing';
+          }
+        }
+      }
+
+      if (ped.state === 'crossing') {
+        const span = Math.max(2, Math.hypot(ped.endX - ped.startX, ped.endY - ped.startY));
+        ped.progress += (ped.speed * dt) / span;
+        ped.animPhase = (ped.animPhase + dt * (ped.kind === 'jaywalker' ? 11 : 7)) % (Math.PI * 2);
+
+        if (ped.progress >= 1) {
+          completed.push(ped.id);
+          this.pedestriansCrossed += 1;
+        } else {
+          ped.x = ped.startX + (ped.endX - ped.startX) * ped.progress;
+          ped.y = ped.startY + (ped.endY - ped.startY) * ped.progress;
+        }
+      }
+    }
+
+    for (const id of completed) {
+      this.pedestrians.delete(id);
     }
   }
 
@@ -796,7 +1063,20 @@ export class TrafficSimulation {
           }
         }
 
-        // 3. Active collision incidents near this edge
+        // 3. Crossing pedestrians (regular crosswalks & mid-block jaywalkers) on this edge
+        for (const ped of this.pedestrians.values()) {
+          if (ped.state !== 'crossing' || ped.edgeId !== edgeId) continue;
+          if (ped.progress < 0.08 || ped.progress > 0.92) continue;
+
+          const distToPed = ped.distAlongEdge - v.distanceAlongEdge - (v.length * 0.5 + 1.2);
+          const detectRange = ped.kind === 'jaywalker' ? 11.5 : 24;
+          if (distToPed > -1.0 && distToPed < detectRange && distToPed < obstacleGap) {
+            obstacleGap = Math.max(0.1, distToPed);
+            obstacleSpeed = 0;
+          }
+        }
+
+        // 4. Active collision incidents near this edge
         for (const inc of this.incidents.values()) {
           if (!inc.edgeIds.includes(edgeId) && inc.nodeId !== edge.to) continue;
           // If an officer is directing traffic at the incident and it's > 40% cleared, let vehicles creep past
@@ -977,6 +1257,64 @@ export class TrafficSimulation {
     this.onIncident?.(incident);
   }
 
+  private detectPedestrianCollisions(): void {
+    if (this.pedestrians.size === 0) return;
+
+    for (const ped of this.pedestrians.values()) {
+      if (ped.state !== 'crossing') continue;
+      if (ped.progress < 0.16 || ped.progress > 0.84) continue;
+
+      for (const v of this.vehicles.values()) {
+        if (v.crashed || v.speed < 2.2) continue;
+        if (v.edgeId !== ped.edgeId) continue;
+
+        const dx = v.x - ped.x;
+        const dy = v.y - ped.y;
+        const hitRadius = v.width * 0.45 + 0.85;
+        if (dx * dx + dy * dy < hitRadius * hitRadius) {
+          this.triggerPedestrianCollision(v, ped);
+          break;
+        }
+      }
+    }
+  }
+
+  private triggerPedestrianCollision(v: Vehicle, ped: Pedestrian): void {
+    const incidentId = `inc_${this.nextIncidentSeq++}`;
+    v.crashed = true;
+    v.speed = 0;
+    v.incidentId = incidentId;
+
+    ped.state = 'struck';
+    ped.incidentId = incidentId;
+
+    const totalClearSec = 32;
+    const cause =
+      ped.kind === 'jaywalker'
+        ? 'Jaywalker struck in live lane!'
+        : 'Crosswalk pedestrian struck!';
+
+    const incident: CollisionIncident = {
+      id: incidentId,
+      x: ped.x,
+      y: ped.y,
+      nodeId: ped.nodeId,
+      edgeIds: [v.edgeId],
+      vehicleIds: [v.id],
+      pedestrianIds: [ped.id],
+      createdAtSec: this.simTimeSec,
+      remainingClearSec: totalClearSec,
+      totalClearSec,
+      cause,
+      officerAssignedId: null,
+    };
+
+    this.incidents.set(incidentId, incident);
+    this.collisionsTotal += 1;
+    this.pedestrianCollisionsTotal += 1;
+    this.onIncident?.(incident);
+  }
+
   private updateIncidents(dt: number): void {
     const cleared: string[] = [];
     for (const inc of this.incidents.values()) {
@@ -990,9 +1328,14 @@ export class TrafficSimulation {
     for (const id of cleared) {
       const inc = this.incidents.get(id);
       if (!inc) continue;
-      // Remove wrecked vehicles & free assigned police officer
+      // Remove wrecked vehicles, struck pedestrians & free assigned police officer
       for (const vid of inc.vehicleIds) {
         this.vehicles.delete(vid);
+      }
+      if (inc.pedestrianIds) {
+        for (const pid of inc.pedestrianIds) {
+          this.pedestrians.delete(pid);
+        }
       }
       if (inc.officerAssignedId) {
         const ofc = this.officers.get(inc.officerAssignedId);
@@ -1047,11 +1390,18 @@ export class TrafficSimulation {
         ? Math.round((this.exitedVehicles / this.simTimeSec) * 60)
         : 0;
 
+    let activeJaywalkers = 0;
+    for (const p of this.pedestrians.values()) {
+      if (p.kind === 'jaywalker') activeJaywalkers++;
+    }
+
     const score = Math.max(
       0,
       Math.round(
-        this.exitedVehicles * 15 -
-          this.collisionsTotal * 120 -
+        this.exitedVehicles * 15 +
+          this.pedestriansCrossed * 5 -
+          (this.collisionsTotal - this.pedestrianCollisionsTotal) * 120 -
+          this.pedestrianCollisionsTotal * 250 -
           congestionPct * 0.8
       )
     );
@@ -1060,6 +1410,9 @@ export class TrafficSimulation {
       simTimeSec: this.simTimeSec,
       activeVehicles: activeCount,
       exitedVehicles: this.exitedVehicles,
+      activePedestrians: this.pedestrians.size,
+      activeJaywalkers,
+      pedestriansCrossed: this.pedestriansCrossed,
       collisionsTotal: this.collisionsTotal,
       activeIncidents: this.incidents.size,
       avgWaitSec,
@@ -1074,6 +1427,7 @@ export class TrafficSimulation {
       cityId: this.city.id,
       stats: this.getStats(),
       vehicles: Array.from(this.vehicles.values()),
+      pedestrians: Array.from(this.pedestrians.values()),
       signals: Array.from(this.signals.values()),
       incidents: Array.from(this.incidents.values()),
       officers: Array.from(this.officers.values()),

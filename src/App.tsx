@@ -3,6 +3,7 @@ import {
   AlertTriangle,
   Crosshair,
   Database,
+  Footprints,
   Globe,
   Layers,
   Map as MapIcon,
@@ -13,7 +14,13 @@ import {
   Shield,
   Zap,
 } from 'lucide-react';
-import { CITIES, DEFAULT_CITY_ID, getCityById } from './data/cities';
+import {
+  CITY_LIST,
+  DEFAULT_CITY,
+  DEFAULT_CITY_ID,
+  getCitySummary,
+  loadCityById,
+} from './data/cities';
 import { TrafficSimulation } from './engine/simulation';
 import { db, type IncidentRecord } from './db/database';
 import type {
@@ -58,6 +65,7 @@ export function App() {
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
   const [simSpeed, setSimSpeed] = useState<number>(1);
   const [demandLevel, setDemandLevel] = useState<number>(1.0);
+  const [pedestriansEnabled, setPedestriansEnabled] = useState<boolean>(true);
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
   const [deployingOfficerId, setDeployingOfficerId] = useState<string | null>(null);
 
@@ -66,10 +74,18 @@ export function App() {
   const [recentIncidents, setRecentIncidents] = useState<IncidentRecord[]>([]);
   const [bestScore, setBestScore] = useState<number>(0);
 
-  const city = useMemo(() => getCityById(cityId), [cityId]);
+  const citySummary = useMemo(() => getCitySummary(cityId), [cityId]);
   const simRef = useRef<TrafficSimulation | null>(null);
+  const loadSeqRef = useRef<number>(0);
+  const bestScoreRef = useRef<number>(0);
+  const demandRef = useRef<number>(demandLevel);
+  const pedEnabledRef = useRef<boolean>(pedestriansEnabled);
+  demandRef.current = demandLevel;
+  pedEnabledRef.current = pedestriansEnabled;
+  bestScoreRef.current = bestScore;
+
   const [snapshot, setSnapshot] = useState<SimulationSnapshot>(() => {
-    const initial = new TrafficSimulation(getCityById(DEFAULT_CITY_ID));
+    const initial = new TrafficSimulation(DEFAULT_CITY);
     simRef.current = initial;
     return initial.getSnapshot();
   });
@@ -84,72 +100,69 @@ export function App() {
     return () => clearTimeout(t);
   }, [toast]);
 
-  // Initialize SQLite database once
-  useEffect(() => {
-    let active = true;
-    db.init().then(async (label) => {
-      if (!active) return;
-      setDbLabel(label);
-      const saved = await db.loadSignalRules(cityId);
-      if (saved && simRef.current) {
-        simRef.current.importSignalRules(saved);
-        setSnapshot(simRef.current.getSnapshot());
-      }
-      const scores = await db.getCityScores();
-      const found = scores.find((s) => s.cityId === cityId);
-      setBestScore(found?.bestScore ?? 0);
-      setRecentIncidents(await db.getRecentIncidents(cityId, 5));
-    });
-    return () => {
-      active = false;
-    };
-  }, [cityId]);
-
-  // Rebuild simulation when city changes
-  const resetCitySimulation = useCallback(
-    async (targetCityId: string) => {
-      const targetCity = getCityById(targetCityId);
-      const sim = new TrafficSimulation(targetCity);
-      sim.setDemandMultiplier(demandLevel);
+  const attachIncidentHandler = useCallback(
+    (sim: TrafficSimulation, targetCityId: string) => {
       sim.onIncident = (inc) => {
         showToast(`Collision! ${inc.cause}`);
         db.logIncident(targetCityId, inc.id, Math.round(inc.createdAtSec), inc.cause).then(
           async () => {
-            setRecentIncidents(await db.getRecentIncidents(targetCityId, 5));
+            if (simRef.current?.city.id === targetCityId) {
+              setRecentIncidents(await db.getRecentIncidents(targetCityId, 5));
+            }
           }
         );
       };
+    },
+    [showToast]
+  );
 
-      const savedRules = await db.loadSignalRules(targetCityId);
+  // Race-safe city loader & SQLite hydration (guarded by loadSeqRef)
+  const loadAndResetCity = useCallback(
+    async (targetCityId: string, rebuildSim: boolean) => {
+      const seq = ++loadSeqRef.current;
+
+      const [label, dataset] = await Promise.all([db.init(), loadCityById(targetCityId)]);
+      if (seq !== loadSeqRef.current) return;
+      setDbLabel(label);
+
+      let sim = simRef.current;
+      if (rebuildSim || !sim || sim.city.id !== targetCityId) {
+        sim = new TrafficSimulation(dataset);
+        sim.setDemandMultiplier(demandRef.current);
+        sim.setPedestriansEnabled(pedEnabledRef.current);
+        simRef.current = sim;
+        setSelectedNodeId(null);
+        setDeployingOfficerId(null);
+      }
+      attachIncidentHandler(sim, targetCityId);
+
+      const [savedRules, scores, incidents] = await Promise.all([
+        db.loadSignalRules(targetCityId),
+        db.getCityScores(),
+        db.getRecentIncidents(targetCityId, 5),
+      ]);
+      if (seq !== loadSeqRef.current) return;
+
       if (savedRules) {
         sim.importSignalRules(savedRules);
       }
-
-      simRef.current = sim;
-      setSelectedNodeId(null);
-      setDeployingOfficerId(null);
+      const foundScore = scores.find((s) => s.cityId === targetCityId)?.bestScore ?? 0;
+      bestScoreRef.current = foundScore;
+      setBestScore(foundScore);
+      setRecentIncidents(incidents);
       setSnapshot(sim.getSnapshot());
     },
-    [demandLevel, showToast]
+    [attachIncidentHandler]
   );
 
-  // Wire incident callback on initial mount too
+  // Hydrate initial starter city once on mount
   useEffect(() => {
-    const sim = simRef.current;
-    if (!sim) return;
-    sim.onIncident = (inc) => {
-      showToast(`Collision! ${inc.cause}`);
-      db.logIncident(sim.city.id, inc.id, Math.round(inc.createdAtSec), inc.cause).then(
-        async () => {
-          setRecentIncidents(await db.getRecentIncidents(sim.city.id, 5));
-        }
-      );
-    };
-  }, [showToast]);
+    void loadAndResetCity(DEFAULT_CITY_ID, false);
+  }, [loadAndResetCity]);
 
   const handleCityChange = (nextCityId: string) => {
     setCityId(nextCityId);
-    void resetCitySimulation(nextCityId);
+    void loadAndResetCity(nextCityId, true);
   };
 
   // Main 60 FPS animation loop
@@ -179,19 +192,20 @@ export function App() {
     return () => cancelAnimationFrame(rafId);
   }, [isPlaying, simSpeed]);
 
-  // Periodically save high score to SQLite
+  // Periodically save high score to SQLite (stable interval via bestScoreRef)
   useEffect(() => {
     const timer = setInterval(() => {
       const sim = simRef.current;
       if (!sim) return;
       const stats = sim.getStats();
-      if (stats.score > bestScore) {
+      if (stats.score > bestScoreRef.current) {
+        bestScoreRef.current = stats.score;
         setBestScore(stats.score);
         void db.saveCityScore(sim.city.id, stats.score, stats.exitedVehicles);
       }
     }, 6000);
     return () => clearInterval(timer);
-  }, [bestScore]);
+  }, []);
 
   const handleSaveRules = async () => {
     const sim = simRef.current;
@@ -253,6 +267,13 @@ export function App() {
   const handleDemandChange = (mult: number) => {
     setDemandLevel(mult);
     simRef.current?.setDemandMultiplier(mult);
+  };
+
+  const handleTogglePedestrians = () => {
+    const next = !pedestriansEnabled;
+    setPedestriansEnabled(next);
+    simRef.current?.setPedestriansEnabled(next);
+    if (simRef.current) setSnapshot(simRef.current.getSnapshot());
   };
 
   const graph = simRef.current!.graph;
@@ -340,8 +361,8 @@ export function App() {
                 onChange={(e) => handleCityChange(e.target.value)}
                 className="bg-slate-800 border border-slate-700 rounded-lg px-2 py-1 text-xs font-semibold text-slate-100 focus:outline-none focus:border-sky-400"
               >
-                {Array.from(new Set(CITIES.map((c) => c.country))).map((country) => {
-                  const group = CITIES.filter((c) => c.country === country);
+                {Array.from(new Set(CITY_LIST.map((c) => c.country))).map((country) => {
+                  const group = CITY_LIST.filter((c) => c.country === country);
                   const flag = COUNTRY_FLAGS[group[0].countryCode] ?? '';
                   return (
                     <optgroup key={country} label={`${flag} ${country}`}>
@@ -358,12 +379,12 @@ export function App() {
 
             <span
               className={`hidden xl:inline-block text-[10px] font-bold px-2 py-0.5 rounded-full border ${
-                city.drivingSide === 'left'
+                citySummary.drivingSide === 'left'
                   ? 'bg-amber-500/15 text-amber-300 border-amber-500/40'
                   : 'bg-sky-500/15 text-sky-300 border-sky-500/40'
               }`}
             >
-              {city.drivingSide === 'left' ? 'LHT' : 'RHT'}
+              {citySummary.drivingSide === 'left' ? 'LHT' : 'RHT'}
             </span>
           </div>
 
@@ -453,7 +474,21 @@ export function App() {
 
             <button
               type="button"
-              onClick={() => void resetCitySimulation(cityId)}
+              onClick={handleTogglePedestrians}
+              className={`flex items-center gap-1 px-2 py-1 rounded-lg text-[11px] font-semibold border transition ${
+                pedestriansEnabled
+                  ? 'bg-sky-500/20 text-sky-300 border-sky-500/50'
+                  : 'bg-slate-800 text-slate-400 border-slate-700 hover:text-slate-200'
+              }`}
+              title="Toggle regular pedestrians and jaywalkers"
+            >
+              <Footprints className="w-3.5 h-3.5" />
+              <span className="hidden md:inline">Walkers</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => void loadAndResetCity(cityId, true)}
               className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition"
               title="Reset district simulation"
             >
@@ -520,6 +555,16 @@ export function App() {
             </div>
             <div className="w-px h-8 bg-slate-800" />
             <div>
+              <div className="text-[10px] uppercase text-slate-400 font-semibold">Walkers</div>
+              <div className="text-base font-bold text-sky-300 font-mono leading-tight">
+                {snapshot.stats.activePedestrians}
+              </div>
+              <div className="text-[9px] text-amber-400">
+                {snapshot.stats.activeJaywalkers} jaywalking
+              </div>
+            </div>
+            <div className="w-px h-8 bg-slate-800" />
+            <div>
               <div className="text-[10px] uppercase text-slate-400 font-semibold">Collisions</div>
               <div
                 className={`text-base font-bold font-mono leading-tight ${
@@ -555,6 +600,9 @@ export function App() {
               <InspectorPanel
                 node={selectedNode}
                 signal={selectedSignal}
+                waitingPedestrians={
+                  simRef.current?.getWaitingPedestriansAtNode(selectedNode.id) ?? 0
+                }
                 stationedOfficer={stationedOfficer}
                 availableOfficers={availableOfficers}
                 onClose={() => setSelectedNodeId(null)}

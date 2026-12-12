@@ -42,6 +42,10 @@ Take command of real 3–5 block city districts, control traffic lights manually
 - **Independent Autonomous Vehicles (SVG Sprites)**
   - **Cars, Vans, Trucks, and Motorcycles** driven by an Intelligent Driver Model (IDM) car-following engine and A* routing.
   - Includes motorcycle lane-filtering, brake lights, blinking turn signals, hazard flashers, and driver aggressiveness/patience.
+- **Pedestrians (Regular & Jaywalkers)**
+  - **Regular Pedestrians**: Wait at zebra crosswalks and cross safely on perpendicular Red or **All Red (Walk)** pedestrian scramble phases; vehicles yield smoothly.
+  - **Jaywalkers**: Dart across mid-block lanes with pulsing amber alerts, forcing hard braking or triggering full lane-blocking collision incidents if vehicles cannot stop in time.
+  - **Police Deterrence**: Deployed Traffic Police officers suppress jaywalking within a 45m enforcement radius.
 - **Traffic Light Controls & Automation**
   - **Manual Override**: Set Phase A (N/S) and Phase B (E/W) independently — including **conflicting greens** (`Both Green`) for realistic collision hazards.
   - **Timer Automation**: Configurable green/yellow/all-red schedules per intersection.

@@ -1,5 +1,7 @@
 export type DrivingSide = 'right' | 'left';
 export type VehicleType = 'car' | 'truck' | 'van' | 'motorcycle';
+export type PedestrianKind = 'regular' | 'jaywalker';
+export type PedestrianState = 'waiting' | 'crossing' | 'struck';
 export type SignalMode = 'manual' | 'timer' | 'adaptive';
 export type LightColor = 'green' | 'yellow' | 'red';
 export type MapRenderMode = 'vector' | 'osm';
@@ -98,12 +100,25 @@ export interface ProjectedPolygon {
   points: MeterPoint[];
 }
 
+export interface Crosswalk {
+  id: string;
+  nodeId: string;
+  edgeId: string;
+  phaseGroup: 'A' | 'B';
+  p1: MeterPoint;
+  p2: MeterPoint;
+  center: MeterPoint;
+  angle: number; // road bearing (radians)
+  distFromEdgeStart: number; // meters along edge where crosswalk sits
+}
+
 export interface RoadGraph {
   city: CityDataset;
   nodes: Map<string, GraphNode>;
   edges: Map<string, DirectedEdge>;
   signalNodeIds: string[];
   portalNodeIds: string[];
+  crosswalks: Crosswalk[];
   buildings: ProjectedPolygon[];
   parks: ProjectedPolygon[];
   boundsMeters: { minX: number; maxX: number; minY: number; maxY: number };
@@ -165,6 +180,30 @@ export interface Vehicle {
   incidentId: string | null;
 }
 
+export interface Pedestrian {
+  id: string;
+  kind: PedestrianKind;
+  state: PedestrianState;
+  edgeId: string;
+  nodeId: string | null;
+  phaseGroup: 'A' | 'B' | null;
+  crosswalkId: string | null;
+  distAlongEdge: number; // meters along edge where they cross
+  startX: number;
+  startY: number;
+  endX: number;
+  endY: number;
+  progress: number; // 0..1 across the road
+  speed: number; // m/s
+  x: number;
+  y: number;
+  heading: number;
+  color: string;
+  waitTimeSec: number;
+  animPhase: number;
+  incidentId: string | null;
+}
+
 export interface CollisionIncident {
   id: string;
   x: number;
@@ -172,6 +211,7 @@ export interface CollisionIncident {
   nodeId: string | null;
   edgeIds: string[];
   vehicleIds: string[];
+  pedestrianIds?: string[];
   createdAtSec: number;
   remainingClearSec: number;
   totalClearSec: number;
@@ -203,6 +243,9 @@ export interface SimulationStats {
   simTimeSec: number;
   activeVehicles: number;
   exitedVehicles: number;
+  activePedestrians: number;
+  activeJaywalkers: number;
+  pedestriansCrossed: number;
   collisionsTotal: number;
   activeIncidents: number;
   avgWaitSec: number;
@@ -215,6 +258,7 @@ export interface SimulationSnapshot {
   cityId: string;
   stats: SimulationStats;
   vehicles: Vehicle[];
+  pedestrians: Pedestrian[];
   signals: SignalState[];
   incidents: CollisionIncident[];
   officers: PoliceOfficer[];

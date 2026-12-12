@@ -2,6 +2,7 @@ import React from 'react';
 import type {
   CollisionIncident,
   LightColor,
+  Pedestrian,
   PoliceOfficer,
   SignalState,
   Vehicle,
@@ -400,6 +401,79 @@ export const IncidentMarker: React.FC<IncidentMarkerProps> = React.memo(
         >
           {Math.ceil(incident.remainingClearSec)}s
         </text>
+      </g>
+    );
+  }
+);
+
+interface PedestrianSpriteProps {
+  pedestrian: Pedestrian;
+  sx: number;
+  sy: number;
+  pxPerMeter: number;
+}
+
+export const PedestrianSprite: React.FC<PedestrianSpriteProps> = React.memo(
+  ({ pedestrian, sx, sy, pxPerMeter }) => {
+    const scale = Math.max(0.75, Math.min(1.6, pxPerMeter * 0.45));
+    const deg = (-pedestrian.heading * 180) / Math.PI;
+    const stride =
+      pedestrian.state === 'crossing' ? Math.sin(pedestrian.animPhase) * 2.2 * scale : 0;
+    const isJaywalker = pedestrian.kind === 'jaywalker';
+
+    return (
+      <g
+        transform={`translate(${sx.toFixed(1)}, ${sy.toFixed(1)}) rotate(${deg.toFixed(1)})`}
+        className="pointer-events-none"
+      >
+        {/* Jaywalker warning halo while actively darting across live traffic */}
+        {isJaywalker && pedestrian.state === 'crossing' && (
+          <circle
+            r={7.5 * scale}
+            fill="rgba(249, 115, 22, 0.22)"
+            stroke="#fb923c"
+            strokeWidth={1.2}
+          >
+            <animate
+              attributeName="r"
+              values={`${(5.5 * scale).toFixed(1)};${(9.5 * scale).toFixed(1)};${(5.5 * scale).toFixed(1)}`}
+              dur="0.7s"
+              repeatCount="indefinite"
+            />
+          </circle>
+        )}
+
+        {/* Stride / swinging arms */}
+        <line
+          x1={-stride}
+          y1={-2.6 * scale}
+          x2={stride}
+          y2={2.6 * scale}
+          stroke={pedestrian.color}
+          strokeWidth={2.1 * scale}
+          strokeLinecap="round"
+        />
+
+        {/* Shoulders / torso */}
+        <ellipse
+          cx={0}
+          cy={0}
+          rx={1.7 * scale}
+          ry={2.8 * scale}
+          fill={pedestrian.color}
+          stroke="#020617"
+          strokeWidth={0.7}
+        />
+
+        {/* Head */}
+        <circle
+          cx={0.5 * scale}
+          cy={0}
+          r={1.55 * scale}
+          fill={pedestrian.state === 'struck' ? '#ef4444' : '#f8fafc'}
+          stroke="#020617"
+          strokeWidth={0.65}
+        />
       </g>
     );
   }
