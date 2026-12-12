@@ -6,6 +6,7 @@ import {
   Footprints,
   Globe,
   Layers,
+  LocateFixed,
   Map as MapIcon,
   Pause,
   Play,
@@ -66,6 +67,7 @@ export function App() {
   const [simSpeed, setSimSpeed] = useState<number>(1);
   const [demandLevel, setDemandLevel] = useState<number>(1.0);
   const [pedestriansEnabled, setPedestriansEnabled] = useState<boolean>(true);
+  const [recenterSignal, setRecenterSignal] = useState<number>(0);
   const [selectedNodeId, setSelectedNodeId] = useState<string | null>(null);
   const [deployingOfficerId, setDeployingOfficerId] = useState<string | null>(null);
 
@@ -333,6 +335,7 @@ export function App() {
         mapMode={mapMode}
         selectedNodeId={selectedNodeId}
         deployingOfficerId={deployingOfficerId}
+        recenterSignal={recenterSignal}
         onSelectNode={handleSelectNode}
         onQuickToggleNode={handleQuickToggleNode}
         onSelectIncident={handleSelectIncident}
@@ -484,6 +487,15 @@ export function App() {
             >
               <Footprints className="w-3.5 h-3.5" />
               <span className="hidden md:inline">Walkers</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setRecenterSignal((n) => n + 1)}
+              className="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition"
+              title="Center map on district"
+            >
+              <LocateFixed className="w-3.5 h-3.5" />
             </button>
 
             <button

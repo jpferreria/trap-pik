@@ -21,6 +21,7 @@ interface TrafficViewportProps {
   mapMode: MapRenderMode;
   selectedNodeId: string | null;
   deployingOfficerId: string | null;
+  recenterSignal?: number;
   onSelectNode: (nodeId: string | null) => void;
   onQuickToggleNode: (nodeId: string) => void;
   onSelectIncident: (incidentId: string) => void;
@@ -65,12 +66,14 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
   mapMode,
   selectedNodeId,
   deployingOfficerId,
+  recenterSignal = 0,
   onSelectNode,
   onQuickToggleNode,
   onSelectIncident,
 }) => {
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
+  const userInteractedRef = useRef<boolean>(false);
   const [proj, setProj] = useState<ScreenProjection>({
     originX: 500,
     originY: 350,
@@ -81,16 +84,47 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
   });
 
   const [centerLon, centerLat] = graph.city.center;
+  const { minX, maxX, minY, maxY } = graph.boundsMeters;
+
+  const fitCityToScreen = (map: maplibregl.Map, animate = false) => {
+    const hasValidBounds =
+      Number.isFinite(minX) &&
+      Number.isFinite(maxX) &&
+      Number.isFinite(minY) &&
+      Number.isFinite(maxY) &&
+      maxX > minX &&
+      maxY > minY;
+
+    if (hasValidBounds) {
+      const sw = metersToLngLat(minX, minY, centerLon, centerLat);
+      const ne = metersToLngLat(maxX, maxY, centerLon, centerLat);
+      map.fitBounds([sw, ne], {
+        padding: { top: 96, bottom: 56, left: 72, right: 72 },
+        maxZoom: 16.8,
+        animate,
+        duration: animate ? 350 : 0,
+      });
+    } else {
+      map.jumpTo({ center: [centerLon, centerLat], zoom: 16.4 });
+    }
+  };
 
   // Initialize MapLibre camera & OSM tile layer once per city
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
 
+    userInteractedRef.current = false;
+
+    const initialCenter =
+      Number.isFinite(minX) && Number.isFinite(maxX)
+        ? metersToLngLat((minX + maxX) * 0.5, (minY + maxY) * 0.5, centerLon, centerLat)
+        : ([centerLon, centerLat] as [number, number]);
+
     const map = new maplibregl.Map({
       container: el,
       style: OSM_RASTER_STYLE,
-      center: [centerLon, centerLat],
+      center: initialCenter,
       zoom: 16.4,
       minZoom: 14.5,
       maxZoom: 19.2,
@@ -116,13 +150,31 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
       });
     };
 
-    map.on('load', updateProjection);
+    const markUserInteracted = () => {
+      userInteractedRef.current = true;
+    };
+
+    map.on('dragstart', markUserInteracted);
+    map.on('wheel', markUserInteracted);
+    map.on('touchstart', markUserInteracted);
+
+    map.on('load', () => {
+      if (!userInteractedRef.current) {
+        fitCityToScreen(map, false);
+      }
+      updateProjection();
+    });
     map.on('move', updateProjection);
     map.on('resize', updateProjection);
+
+    fitCityToScreen(map, false);
     updateProjection();
 
     const ro = new ResizeObserver(() => {
       map.resize();
+      if (!userInteractedRef.current) {
+        fitCityToScreen(map, false);
+      }
       updateProjection();
     });
     ro.observe(el);
@@ -132,7 +184,14 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
       map.remove();
       mapRef.current = null;
     };
-  }, [graph.city.id, centerLon, centerLat]);
+  }, [graph.city.id, centerLon, centerLat, minX, maxX, minY, maxY]);
+
+  // Allow manual re-center button from HUD
+  useEffect(() => {
+    if (recenterSignal <= 0 || !mapRef.current) return;
+    userInteractedRef.current = false;
+    fitCityToScreen(mapRef.current, true);
+  }, [recenterSignal]);
 
   const toScreen = (pt: MeterPoint): [number, number] => [
     proj.originX + pt.x * proj.pxPerMeterX,
