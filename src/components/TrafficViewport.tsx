@@ -71,22 +71,26 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
   onQuickToggleNode,
   onSelectIncident,
 }) => {
+  const viewportRef = useRef<HTMLDivElement | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const mapRef = useRef<maplibregl.Map | null>(null);
   const userInteractedRef = useRef<boolean>(false);
   const [proj, setProj] = useState<ScreenProjection>({
-    originX: 500,
-    originY: 350,
+    originX: 720,
+    originY: 450,
     pxPerMeterX: 2.2,
     pxPerMeterY: 2.2,
-    width: 1000,
-    height: 700,
+    width: 1440,
+    height: 900,
   });
 
   const [centerLon, centerLat] = graph.city.center;
   const { minX, maxX, minY, maxY } = graph.boundsMeters;
 
-  const fitCityToScreen = (map: maplibregl.Map, animate = false) => {
+  const fitCityToScreen = (map: maplibregl.Map, el: HTMLDivElement, animate = false) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.width < 100 || rect.height < 100) return;
+
     const hasValidBounds =
       Number.isFinite(minX) &&
       Number.isFinite(maxX) &&
@@ -95,24 +99,36 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
       maxX > minX &&
       maxY > minY;
 
+    const targetCenter: [number, number] = hasValidBounds
+      ? metersToLngLat((minX + maxX) * 0.5, (minY + maxY) * 0.5, centerLon, centerLat)
+      : [centerLon, centerLat];
+
+    let targetZoom = 16.7;
     if (hasValidBounds) {
-      const sw = metersToLngLat(minX, minY, centerLon, centerLat);
-      const ne = metersToLngLat(maxX, maxY, centerLon, centerLat);
-      map.fitBounds([sw, ne], {
-        padding: { top: 96, bottom: 56, left: 72, right: 72 },
-        maxZoom: 16.8,
-        animate,
-        duration: animate ? 350 : 0,
-      });
+      const spanX = Math.max(80, maxX - minX);
+      const spanY = Math.max(80, maxY - minY);
+      const usableW = Math.max(320, rect.width - 180);
+      const usableH = Math.max(260, rect.height - 200);
+      const targetPxPerMeter = Math.min(usableW / spanX, usableH / spanY);
+      const metersPerWorld = 40075016.686 * Math.cos((centerLat * Math.PI) / 180);
+      // MapLibre GL uses a 512px world base tile size
+      const computedZoom = Math.log2((targetPxPerMeter * metersPerWorld) / 512);
+      targetZoom = Math.max(15.8, Math.min(17.4, computedZoom));
+    }
+
+    map.resize();
+    if (animate) {
+      map.easeTo({ center: targetCenter, zoom: targetZoom, duration: 350 });
     } else {
-      map.jumpTo({ center: [centerLon, centerLat], zoom: 16.4 });
+      map.jumpTo({ center: targetCenter, zoom: targetZoom });
     }
   };
 
   // Initialize MapLibre camera & OSM tile layer once per city
   useEffect(() => {
     const el = containerRef.current;
-    if (!el) return;
+    const outer = viewportRef.current;
+    if (!el || !outer) return;
 
     userInteractedRef.current = false;
 
@@ -125,7 +141,7 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
       container: el,
       style: OSM_RASTER_STYLE,
       center: initialCenter,
-      zoom: 16.4,
+      zoom: 16.7,
       minZoom: 14.5,
       maxZoom: 19.2,
       pitchWithRotate: false,
@@ -136,7 +152,7 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
     mapRef.current = map;
 
     const updateProjection = () => {
-      const rect = el.getBoundingClientRect();
+      const rect = outer.getBoundingClientRect();
       const c = map.project([centerLon, centerLat]);
       const east = map.project(metersToLngLat(100, 0, centerLon, centerLat));
       const north = map.project(metersToLngLat(0, 100, centerLon, centerLat));
@@ -145,8 +161,8 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
         originY: c.y,
         pxPerMeterX: (east.x - c.x) / 100,
         pxPerMeterY: (c.y - north.y) / 100,
-        width: rect.width || 1000,
-        height: rect.height || 700,
+        width: rect.width || window.innerWidth || 1440,
+        height: rect.height || window.innerHeight || 900,
       });
     };
 
@@ -160,26 +176,34 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
 
     map.on('load', () => {
       if (!userInteractedRef.current) {
-        fitCityToScreen(map, false);
+        fitCityToScreen(map, outer, false);
       }
       updateProjection();
     });
     map.on('move', updateProjection);
     map.on('resize', updateProjection);
 
-    fitCityToScreen(map, false);
+    fitCityToScreen(map, outer, false);
     updateProjection();
+
+    const rafId = requestAnimationFrame(() => {
+      if (!userInteractedRef.current) {
+        fitCityToScreen(map, outer, false);
+      }
+      updateProjection();
+    });
 
     const ro = new ResizeObserver(() => {
       map.resize();
       if (!userInteractedRef.current) {
-        fitCityToScreen(map, false);
+        fitCityToScreen(map, outer, false);
       }
       updateProjection();
     });
-    ro.observe(el);
+    ro.observe(outer);
 
     return () => {
+      cancelAnimationFrame(rafId);
       ro.disconnect();
       map.remove();
       mapRef.current = null;
@@ -188,9 +212,9 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
 
   // Allow manual re-center button from HUD
   useEffect(() => {
-    if (recenterSignal <= 0 || !mapRef.current) return;
+    if (recenterSignal <= 0 || !mapRef.current || !viewportRef.current) return;
     userInteractedRef.current = false;
-    fitCityToScreen(mapRef.current, true);
+    fitCityToScreen(mapRef.current, viewportRef.current, true);
   }, [recenterSignal]);
 
   const toScreen = (pt: MeterPoint): [number, number] => [
@@ -300,11 +324,12 @@ export const TrafficViewport: React.FC<TrafficViewportProps> = ({
   }, [graph, proj, pxPerMeter]);
 
   return (
-    <div className="relative w-full h-full overflow-hidden bg-slate-950">
-      {/* MapLibre OSM Tile Base Layer (always mounted for seamless synced pan/zoom) */}
+    <div ref={viewportRef} className="relative w-full h-full overflow-hidden bg-slate-950">
+      {/* MapLibre OSM Tile Base Layer (inline absolute 100% overrides .maplibregl-map { position: relative }) */}
       <div
         ref={containerRef}
-        className={`absolute inset-0 transition-opacity duration-300 ${
+        style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }}
+        className={`transition-opacity duration-300 ${
           mapMode === 'osm' ? 'opacity-100' : 'opacity-0'
         }`}
       />
