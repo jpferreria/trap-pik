@@ -1,0 +1,7573 @@
+{
+  "id": "id-jakarta",
+  "name": "SCBD / Sudirman",
+  "city": "Jakarta",
+  "country": "Indonesia",
+  "countryCode": "ID",
+  "drivingSide": "left",
+  "bbox": [
+    106.807,
+    -6.228,
+    106.813,
+    -6.2235
+  ],
+  "description": "High-density left-hand Jakarta financial district with heavy motorcycle waves.",
+  "trafficProfile": {
+    "spawnRatePerMin": 40,
+    "mix": {
+      "car": 0.36,
+      "motorcycle": 0.44,
+      "van": 0.14,
+      "truck": 0.06
+    },
+    "aggressiveness": 0.64,
+    "baseSpeedKmh": 34
+  },
+  "center": [
+    106.81,
+    -6.22575
+  ],
+  "nodes": [
+    {
+      "id": "6546425193",
+      "lon": 106.811949,
+      "lat": -6.226728,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "6546425204",
+      "lon": 106.810624,
+      "lat": -6.227351,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "309718639",
+      "lon": 106.809377,
+      "lat": -6.223625,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "237767390",
+      "lon": 106.809339,
+      "lat": -6.223154,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "7632404068",
+      "lon": 106.808324,
+      "lat": -6.227112,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "8735646611",
+      "lon": 106.808173,
+      "lat": -6.227167,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "237768520",
+      "lon": 106.807925,
+      "lat": -6.227188,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "5463487938",
+      "lon": 106.80681,
+      "lat": -6.226906,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "5019451860",
+      "lon": 106.807382,
+      "lat": -6.225985,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "237769289",
+      "lon": 106.809014,
+      "lat": -6.225582,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "7105637579",
+      "lon": 106.81299,
+      "lat": -6.227745,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "308983539",
+      "lon": 106.813476,
+      "lat": -6.228484,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "7105527574",
+      "lon": 106.812437,
+      "lat": -6.22626,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "309716804",
+      "lon": 106.812901,
+      "lat": -6.22478,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "309717040",
+      "lon": 106.810649,
+      "lat": -6.225396,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "5192663504",
+      "lon": 106.811949,
+      "lat": -6.225819,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4539223769",
+      "lon": 106.808042,
+      "lat": -6.225906,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "5019451861",
+      "lon": 106.809007,
+      "lat": -6.225889,
+      "hasSignalTag": true,
+      "degree": 3
+    },
+    {
+      "id": "7094757193",
+      "lon": 106.807935,
+      "lat": -6.225844,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "309718013",
+      "lon": 106.810845,
+      "lat": -6.225799,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "5458408698",
+      "lon": 106.811697,
+      "lat": -6.225812,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "309718070",
+      "lon": 106.812021,
+      "lat": -6.22599,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "2360112792",
+      "lon": 106.812885,
+      "lat": -6.227291,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4539286376",
+      "lon": 106.812589,
+      "lat": -6.226729,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4539286373",
+      "lon": 106.812583,
+      "lat": -6.226721,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4539201707",
+      "lon": 106.809399,
+      "lat": -6.225797,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "7632404067",
+      "lon": 106.808067,
+      "lat": -6.227061,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "7241639832",
+      "lon": 106.81216,
+      "lat": -6.226181,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4539273976",
+      "lon": 106.812097,
+      "lat": -6.226639,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "4539286374",
+      "lon": 106.81268,
+      "lat": -6.226265,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "323107072",
+      "lon": 106.812906,
+      "lat": -6.227871,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "5187731155",
+      "lon": 106.81289,
+      "lat": -6.227645,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4540661787",
+      "lon": 106.810642,
+      "lat": -6.225649,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4540661788",
+      "lon": 106.810701,
+      "lat": -6.225759,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4539273974",
+      "lon": 106.812085,
+      "lat": -6.226075,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "5187731154",
+      "lon": 106.813194,
+      "lat": -6.225224,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "4556737640",
+      "lon": 106.812957,
+      "lat": -6.225384,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "8735666600",
+      "lon": 106.806803,
+      "lat": -6.226795,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2360112785",
+      "lon": 106.812374,
+      "lat": -6.226457,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "5187731156",
+      "lon": 106.812962,
+      "lat": -6.227629,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "7241639837",
+      "lon": 106.812179,
+      "lat": -6.226208,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "5205593786",
+      "lon": 106.810088,
+      "lat": -6.223371,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "5205593788",
+      "lon": 106.810557,
+      "lat": -6.223972,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "5379754252",
+      "lon": 106.809951,
+      "lat": -6.223258,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "5187731148",
+      "lon": 106.81296,
+      "lat": -6.224721,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "8340419027",
+      "lon": 106.81305,
+      "lat": -6.22466,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "4539201775",
+      "lon": 106.809106,
+      "lat": -6.224291,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "186860004",
+      "lon": 106.809228,
+      "lat": -6.223885,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4539163440",
+      "lon": 106.81028,
+      "lat": -6.22378,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4539175542",
+      "lon": 106.810494,
+      "lat": -6.224324,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "8735680027",
+      "lon": 106.808952,
+      "lat": -6.228468,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "13776367515",
+      "lon": 106.810539,
+      "lat": -6.225327,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6367365332",
+      "lon": 106.810621,
+      "lat": -6.22584,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6101614451",
+      "lon": 106.808986,
+      "lat": -6.226978,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4503864474",
+      "lon": 106.808999,
+      "lat": -6.226609,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "5377314946",
+      "lon": 106.808951,
+      "lat": -6.228117,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "8735707719",
+      "lon": 106.808951,
+      "lat": -6.228111,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "237768510",
+      "lon": 106.808963,
+      "lat": -6.227157,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4503864475",
+      "lon": 106.808963,
+      "lat": -6.227125,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "5187731149",
+      "lon": 106.81305,
+      "lat": -6.224854,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "4539201698",
+      "lon": 106.810545,
+      "lat": -6.225579,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "1303508643",
+      "lon": 106.810414,
+      "lat": -6.225767,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "7101861446",
+      "lon": 106.810652,
+      "lat": -6.224294,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "6011500202",
+      "lon": 106.810685,
+      "lat": -6.224956,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "6102078263",
+      "lon": 106.810527,
+      "lat": -6.225104,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4539216321",
+      "lon": 106.809024,
+      "lat": -6.225505,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "13776813655",
+      "lon": 106.80904,
+      "lat": -6.225286,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4539201705",
+      "lon": 106.810146,
+      "lat": -6.225797,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4539163430",
+      "lon": 106.809279,
+      "lat": -6.223799,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4513160543",
+      "lon": 106.809077,
+      "lat": -6.224688,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4513160539",
+      "lon": 106.809061,
+      "lat": -6.225007,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "323107070",
+      "lon": 106.812951,
+      "lat": -6.228378,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "4503864472",
+      "lon": 106.810594,
+      "lat": -6.226578,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4503864473",
+      "lon": 106.810575,
+      "lat": -6.227205,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "237764705",
+      "lon": 106.810567,
+      "lat": -6.227683,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4503870236",
+      "lon": 106.810548,
+      "lat": -6.228139,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "4539263391",
+      "lon": 106.810616,
+      "lat": -6.227586,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "10147964081",
+      "lon": 106.807834,
+      "lat": -6.225864,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "237769279",
+      "lon": 106.806738,
+      "lat": -6.226331,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "6315384922",
+      "lon": 106.812029,
+      "lat": -6.225888,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "12032736485",
+      "lon": 106.812093,
+      "lat": -6.225969,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "7105527576",
+      "lon": 106.812297,
+      "lat": -6.226225,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "237764719",
+      "lon": 106.813004,
+      "lat": -6.224942,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "9018819600",
+      "lon": 106.812846,
+      "lat": -6.227869,
+      "hasSignalTag": false,
+      "degree": 1
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_1",
+      "from": "6546425193",
+      "to": "6546425204",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.811949,
+          -6.226728
+        ],
+        [
+          106.811873,
+          -6.22682
+        ],
+        [
+          106.811726,
+          -6.226948
+        ],
+        [
+          106.811547,
+          -6.227052
+        ],
+        [
+          106.811433,
+          -6.227097
+        ],
+        [
+          106.811262,
+          -6.227139
+        ],
+        [
+          106.81118,
+          -6.227158
+        ],
+        [
+          106.810834,
+          -6.227191
+        ],
+        [
+          106.810784,
+          -6.227201
+        ],
+        [
+          106.810731,
+          -6.227219
+        ],
+        [
+          106.810675,
+          -6.227264
+        ],
+        [
+          106.810624,
+          -6.227351
+        ]
+      ]
+    },
+    {
+      "id": "seg_2",
+      "from": "309718639",
+      "to": "237767390",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.809377,
+          -6.223625
+        ],
+        [
+          106.809393,
+          -6.223373
+        ],
+        [
+          106.809367,
+          -6.223217
+        ],
+        [
+          106.809339,
+          -6.223154
+        ]
+      ]
+    },
+    {
+      "id": "seg_3",
+      "from": "7632404068",
+      "to": "8735646611",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.808324,
+          -6.227112
+        ],
+        [
+          106.808173,
+          -6.227167
+        ]
+      ]
+    },
+    {
+      "id": "seg_4",
+      "from": "8735646611",
+      "to": "237768520",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.808173,
+          -6.227167
+        ],
+        [
+          106.807925,
+          -6.227188
+        ]
+      ]
+    },
+    {
+      "id": "seg_5",
+      "from": "237768520",
+      "to": "5463487938",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.807925,
+          -6.227188
+        ],
+        [
+          106.807768,
+          -6.227194
+        ],
+        [
+          106.807582,
+          -6.227189
+        ],
+        [
+          106.807431,
+          -6.227162
+        ],
+        [
+          106.807102,
+          -6.227051
+        ],
+        [
+          106.807052,
+          -6.227031
+        ],
+        [
+          106.80681,
+          -6.226906
+        ]
+      ]
+    },
+    {
+      "id": "seg_6",
+      "from": "5019451860",
+      "to": "237769289",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.807382,
+          -6.225985
+        ],
+        [
+          106.807466,
+          -6.225916
+        ],
+        [
+          106.807695,
+          -6.225846
+        ],
+        [
+          106.807774,
+          -6.22582
+        ],
+        [
+          106.807928,
+          -6.225773
+        ],
+        [
+          106.808278,
+          -6.225726
+        ],
+        [
+          106.808774,
+          -6.225725
+        ],
+        [
+          106.808861,
+          -6.225692
+        ],
+        [
+          106.809014,
+          -6.225582
+        ]
+      ]
+    },
+    {
+      "id": "seg_7",
+      "from": "7105637579",
+      "to": "308983539",
+      "name": "Jalan Widya Chandra V",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.81299,
+          -6.227745
+        ],
+        [
+          106.813053,
+          -6.227894
+        ],
+        [
+          106.813169,
+          -6.228101
+        ],
+        [
+          106.813324,
+          -6.228306
+        ],
+        [
+          106.813476,
+          -6.228484
+        ]
+      ]
+    },
+    {
+      "id": "seg_8",
+      "from": "7105527574",
+      "to": "309716804",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.812437,
+          -6.22626
+        ],
+        [
+          106.812521,
+          -6.226235
+        ],
+        [
+          106.812604,
+          -6.226179
+        ],
+        [
+          106.812688,
+          -6.226082
+        ],
+        [
+          106.812779,
+          -6.22595
+        ],
+        [
+          106.812847,
+          -6.225743
+        ],
+        [
+          106.812849,
+          -6.225583
+        ],
+        [
+          106.812853,
+          -6.225093
+        ],
+        [
+          106.812873,
+          -6.224927
+        ],
+        [
+          106.812887,
+          -6.224826
+        ],
+        [
+          106.812901,
+          -6.22478
+        ]
+      ]
+    },
+    {
+      "id": "seg_9",
+      "from": "309717040",
+      "to": "5192663504",
+      "name": "secondary_link road",
+      "highway": "secondary_link",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.810649,
+          -6.225396
+        ],
+        [
+          106.810671,
+          -6.22556
+        ],
+        [
+          106.8107,
+          -6.225634
+        ],
+        [
+          106.810738,
+          -6.22567
+        ],
+        [
+          106.810784,
+          -6.225696
+        ],
+        [
+          106.810858,
+          -6.22571
+        ],
+        [
+          106.811561,
+          -6.225734
+        ],
+        [
+          106.811734,
+          -6.225732
+        ],
+        [
+          106.81178,
+          -6.225744
+        ],
+        [
+          106.811867,
+          -6.225781
+        ],
+        [
+          106.811949,
+          -6.225819
+        ]
+      ]
+    },
+    {
+      "id": "seg_10",
+      "from": "5019451860",
+      "to": "4539223769",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.807382,
+          -6.225985
+        ],
+        [
+          106.808042,
+          -6.225906
+        ]
+      ]
+    },
+    {
+      "id": "seg_11",
+      "from": "4539223769",
+      "to": "5019451861",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.808042,
+          -6.225906
+        ],
+        [
+          106.80826,
+          -6.225892
+        ],
+        [
+          106.808838,
+          -6.225887
+        ],
+        [
+          106.809007,
+          -6.225889
+        ]
+      ]
+    },
+    {
+      "id": "seg_12",
+      "from": "7094757193",
+      "to": "309718013",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.807935,
+          -6.225844
+        ],
+        [
+          106.808095,
+          -6.225823
+        ],
+        [
+          106.808362,
+          -6.225808
+        ],
+        [
+          106.809785,
+          -6.225818
+        ],
+        [
+          106.810845,
+          -6.225799
+        ]
+      ]
+    },
+    {
+      "id": "seg_13",
+      "from": "309718013",
+      "to": "5458408698",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810845,
+          -6.225799
+        ],
+        [
+          106.811697,
+          -6.225812
+        ]
+      ]
+    },
+    {
+      "id": "seg_14",
+      "from": "5458408698",
+      "to": "309718070",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.811697,
+          -6.225812
+        ],
+        [
+          106.811772,
+          -6.225847
+        ],
+        [
+          106.811828,
+          -6.225861
+        ],
+        [
+          106.811881,
+          -6.225886
+        ],
+        [
+          106.811913,
+          -6.225911
+        ],
+        [
+          106.812021,
+          -6.22599
+        ]
+      ]
+    },
+    {
+      "id": "seg_15",
+      "from": "2360112792",
+      "to": "4539286376",
+      "name": "Jalan Widya Chandra V",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 3,
+      "coords": [
+        [
+          106.812885,
+          -6.227291
+        ],
+        [
+          106.812836,
+          -6.227181
+        ],
+        [
+          106.812812,
+          -6.227127
+        ],
+        [
+          106.812768,
+          -6.227037
+        ],
+        [
+          106.812659,
+          -6.226833
+        ],
+        [
+          106.812589,
+          -6.226729
+        ]
+      ]
+    },
+    {
+      "id": "seg_16",
+      "from": "4539286376",
+      "to": "4539286373",
+      "name": "Jalan Widya Chandra V",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 3,
+      "coords": [
+        [
+          106.812589,
+          -6.226729
+        ],
+        [
+          106.812583,
+          -6.226721
+        ]
+      ]
+    },
+    {
+      "id": "seg_17",
+      "from": "4539201707",
+      "to": "237769289",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.809399,
+          -6.225797
+        ],
+        [
+          106.809252,
+          -6.225787
+        ],
+        [
+          106.809164,
+          -6.225733
+        ],
+        [
+          106.809014,
+          -6.225582
+        ]
+      ]
+    },
+    {
+      "id": "seg_18",
+      "from": "4539223769",
+      "to": "7632404067",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.808042,
+          -6.225906
+        ],
+        [
+          106.808064,
+          -6.225994
+        ],
+        [
+          106.808061,
+          -6.226344
+        ],
+        [
+          106.808061,
+          -6.22636
+        ],
+        [
+          106.808067,
+          -6.227061
+        ]
+      ]
+    },
+    {
+      "id": "seg_19",
+      "from": "7241639832",
+      "to": "4539273976",
+      "name": "secondary_link road",
+      "highway": "secondary_link",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.81216,
+          -6.226181
+        ],
+        [
+          106.8122,
+          -6.22633
+        ],
+        [
+          106.812198,
+          -6.226414
+        ],
+        [
+          106.812159,
+          -6.226512
+        ],
+        [
+          106.812097,
+          -6.226639
+        ]
+      ]
+    },
+    {
+      "id": "seg_20",
+      "from": "4539286373",
+      "to": "4539273976",
+      "name": "secondary_link road",
+      "highway": "secondary_link",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812583,
+          -6.226721
+        ],
+        [
+          106.812399,
+          -6.226627
+        ],
+        [
+          106.812292,
+          -6.226613
+        ],
+        [
+          106.812208,
+          -6.226616
+        ],
+        [
+          106.812097,
+          -6.226639
+        ]
+      ]
+    },
+    {
+      "id": "seg_21",
+      "from": "4539286374",
+      "to": "4539286376",
+      "name": "secondary_link road",
+      "highway": "secondary_link",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.81268,
+          -6.226265
+        ],
+        [
+          106.812562,
+          -6.22642
+        ],
+        [
+          106.812548,
+          -6.226469
+        ],
+        [
+          106.81254,
+          -6.226546
+        ],
+        [
+          106.812589,
+          -6.226729
+        ]
+      ]
+    },
+    {
+      "id": "seg_22",
+      "from": "323107072",
+      "to": "5187731155",
+      "name": "Jalan Widya Chandra VIII",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812906,
+          -6.227871
+        ],
+        [
+          106.812898,
+          -6.227753
+        ],
+        [
+          106.81289,
+          -6.227645
+        ]
+      ]
+    },
+    {
+      "id": "seg_23",
+      "from": "5187731155",
+      "to": "2360112792",
+      "name": "Jalan Widya Chandra VIII",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.81289,
+          -6.227645
+        ],
+        [
+          106.81287,
+          -6.227473
+        ],
+        [
+          106.812885,
+          -6.227291
+        ]
+      ]
+    },
+    {
+      "id": "seg_24",
+      "from": "4540661787",
+      "to": "4540661788",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.810642,
+          -6.225649
+        ],
+        [
+          106.810701,
+          -6.225759
+        ]
+      ]
+    },
+    {
+      "id": "seg_25",
+      "from": "4540661788",
+      "to": "4539273974",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.810701,
+          -6.225759
+        ],
+        [
+          106.810765,
+          -6.225848
+        ],
+        [
+          106.810825,
+          -6.225876
+        ],
+        [
+          106.810879,
+          -6.225885
+        ],
+        [
+          106.811025,
+          -6.225884
+        ],
+        [
+          106.811234,
+          -6.225879
+        ],
+        [
+          106.811601,
+          -6.225884
+        ],
+        [
+          106.811719,
+          -6.2259
+        ],
+        [
+          106.811854,
+          -6.225951
+        ],
+        [
+          106.811948,
+          -6.226009
+        ],
+        [
+          106.812085,
+          -6.226075
+        ]
+      ]
+    },
+    {
+      "id": "seg_26",
+      "from": "5187731154",
+      "to": "4556737640",
+      "name": "secondary_link road",
+      "highway": "secondary_link",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.813194,
+          -6.225224
+        ],
+        [
+          106.813144,
+          -6.225199
+        ],
+        [
+          106.813073,
+          -6.225193
+        ],
+        [
+          106.813036,
+          -6.225215
+        ],
+        [
+          106.812985,
+          -6.225252
+        ],
+        [
+          106.812957,
+          -6.225384
+        ]
+      ]
+    },
+    {
+      "id": "seg_27",
+      "from": "7632404068",
+      "to": "7632404067",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.808324,
+          -6.227112
+        ],
+        [
+          106.808067,
+          -6.227061
+        ]
+      ]
+    },
+    {
+      "id": "seg_28",
+      "from": "7632404067",
+      "to": "8735666600",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.808067,
+          -6.227061
+        ],
+        [
+          106.807805,
+          -6.22704
+        ],
+        [
+          106.80758,
+          -6.227035
+        ],
+        [
+          106.807494,
+          -6.227019
+        ],
+        [
+          106.807175,
+          -6.226917
+        ],
+        [
+          106.806962,
+          -6.226856
+        ],
+        [
+          106.806902,
+          -6.226833
+        ],
+        [
+          106.806803,
+          -6.226795
+        ]
+      ]
+    },
+    {
+      "id": "seg_29",
+      "from": "2360112785",
+      "to": "4539286373",
+      "name": "Jalan Widya Chandra V",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812374,
+          -6.226457
+        ],
+        [
+          106.812583,
+          -6.226721
+        ]
+      ]
+    },
+    {
+      "id": "seg_30",
+      "from": "5187731155",
+      "to": "5187731156",
+      "name": "tertiary_link road",
+      "highway": "tertiary_link",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.81289,
+          -6.227645
+        ],
+        [
+          106.812915,
+          -6.227634
+        ],
+        [
+          106.812937,
+          -6.227631
+        ],
+        [
+          106.812962,
+          -6.227629
+        ]
+      ]
+    },
+    {
+      "id": "seg_31",
+      "from": "7241639837",
+      "to": "2360112785",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812179,
+          -6.226208
+        ],
+        [
+          106.812374,
+          -6.226457
+        ]
+      ]
+    },
+    {
+      "id": "seg_32",
+      "from": "5205593786",
+      "to": "5205593788",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810088,
+          -6.223371
+        ],
+        [
+          106.810266,
+          -6.223513
+        ],
+        [
+          106.810455,
+          -6.223769
+        ],
+        [
+          106.810557,
+          -6.223972
+        ]
+      ]
+    },
+    {
+      "id": "seg_33",
+      "from": "309718639",
+      "to": "5379754252",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.809377,
+          -6.223625
+        ],
+        [
+          106.809584,
+          -6.223295
+        ],
+        [
+          106.809651,
+          -6.223242
+        ],
+        [
+          106.809747,
+          -6.223211
+        ],
+        [
+          106.809838,
+          -6.223212
+        ],
+        [
+          106.809951,
+          -6.223258
+        ]
+      ]
+    },
+    {
+      "id": "seg_34",
+      "from": "5187731148",
+      "to": "8340419027",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.81296,
+          -6.224721
+        ],
+        [
+          106.81305,
+          -6.22466
+        ]
+      ]
+    },
+    {
+      "id": "seg_35",
+      "from": "4539201775",
+      "to": "186860004",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.809106,
+          -6.224291
+        ],
+        [
+          106.809121,
+          -6.224178
+        ],
+        [
+          106.809162,
+          -6.224018
+        ],
+        [
+          106.809228,
+          -6.223885
+        ]
+      ]
+    },
+    {
+      "id": "seg_36",
+      "from": "4539163440",
+      "to": "4539175542",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.81028,
+          -6.22378
+        ],
+        [
+          106.810391,
+          -6.224037
+        ],
+        [
+          106.810453,
+          -6.224191
+        ],
+        [
+          106.810491,
+          -6.224309
+        ],
+        [
+          106.810494,
+          -6.224324
+        ]
+      ]
+    },
+    {
+      "id": "seg_37",
+      "from": "8735680027",
+      "to": "237768520",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.808952,
+          -6.228468
+        ],
+        [
+          106.808845,
+          -6.228379
+        ],
+        [
+          106.808777,
+          -6.228359
+        ],
+        [
+          106.80814,
+          -6.228347
+        ],
+        [
+          106.808059,
+          -6.228333
+        ],
+        [
+          106.807951,
+          -6.228258
+        ],
+        [
+          106.8079,
+          -6.22817
+        ],
+        [
+          106.807886,
+          -6.228071
+        ],
+        [
+          106.807892,
+          -6.227966
+        ],
+        [
+          106.807928,
+          -6.227711
+        ],
+        [
+          106.807947,
+          -6.227623
+        ],
+        [
+          106.80798,
+          -6.227473
+        ],
+        [
+          106.807998,
+          -6.227365
+        ],
+        [
+          106.807992,
+          -6.227281
+        ],
+        [
+          106.807925,
+          -6.227188
+        ]
+      ]
+    },
+    {
+      "id": "seg_38",
+      "from": "13776367515",
+      "to": "6367365332",
+      "name": "secondary_link road",
+      "highway": "secondary_link",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.810539,
+          -6.225327
+        ],
+        [
+          106.810594,
+          -6.225669
+        ],
+        [
+          106.810621,
+          -6.22584
+        ]
+      ]
+    },
+    {
+      "id": "seg_39",
+      "from": "309717040",
+      "to": "4540661787",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810649,
+          -6.225396
+        ],
+        [
+          106.810642,
+          -6.225649
+        ]
+      ]
+    },
+    {
+      "id": "seg_40",
+      "from": "4540661787",
+      "to": "6367365332",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.810642,
+          -6.225649
+        ],
+        [
+          106.810621,
+          -6.22584
+        ]
+      ]
+    },
+    {
+      "id": "seg_41",
+      "from": "6101614451",
+      "to": "4503864474",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.808986,
+          -6.226978
+        ],
+        [
+          106.808998,
+          -6.226667
+        ],
+        [
+          106.808999,
+          -6.226609
+        ]
+      ]
+    },
+    {
+      "id": "seg_42",
+      "from": "5377314946",
+      "to": "8735707719",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.808951,
+          -6.228117
+        ],
+        [
+          106.808951,
+          -6.228111
+        ]
+      ]
+    },
+    {
+      "id": "seg_43",
+      "from": "8735707719",
+      "to": "237768510",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.808951,
+          -6.228111
+        ],
+        [
+          106.80895,
+          -6.227988
+        ],
+        [
+          106.808963,
+          -6.227157
+        ]
+      ]
+    },
+    {
+      "id": "seg_44",
+      "from": "237768510",
+      "to": "4503864475",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.808963,
+          -6.227157
+        ],
+        [
+          106.808963,
+          -6.227125
+        ]
+      ]
+    },
+    {
+      "id": "seg_45",
+      "from": "5187731148",
+      "to": "5187731149",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.81296,
+          -6.224721
+        ],
+        [
+          106.81305,
+          -6.224854
+        ]
+      ]
+    },
+    {
+      "id": "seg_46",
+      "from": "309716804",
+      "to": "5187731148",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.812901,
+          -6.22478
+        ],
+        [
+          106.81296,
+          -6.224721
+        ]
+      ]
+    },
+    {
+      "id": "seg_47",
+      "from": "4539201698",
+      "to": "1303508643",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.810545,
+          -6.225579
+        ],
+        [
+          106.810541,
+          -6.225641
+        ],
+        [
+          106.810477,
+          -6.225725
+        ],
+        [
+          106.810414,
+          -6.225767
+        ]
+      ]
+    },
+    {
+      "id": "seg_48",
+      "from": "7101861446",
+      "to": "6011500202",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810652,
+          -6.224294
+        ],
+        [
+          106.810682,
+          -6.224466
+        ],
+        [
+          106.810687,
+          -6.224874
+        ],
+        [
+          106.810686,
+          -6.22492
+        ],
+        [
+          106.810685,
+          -6.224956
+        ]
+      ]
+    },
+    {
+      "id": "seg_49",
+      "from": "6102078263",
+      "to": "13776367515",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810527,
+          -6.225104
+        ],
+        [
+          106.810539,
+          -6.225327
+        ]
+      ]
+    },
+    {
+      "id": "seg_50",
+      "from": "4539216321",
+      "to": "13776813655",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          106.809024,
+          -6.225505
+        ],
+        [
+          106.809029,
+          -6.225435
+        ],
+        [
+          106.809035,
+          -6.225354
+        ],
+        [
+          106.80904,
+          -6.225286
+        ]
+      ]
+    },
+    {
+      "id": "seg_51",
+      "from": "5019451861",
+      "to": "237769289",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          106.809007,
+          -6.225889
+        ],
+        [
+          106.809014,
+          -6.225582
+        ]
+      ]
+    },
+    {
+      "id": "seg_52",
+      "from": "4503864474",
+      "to": "5019451861",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.808999,
+          -6.226609
+        ],
+        [
+          106.809007,
+          -6.225889
+        ]
+      ]
+    },
+    {
+      "id": "seg_53",
+      "from": "4539201705",
+      "to": "4539201707",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810146,
+          -6.225797
+        ],
+        [
+          106.809399,
+          -6.225797
+        ]
+      ]
+    },
+    {
+      "id": "seg_54",
+      "from": "1303508643",
+      "to": "4539201705",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.810414,
+          -6.225767
+        ],
+        [
+          106.810349,
+          -6.22579
+        ],
+        [
+          106.810206,
+          -6.225795
+        ],
+        [
+          106.810146,
+          -6.225797
+        ]
+      ]
+    },
+    {
+      "id": "seg_55",
+      "from": "13776367515",
+      "to": "4539201698",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.810539,
+          -6.225327
+        ],
+        [
+          106.810545,
+          -6.225579
+        ]
+      ]
+    },
+    {
+      "id": "seg_56",
+      "from": "4539175542",
+      "to": "6102078263",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810494,
+          -6.224324
+        ],
+        [
+          106.810524,
+          -6.224921
+        ],
+        [
+          106.810527,
+          -6.225104
+        ]
+      ]
+    },
+    {
+      "id": "seg_57",
+      "from": "5205593786",
+      "to": "4539163440",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810088,
+          -6.223371
+        ],
+        [
+          106.81028,
+          -6.22378
+        ]
+      ]
+    },
+    {
+      "id": "seg_58",
+      "from": "4539163430",
+      "to": "309718639",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.809279,
+          -6.223799
+        ],
+        [
+          106.809377,
+          -6.223625
+        ]
+      ]
+    },
+    {
+      "id": "seg_59",
+      "from": "186860004",
+      "to": "4539163430",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.809228,
+          -6.223885
+        ],
+        [
+          106.809279,
+          -6.223799
+        ]
+      ]
+    },
+    {
+      "id": "seg_60",
+      "from": "4513160543",
+      "to": "4539201775",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          106.809077,
+          -6.224688
+        ],
+        [
+          106.809106,
+          -6.224291
+        ]
+      ]
+    },
+    {
+      "id": "seg_61",
+      "from": "4513160539",
+      "to": "4513160543",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          106.809061,
+          -6.225007
+        ],
+        [
+          106.809077,
+          -6.224688
+        ]
+      ]
+    },
+    {
+      "id": "seg_62",
+      "from": "13776813655",
+      "to": "4513160539",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          106.80904,
+          -6.225286
+        ],
+        [
+          106.809048,
+          -6.225178
+        ],
+        [
+          106.809056,
+          -6.225072
+        ],
+        [
+          106.809061,
+          -6.225007
+        ]
+      ]
+    },
+    {
+      "id": "seg_63",
+      "from": "237769289",
+      "to": "4539216321",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          106.809014,
+          -6.225582
+        ],
+        [
+          106.809024,
+          -6.225505
+        ]
+      ]
+    },
+    {
+      "id": "seg_64",
+      "from": "4503864475",
+      "to": "6101614451",
+      "name": "Sudirman Central Business District Northway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.808963,
+          -6.227125
+        ],
+        [
+          106.808986,
+          -6.226978
+        ]
+      ]
+    },
+    {
+      "id": "seg_65",
+      "from": "6011500202",
+      "to": "309717040",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810685,
+          -6.224956
+        ],
+        [
+          106.810685,
+          -6.224986
+        ],
+        [
+          106.810649,
+          -6.225396
+        ]
+      ]
+    },
+    {
+      "id": "seg_66",
+      "from": "323107070",
+      "to": "323107072",
+      "name": "Jalan Widya Chandra VIII",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812951,
+          -6.228378
+        ],
+        [
+          106.812906,
+          -6.227871
+        ]
+      ]
+    },
+    {
+      "id": "seg_67",
+      "from": "4503864472",
+      "to": "4503864473",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.810594,
+          -6.226578
+        ],
+        [
+          106.810582,
+          -6.227053
+        ],
+        [
+          106.810575,
+          -6.227205
+        ]
+      ]
+    },
+    {
+      "id": "seg_68",
+      "from": "4503864473",
+      "to": "237764705",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.810575,
+          -6.227205
+        ],
+        [
+          106.810568,
+          -6.227436
+        ],
+        [
+          106.810567,
+          -6.227683
+        ]
+      ]
+    },
+    {
+      "id": "seg_69",
+      "from": "237764705",
+      "to": "4503870236",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          106.810567,
+          -6.227683
+        ],
+        [
+          106.810548,
+          -6.228139
+        ]
+      ]
+    },
+    {
+      "id": "seg_70",
+      "from": "4539263391",
+      "to": "237764705",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.810616,
+          -6.227586
+        ],
+        [
+          106.810567,
+          -6.227683
+        ]
+      ]
+    },
+    {
+      "id": "seg_71",
+      "from": "2360112792",
+      "to": "5187731156",
+      "name": "Jalan Widya Chandra V",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812885,
+          -6.227291
+        ],
+        [
+          106.812936,
+          -6.227466
+        ],
+        [
+          106.812962,
+          -6.227629
+        ]
+      ]
+    },
+    {
+      "id": "seg_72",
+      "from": "4556737640",
+      "to": "4539286374",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.812957,
+          -6.225384
+        ],
+        [
+          106.81295,
+          -6.225584
+        ],
+        [
+          106.812946,
+          -6.225736
+        ],
+        [
+          106.812909,
+          -6.22593
+        ],
+        [
+          106.812864,
+          -6.226044
+        ],
+        [
+          106.812797,
+          -6.226138
+        ],
+        [
+          106.81268,
+          -6.226265
+        ]
+      ]
+    },
+    {
+      "id": "seg_73",
+      "from": "4539286374",
+      "to": "2360112785",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.81268,
+          -6.226265
+        ],
+        [
+          106.812374,
+          -6.226457
+        ]
+      ]
+    },
+    {
+      "id": "seg_74",
+      "from": "4539273976",
+      "to": "6546425193",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.812097,
+          -6.226639
+        ],
+        [
+          106.811949,
+          -6.226728
+        ]
+      ]
+    },
+    {
+      "id": "seg_75",
+      "from": "2360112785",
+      "to": "4539273976",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.812374,
+          -6.226457
+        ],
+        [
+          106.812097,
+          -6.226639
+        ]
+      ]
+    },
+    {
+      "id": "seg_76",
+      "from": "237768510",
+      "to": "7632404068",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.808963,
+          -6.227157
+        ],
+        [
+          106.808871,
+          -6.22713
+        ],
+        [
+          106.808818,
+          -6.227115
+        ],
+        [
+          106.808742,
+          -6.227109
+        ],
+        [
+          106.808324,
+          -6.227112
+        ]
+      ]
+    },
+    {
+      "id": "seg_77",
+      "from": "10147964081",
+      "to": "7094757193",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.807834,
+          -6.225864
+        ],
+        [
+          106.807935,
+          -6.225844
+        ]
+      ]
+    },
+    {
+      "id": "seg_78",
+      "from": "6367365332",
+      "to": "4503864472",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.810621,
+          -6.22584
+        ],
+        [
+          106.810621,
+          -6.225886
+        ],
+        [
+          106.810594,
+          -6.226578
+        ]
+      ]
+    },
+    {
+      "id": "seg_79",
+      "from": "237769279",
+      "to": "5019451860",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          106.806738,
+          -6.226331
+        ],
+        [
+          106.806893,
+          -6.226227
+        ],
+        [
+          106.806971,
+          -6.226176
+        ],
+        [
+          106.807208,
+          -6.226051
+        ],
+        [
+          106.807382,
+          -6.225985
+        ]
+      ]
+    },
+    {
+      "id": "seg_80",
+      "from": "5205593788",
+      "to": "7101861446",
+      "name": "Sudirman Central Business District Southway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810557,
+          -6.223972
+        ],
+        [
+          106.810602,
+          -6.224097
+        ],
+        [
+          106.810652,
+          -6.224294
+        ]
+      ]
+    },
+    {
+      "id": "seg_81",
+      "from": "5192663504",
+      "to": "6315384922",
+      "name": "secondary_link road",
+      "highway": "secondary_link",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.811949,
+          -6.225819
+        ],
+        [
+          106.812029,
+          -6.225888
+        ]
+      ]
+    },
+    {
+      "id": "seg_82",
+      "from": "6315384922",
+      "to": "12032736485",
+      "name": "secondary_link road",
+      "highway": "secondary_link",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812029,
+          -6.225888
+        ],
+        [
+          106.812071,
+          -6.225942
+        ],
+        [
+          106.812093,
+          -6.225969
+        ]
+      ]
+    },
+    {
+      "id": "seg_83",
+      "from": "12032736485",
+      "to": "7105527576",
+      "name": "secondary_link road",
+      "highway": "secondary_link",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812093,
+          -6.225969
+        ],
+        [
+          106.812183,
+          -6.22608
+        ],
+        [
+          106.812297,
+          -6.226225
+        ]
+      ]
+    },
+    {
+      "id": "seg_84",
+      "from": "309718070",
+      "to": "4539273974",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812021,
+          -6.22599
+        ],
+        [
+          106.812085,
+          -6.226075
+        ]
+      ]
+    },
+    {
+      "id": "seg_85",
+      "from": "7105527576",
+      "to": "7105527574",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.812297,
+          -6.226225
+        ],
+        [
+          106.812344,
+          -6.226259
+        ],
+        [
+          106.812437,
+          -6.22626
+        ]
+      ]
+    },
+    {
+      "id": "seg_86",
+      "from": "4539273974",
+      "to": "7241639832",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          106.812085,
+          -6.226075
+        ],
+        [
+          106.81216,
+          -6.226181
+        ]
+      ]
+    },
+    {
+      "id": "seg_87",
+      "from": "7241639832",
+      "to": "7241639837",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          106.81216,
+          -6.226181
+        ],
+        [
+          106.812179,
+          -6.226208
+        ]
+      ]
+    },
+    {
+      "id": "seg_88",
+      "from": "6546425204",
+      "to": "4539263391",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.810624,
+          -6.227351
+        ],
+        [
+          106.810616,
+          -6.227586
+        ]
+      ]
+    },
+    {
+      "id": "seg_89",
+      "from": "237764719",
+      "to": "309716804",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.813004,
+          -6.224942
+        ],
+        [
+          106.812901,
+          -6.22478
+        ]
+      ]
+    },
+    {
+      "id": "seg_90",
+      "from": "237764719",
+      "to": "4556737640",
+      "name": "Sudirman Central Business District Westway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.813004,
+          -6.224942
+        ],
+        [
+          106.81298,
+          -6.225004
+        ],
+        [
+          106.812953,
+          -6.225116
+        ],
+        [
+          106.812957,
+          -6.225384
+        ]
+      ]
+    },
+    {
+      "id": "seg_91",
+      "from": "5187731156",
+      "to": "7105637579",
+      "name": "Jalan Widya Chandra V",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812962,
+          -6.227629
+        ],
+        [
+          106.81299,
+          -6.227745
+        ]
+      ]
+    },
+    {
+      "id": "seg_92",
+      "from": "8735646611",
+      "to": "8735707719",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          106.808173,
+          -6.227167
+        ],
+        [
+          106.808114,
+          -6.227241
+        ],
+        [
+          106.808081,
+          -6.227302
+        ],
+        [
+          106.808057,
+          -6.227354
+        ],
+        [
+          106.808004,
+          -6.227644
+        ],
+        [
+          106.807979,
+          -6.227853
+        ],
+        [
+          106.80797,
+          -6.228173
+        ],
+        [
+          106.808007,
+          -6.228241
+        ],
+        [
+          106.808107,
+          -6.228304
+        ],
+        [
+          106.808351,
+          -6.228317
+        ],
+        [
+          106.808668,
+          -6.228327
+        ],
+        [
+          106.80874,
+          -6.228325
+        ],
+        [
+          106.80879,
+          -6.228304
+        ],
+        [
+          106.808886,
+          -6.228232
+        ],
+        [
+          106.808951,
+          -6.228111
+        ]
+      ]
+    },
+    {
+      "id": "seg_93",
+      "from": "5019451860",
+      "to": "10147964081",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.807382,
+          -6.225985
+        ],
+        [
+          106.807834,
+          -6.225864
+        ]
+      ]
+    },
+    {
+      "id": "seg_94",
+      "from": "9018819600",
+      "to": "323107072",
+      "name": "Jalan Tulodong Bawah X",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          106.812846,
+          -6.227869
+        ],
+        [
+          106.812906,
+          -6.227871
+        ]
+      ]
+    },
+    {
+      "id": "seg_95",
+      "from": "5458408698",
+      "to": "12032736485",
+      "name": "Sudirman Central Business District Eastway",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          106.811697,
+          -6.225812
+        ],
+        [
+          106.81178,
+          -6.225808
+        ],
+        [
+          106.811838,
+          -6.225821
+        ],
+        [
+          106.8119,
+          -6.22585
+        ],
+        [
+          106.811989,
+          -6.225915
+        ],
+        [
+          106.812093,
+          -6.225969
+        ]
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "113880139",
+      "name": "Menara Mandiri",
+      "coords": [
+        [
+          106.807849,
+          -6.224417
+        ],
+        [
+          106.807906,
+          -6.224381
+        ],
+        [
+          106.808175,
+          -6.224213
+        ],
+        [
+          106.807969,
+          -6.223892
+        ],
+        [
+          106.807645,
+          -6.224096
+        ],
+        [
+          106.807849,
+          -6.224417
+        ]
+      ]
+    },
+    {
+      "id": "114060789",
+      "coords": [
+        [
+          106.807615,
+          -6.224773
+        ],
+        [
+          106.807939,
+          -6.225278
+        ],
+        [
+          106.807993,
+          -6.225244
+        ],
+        [
+          106.808014,
+          -6.225276
+        ],
+        [
+          106.80861,
+          -6.224898
+        ],
+        [
+          106.808265,
+          -6.22436
+        ],
+        [
+          106.807997,
+          -6.22453
+        ],
+        [
+          106.807947,
+          -6.224562
+        ],
+        [
+          106.807615,
+          -6.224773
+        ]
+      ]
+    },
+    {
+      "id": "121870254",
+      "name": "Electronic City",
+      "coords": [
+        [
+          106.811023,
+          -6.226606
+        ],
+        [
+          106.810903,
+          -6.226602
+        ],
+        [
+          106.810923,
+          -6.226014
+        ],
+        [
+          106.811064,
+          -6.226019
+        ],
+        [
+          106.811065,
+          -6.225992
+        ],
+        [
+          106.811728,
+          -6.226014
+        ],
+        [
+          106.811707,
+          -6.226625
+        ],
+        [
+          106.81129,
+          -6.226611
+        ],
+        [
+          106.811284,
+          -6.226788
+        ],
+        [
+          106.811017,
+          -6.22678
+        ],
+        [
+          106.811023,
+          -6.226606
+        ]
+      ]
+    },
+    {
+      "id": "122152224",
+      "name": "Gedung Artha Graha",
+      "coords": [
+        [
+          106.810819,
+          -6.22444
+        ],
+        [
+          106.810835,
+          -6.224837
+        ],
+        [
+          106.811324,
+          -6.224819
+        ],
+        [
+          106.811308,
+          -6.224422
+        ],
+        [
+          106.810819,
+          -6.22444
+        ]
+      ]
+    },
+    {
+      "id": "123422055",
+      "name": "SCBD Fairgrounds",
+      "coords": [
+        [
+          106.807729,
+          -6.226087
+        ],
+        [
+          106.807211,
+          -6.22612
+        ],
+        [
+          106.807047,
+          -6.226279
+        ],
+        [
+          106.806948,
+          -6.22632
+        ],
+        [
+          106.806858,
+          -6.226396
+        ],
+        [
+          106.806854,
+          -6.226654
+        ],
+        [
+          106.806967,
+          -6.226648
+        ],
+        [
+          106.807072,
+          -6.22676
+        ],
+        [
+          106.807174,
+          -6.22679
+        ],
+        [
+          106.80772,
+          -6.226866
+        ],
+        [
+          106.807726,
+          -6.22651
+        ],
+        [
+          106.807728,
+          -6.22627
+        ],
+        [
+          106.807729,
+          -6.226087
+        ]
+      ]
+    },
+    {
+      "id": "125583159",
+      "name": "Pacific Place Mall",
+      "coords": [
+        [
+          106.810357,
+          -6.224233
+        ],
+        [
+          106.810404,
+          -6.224368
+        ],
+        [
+          106.810405,
+          -6.224451
+        ],
+        [
+          106.810406,
+          -6.224511
+        ],
+        [
+          106.810433,
+          -6.224511
+        ],
+        [
+          106.810433,
+          -6.22457
+        ],
+        [
+          106.810404,
+          -6.22457
+        ],
+        [
+          106.810405,
+          -6.224658
+        ],
+        [
+          106.810398,
+          -6.224658
+        ],
+        [
+          106.810398,
+          -6.224608
+        ],
+        [
+          106.810346,
+          -6.224608
+        ],
+        [
+          106.810348,
+          -6.22488
+        ],
+        [
+          106.810348,
+          -6.224922
+        ],
+        [
+          106.810351,
+          -6.225304
+        ],
+        [
+          106.810353,
+          -6.225481
+        ],
+        [
+          106.810345,
+          -6.225493
+        ],
+        [
+          106.810333,
+          -6.225501
+        ],
+        [
+          106.809357,
+          -6.2255
+        ],
+        [
+          106.809349,
+          -6.225495
+        ],
+        [
+          106.809345,
+          -6.225485
+        ],
+        [
+          106.809354,
+          -6.224862
+        ],
+        [
+          106.809357,
+          -6.224625
+        ],
+        [
+          106.809315,
+          -6.224625
+        ],
+        [
+          106.809314,
+          -6.224672
+        ],
+        [
+          106.809285,
+          -6.224672
+        ],
+        [
+          106.809285,
+          -6.224653
+        ],
+        [
+          106.809299,
+          -6.224654
+        ],
+        [
+          106.8093,
+          -6.224581
+        ],
+        [
+          106.809275,
+          -6.224581
+        ],
+        [
+          106.809276,
+          -6.224507
+        ],
+        [
+          106.809301,
+          -6.224507
+        ],
+        [
+          106.809367,
+          -6.224371
+        ],
+        [
+          106.809478,
+          -6.224145
+        ],
+        [
+          106.809608,
+          -6.224425
+        ],
+        [
+          106.809769,
+          -6.224525
+        ],
+        [
+          106.809806,
+          -6.224465
+        ],
+        [
+          106.809881,
+          -6.224464
+        ],
+        [
+          106.809881,
+          -6.224424
+        ],
+        [
+          106.810084,
+          -6.224421
+        ],
+        [
+          106.810085,
+          -6.224462
+        ],
+        [
+          106.810124,
+          -6.224461
+        ],
+        [
+          106.810153,
+          -6.22454
+        ],
+        [
+          106.810388,
+          -6.224455
+        ],
+        [
+          106.81023,
+          -6.22407
+        ],
+        [
+          106.810241,
+          -6.224053
+        ],
+        [
+          106.810357,
+          -6.224233
+        ]
+      ]
+    },
+    {
+      "id": "157344787",
+      "name": "Kantor Lurah Senayan",
+      "coords": [
+        [
+          106.8126,
+          -6.227638
+        ],
+        [
+          106.812597,
+          -6.227753
+        ],
+        [
+          106.81276,
+          -6.227756
+        ],
+        [
+          106.812763,
+          -6.227642
+        ],
+        [
+          106.8126,
+          -6.227638
+        ]
+      ]
+    },
+    {
+      "id": "157344788",
+      "coords": [
+        [
+          106.812189,
+          -6.224101
+        ],
+        [
+          106.81175,
+          -6.224382
+        ],
+        [
+          106.811914,
+          -6.224635
+        ],
+        [
+          106.812353,
+          -6.224354
+        ],
+        [
+          106.812247,
+          -6.224189
+        ],
+        [
+          106.812189,
+          -6.224101
+        ]
+      ]
+    },
+    {
+      "id": "157344791",
+      "name": "Puskesmas Senayan",
+      "coords": [
+        [
+          106.812769,
+          -6.227604
+        ],
+        [
+          106.812765,
+          -6.227761
+        ],
+        [
+          106.812861,
+          -6.227763
+        ],
+        [
+          106.812865,
+          -6.227607
+        ],
+        [
+          106.812769,
+          -6.227604
+        ]
+      ]
+    },
+    {
+      "id": "189016559",
+      "name": "SCBD Suites",
+      "coords": [
+        [
+          106.81184,
+          -6.225473
+        ],
+        [
+          106.811842,
+          -6.225567
+        ],
+        [
+          106.811855,
+          -6.225567
+        ],
+        [
+          106.811855,
+          -6.225613
+        ],
+        [
+          106.811888,
+          -6.225613
+        ],
+        [
+          106.811888,
+          -6.225628
+        ],
+        [
+          106.811908,
+          -6.225627
+        ],
+        [
+          106.811909,
+          -6.225663
+        ],
+        [
+          106.811945,
+          -6.225663
+        ],
+        [
+          106.811946,
+          -6.225675
+        ],
+        [
+          106.812022,
+          -6.225674
+        ],
+        [
+          106.812022,
+          -6.225655
+        ],
+        [
+          106.812056,
+          -6.225655
+        ],
+        [
+          106.812056,
+          -6.225618
+        ],
+        [
+          106.812074,
+          -6.225618
+        ],
+        [
+          106.812073,
+          -6.225606
+        ],
+        [
+          106.812112,
+          -6.225605
+        ],
+        [
+          106.812111,
+          -6.225564
+        ],
+        [
+          106.812128,
+          -6.225564
+        ],
+        [
+          106.812127,
+          -6.225475
+        ],
+        [
+          106.81211,
+          -6.225475
+        ],
+        [
+          106.812109,
+          -6.225428
+        ],
+        [
+          106.812074,
+          -6.225428
+        ],
+        [
+          106.812074,
+          -6.225417
+        ],
+        [
+          106.812053,
+          -6.225417
+        ],
+        [
+          106.812053,
+          -6.225386
+        ],
+        [
+          106.812017,
+          -6.225387
+        ],
+        [
+          106.812017,
+          -6.22537
+        ],
+        [
+          106.811941,
+          -6.225371
+        ],
+        [
+          106.811941,
+          -6.225387
+        ],
+        [
+          106.811905,
+          -6.225387
+        ],
+        [
+          106.811906,
+          -6.225421
+        ],
+        [
+          106.811885,
+          -6.225421
+        ],
+        [
+          106.811885,
+          -6.225436
+        ],
+        [
+          106.811853,
+          -6.225437
+        ],
+        [
+          106.811854,
+          -6.225473
+        ],
+        [
+          106.81184,
+          -6.225473
+        ]
+      ]
+    },
+    {
+      "id": "227442906",
+      "name": "Equity Tower",
+      "coords": [
+        [
+          106.808604,
+          -6.226111
+        ],
+        [
+          106.808686,
+          -6.226114
+        ],
+        [
+          106.808683,
+          -6.226197
+        ],
+        [
+          106.808713,
+          -6.226198
+        ],
+        [
+          106.808706,
+          -6.226427
+        ],
+        [
+          106.808676,
+          -6.226426
+        ],
+        [
+          106.808673,
+          -6.226509
+        ],
+        [
+          106.808591,
+          -6.226506
+        ],
+        [
+          106.80859,
+          -6.226534
+        ],
+        [
+          106.808359,
+          -6.226527
+        ],
+        [
+          106.80836,
+          -6.226499
+        ],
+        [
+          106.808278,
+          -6.226496
+        ],
+        [
+          106.80828,
+          -6.226414
+        ],
+        [
+          106.80825,
+          -6.226413
+        ],
+        [
+          106.808258,
+          -6.226184
+        ],
+        [
+          106.808288,
+          -6.226185
+        ],
+        [
+          106.808291,
+          -6.226101
+        ],
+        [
+          106.808373,
+          -6.226103
+        ],
+        [
+          106.808374,
+          -6.226076
+        ],
+        [
+          106.808605,
+          -6.226083
+        ],
+        [
+          106.808604,
+          -6.226111
+        ]
+      ]
+    },
+    {
+      "id": "228320886",
+      "coords": [
+        [
+          106.812011,
+          -6.224653
+        ],
+        [
+          106.812122,
+          -6.224578
+        ],
+        [
+          106.812347,
+          -6.224907
+        ],
+        [
+          106.812236,
+          -6.224982
+        ],
+        [
+          106.812011,
+          -6.224653
+        ]
+      ]
+    },
+    {
+      "id": "228320888",
+      "name": "Apartment Capital Residences",
+      "coords": [
+        [
+          106.811311,
+          -6.225174
+        ],
+        [
+          106.811312,
+          -6.225051
+        ],
+        [
+          106.811519,
+          -6.225053
+        ],
+        [
+          106.811518,
+          -6.225078
+        ],
+        [
+          106.811579,
+          -6.225079
+        ],
+        [
+          106.811579,
+          -6.225136
+        ],
+        [
+          106.811618,
+          -6.225136
+        ],
+        [
+          106.811615,
+          -6.225472
+        ],
+        [
+          106.811577,
+          -6.225471
+        ],
+        [
+          106.811577,
+          -6.225539
+        ],
+        [
+          106.811517,
+          -6.225539
+        ],
+        [
+          106.811517,
+          -6.22556
+        ],
+        [
+          106.811307,
+          -6.225558
+        ],
+        [
+          106.811309,
+          -6.225359
+        ],
+        [
+          106.811228,
+          -6.225358
+        ],
+        [
+          106.811228,
+          -6.225393
+        ],
+        [
+          106.810987,
+          -6.225391
+        ],
+        [
+          106.810987,
+          -6.225346
+        ],
+        [
+          106.810919,
+          -6.225346
+        ],
+        [
+          106.810921,
+          -6.225187
+        ],
+        [
+          106.81099,
+          -6.225188
+        ],
+        [
+          106.81099,
+          -6.225144
+        ],
+        [
+          106.81123,
+          -6.225146
+        ],
+        [
+          106.81123,
+          -6.225173
+        ],
+        [
+          106.811311,
+          -6.225174
+        ]
+      ]
+    },
+    {
+      "id": "228320889",
+      "coords": [
+        [
+          106.812214,
+          -6.224521
+        ],
+        [
+          106.812333,
+          -6.224449
+        ],
+        [
+          106.812539,
+          -6.224783
+        ],
+        [
+          106.81242,
+          -6.224856
+        ],
+        [
+          106.812214,
+          -6.224521
+        ]
+      ]
+    },
+    {
+      "id": "228320890",
+      "coords": [
+        [
+          106.812451,
+          -6.224361
+        ],
+        [
+          106.812558,
+          -6.224292
+        ],
+        [
+          106.81277,
+          -6.224651
+        ],
+        [
+          106.812665,
+          -6.224713
+        ],
+        [
+          106.812451,
+          -6.224361
+        ]
+      ]
+    },
+    {
+      "id": "228320891",
+      "coords": [
+        [
+          106.81266,
+          -6.22423
+        ],
+        [
+          106.812767,
+          -6.224166
+        ],
+        [
+          106.812987,
+          -6.224507
+        ],
+        [
+          106.81288,
+          -6.224577
+        ],
+        [
+          106.81266,
+          -6.22423
+        ]
+      ]
+    },
+    {
+      "id": "228375370",
+      "name": "Bursa Efek Jakarta",
+      "coords": [
+        [
+          106.808843,
+          -6.223953
+        ],
+        [
+          106.809038,
+          -6.223539
+        ],
+        [
+          106.809086,
+          -6.223611
+        ],
+        [
+          106.809126,
+          -6.223609
+        ],
+        [
+          106.80926,
+          -6.223322
+        ],
+        [
+          106.809232,
+          -6.223273
+        ],
+        [
+          106.809244,
+          -6.223244
+        ],
+        [
+          106.80909,
+          -6.222987
+        ],
+        [
+          106.808778,
+          -6.222988
+        ],
+        [
+          106.808739,
+          -6.223009
+        ],
+        [
+          106.808692,
+          -6.222926
+        ],
+        [
+          106.808533,
+          -6.223027
+        ],
+        [
+          106.808498,
+          -6.222984
+        ],
+        [
+          106.808094,
+          -6.223252
+        ],
+        [
+          106.808127,
+          -6.223305
+        ],
+        [
+          106.808042,
+          -6.223363
+        ],
+        [
+          106.808308,
+          -6.223765
+        ],
+        [
+          106.808328,
+          -6.223759
+        ],
+        [
+          106.808494,
+          -6.224032
+        ],
+        [
+          106.808556,
+          -6.22403
+        ],
+        [
+          106.808544,
+          -6.224062
+        ],
+        [
+          106.808566,
+          -6.224088
+        ],
+        [
+          106.808545,
+          -6.224115
+        ],
+        [
+          106.80869,
+          -6.224358
+        ],
+        [
+          106.808676,
+          -6.224384
+        ],
+        [
+          106.808691,
+          -6.224412
+        ],
+        [
+          106.808783,
+          -6.224409
+        ],
+        [
+          106.808829,
+          -6.224315
+        ],
+        [
+          106.808802,
+          -6.22428
+        ],
+        [
+          106.808898,
+          -6.224098
+        ],
+        [
+          106.808881,
+          -6.224074
+        ],
+        [
+          106.808901,
+          -6.224038
+        ],
+        [
+          106.808843,
+          -6.223953
+        ]
+      ]
+    },
+    {
+      "id": "228375703",
+      "coords": [
+        [
+          106.809248,
+          -6.226654
+        ],
+        [
+          106.809657,
+          -6.226659
+        ],
+        [
+          106.809651,
+          -6.227092
+        ],
+        [
+          106.809242,
+          -6.227087
+        ],
+        [
+          106.809248,
+          -6.226654
+        ]
+      ]
+    },
+    {
+      "id": "228375704",
+      "coords": [
+        [
+          106.809838,
+          -6.227113
+        ],
+        [
+          106.809838,
+          -6.226686
+        ],
+        [
+          106.810343,
+          -6.226686
+        ],
+        [
+          106.810351,
+          -6.227116
+        ],
+        [
+          106.809838,
+          -6.227113
+        ]
+      ]
+    },
+    {
+      "id": "228375706",
+      "name": "Lot 8",
+      "coords": [
+        [
+          106.809278,
+          -6.227972
+        ],
+        [
+          106.81032,
+          -6.228012
+        ],
+        [
+          106.810297,
+          -6.228604
+        ],
+        [
+          106.809255,
+          -6.228563
+        ],
+        [
+          106.809278,
+          -6.227972
+        ]
+      ]
+    },
+    {
+      "id": "481969669",
+      "coords": [
+        [
+          106.812167,
+          -6.224554
+        ],
+        [
+          106.812207,
+          -6.224528
+        ],
+        [
+          106.81224,
+          -6.224579
+        ],
+        [
+          106.812199,
+          -6.224605
+        ],
+        [
+          106.812167,
+          -6.224554
+        ]
+      ]
+    },
+    {
+      "id": "481969670",
+      "coords": [
+        [
+          106.812184,
+          -6.224531
+        ],
+        [
+          106.812157,
+          -6.22449
+        ],
+        [
+          106.812239,
+          -6.224436
+        ],
+        [
+          106.812266,
+          -6.224477
+        ],
+        [
+          106.812184,
+          -6.224531
+        ]
+      ]
+    },
+    {
+      "id": "481969671",
+      "coords": [
+        [
+          106.812386,
+          -6.224376
+        ],
+        [
+          106.812364,
+          -6.224342
+        ],
+        [
+          106.812428,
+          -6.224301
+        ],
+        [
+          106.81245,
+          -6.224335
+        ],
+        [
+          106.812386,
+          -6.224376
+        ]
+      ]
+    },
+    {
+      "id": "481969672",
+      "coords": [
+        [
+          106.812236,
+          -6.224137
+        ],
+        [
+          106.812295,
+          -6.2241
+        ],
+        [
+          106.81242,
+          -6.224297
+        ],
+        [
+          106.81236,
+          -6.224334
+        ],
+        [
+          106.812236,
+          -6.224137
+        ]
+      ]
+    },
+    {
+      "id": "481969930",
+      "coords": [
+        [
+          106.812251,
+          -6.222819
+        ],
+        [
+          106.812319,
+          -6.222918
+        ],
+        [
+          106.811451,
+          -6.223502
+        ],
+        [
+          106.811383,
+          -6.223403
+        ],
+        [
+          106.812251,
+          -6.222819
+        ]
+      ]
+    },
+    {
+      "id": "492281468",
+      "name": "The H Club",
+      "coords": [
+        [
+          106.811189,
+          -6.227857
+        ],
+        [
+          106.811192,
+          -6.227966
+        ],
+        [
+          106.810768,
+          -6.227978
+        ],
+        [
+          106.810761,
+          -6.227728
+        ],
+        [
+          106.810795,
+          -6.227727
+        ],
+        [
+          106.810887,
+          -6.227681
+        ],
+        [
+          106.81097,
+          -6.227622
+        ],
+        [
+          106.811043,
+          -6.227549
+        ],
+        [
+          106.811103,
+          -6.227466
+        ],
+        [
+          106.811148,
+          -6.227374
+        ],
+        [
+          106.811147,
+          -6.227353
+        ],
+        [
+          106.811385,
+          -6.227346
+        ],
+        [
+          106.811399,
+          -6.227851
+        ],
+        [
+          106.811189,
+          -6.227857
+        ]
+      ]
+    },
+    {
+      "id": "498514718",
+      "coords": [
+        [
+          106.811925,
+          -6.227973
+        ],
+        [
+          106.812019,
+          -6.227973
+        ],
+        [
+          106.812019,
+          -6.228122
+        ],
+        [
+          106.811925,
+          -6.228122
+        ],
+        [
+          106.811925,
+          -6.227973
+        ]
+      ]
+    },
+    {
+      "id": "498514719",
+      "coords": [
+        [
+          106.81232,
+          -6.227981
+        ],
+        [
+          106.812424,
+          -6.227983
+        ],
+        [
+          106.812421,
+          -6.228151
+        ],
+        [
+          106.812316,
+          -6.228148
+        ],
+        [
+          106.81232,
+          -6.227981
+        ]
+      ]
+    },
+    {
+      "id": "498514720",
+      "coords": [
+        [
+          106.812625,
+          -6.228044
+        ],
+        [
+          106.812563,
+          -6.228041
+        ],
+        [
+          106.812566,
+          -6.22797
+        ],
+        [
+          106.81263,
+          -6.227973
+        ],
+        [
+          106.812631,
+          -6.22797
+        ],
+        [
+          106.812735,
+          -6.227978
+        ],
+        [
+          106.812732,
+          -6.228049
+        ],
+        [
+          106.81273,
+          -6.228049
+        ],
+        [
+          106.812719,
+          -6.228186
+        ],
+        [
+          106.812614,
+          -6.228178
+        ],
+        [
+          106.812625,
+          -6.228044
+        ]
+      ]
+    },
+    {
+      "id": "498714773",
+      "name": "Pacific Century Place",
+      "coords": [
+        [
+          106.808244,
+          -6.227941
+        ],
+        [
+          106.808259,
+          -6.227415
+        ],
+        [
+          106.80869,
+          -6.227427
+        ],
+        [
+          106.808675,
+          -6.227953
+        ],
+        [
+          106.808244,
+          -6.227941
+        ]
+      ]
+    },
+    {
+      "id": "498714774",
+      "name": "Prosperity Tower",
+      "coords": [
+        [
+          106.806889,
+          -6.227856
+        ],
+        [
+          106.807307,
+          -6.227919
+        ],
+        [
+          106.807215,
+          -6.228523
+        ],
+        [
+          106.806798,
+          -6.228461
+        ],
+        [
+          106.806851,
+          -6.228107
+        ],
+        [
+          106.806889,
+          -6.227856
+        ]
+      ]
+    },
+    {
+      "id": "498717432",
+      "name": "Sedjuk Bakmi &amp; Kopi - SCBD",
+      "coords": [
+        [
+          106.811864,
+          -6.227427
+        ],
+        [
+          106.811949,
+          -6.227427
+        ],
+        [
+          106.811949,
+          -6.227494
+        ],
+        [
+          106.811864,
+          -6.227494
+        ],
+        [
+          106.811864,
+          -6.227427
+        ]
+      ]
+    },
+    {
+      "id": "498717434",
+      "coords": [
+        [
+          106.812477,
+          -6.227636
+        ],
+        [
+          106.81243,
+          -6.227636
+        ],
+        [
+          106.81243,
+          -6.227585
+        ],
+        [
+          106.812513,
+          -6.227584
+        ],
+        [
+          106.812513,
+          -6.227673
+        ],
+        [
+          106.812477,
+          -6.227673
+        ],
+        [
+          106.812477,
+          -6.227636
+        ]
+      ]
+    },
+    {
+      "id": "498717435",
+      "coords": [
+        [
+          106.812537,
+          -6.227529
+        ],
+        [
+          106.812597,
+          -6.227526
+        ],
+        [
+          106.812601,
+          -6.227618
+        ],
+        [
+          106.812541,
+          -6.227621
+        ],
+        [
+          106.812537,
+          -6.227529
+        ]
+      ]
+    },
+    {
+      "id": "498717436",
+      "coords": [
+        [
+          106.812684,
+          -6.227478
+        ],
+        [
+          106.812682,
+          -6.227351
+        ],
+        [
+          106.812769,
+          -6.22735
+        ],
+        [
+          106.812771,
+          -6.227475
+        ],
+        [
+          106.812774,
+          -6.227475
+        ],
+        [
+          106.812776,
+          -6.227542
+        ],
+        [
+          106.812643,
+          -6.227546
+        ],
+        [
+          106.812641,
+          -6.227479
+        ],
+        [
+          106.812684,
+          -6.227478
+        ]
+      ]
+    },
+    {
+      "id": "498717437",
+      "coords": [
+        [
+          106.811977,
+          -6.227439
+        ],
+        [
+          106.812042,
+          -6.227441
+        ],
+        [
+          106.81204,
+          -6.22751
+        ],
+        [
+          106.811976,
+          -6.227509
+        ],
+        [
+          106.811977,
+          -6.227439
+        ]
+      ]
+    },
+    {
+      "id": "498717438",
+      "coords": [
+        [
+          106.812106,
+          -6.227554
+        ],
+        [
+          106.812188,
+          -6.227553
+        ],
+        [
+          106.812191,
+          -6.227764
+        ],
+        [
+          106.81211,
+          -6.227766
+        ],
+        [
+          106.812106,
+          -6.227554
+        ]
+      ]
+    },
+    {
+      "id": "498717439",
+      "coords": [
+        [
+          106.811851,
+          -6.227525
+        ],
+        [
+          106.812026,
+          -6.22753
+        ],
+        [
+          106.812019,
+          -6.227738
+        ],
+        [
+          106.811845,
+          -6.227733
+        ],
+        [
+          106.811851,
+          -6.227525
+        ]
+      ]
+    },
+    {
+      "id": "498717440",
+      "coords": [
+        [
+          106.81227,
+          -6.227539
+        ],
+        [
+          106.812311,
+          -6.227539
+        ],
+        [
+          106.812311,
+          -6.227684
+        ],
+        [
+          106.812352,
+          -6.227684
+        ],
+        [
+          106.812351,
+          -6.227535
+        ],
+        [
+          106.812383,
+          -6.227534
+        ],
+        [
+          106.812384,
+          -6.227684
+        ],
+        [
+          106.812397,
+          -6.227684
+        ],
+        [
+          106.812397,
+          -6.227747
+        ],
+        [
+          106.812269,
+          -6.227748
+        ],
+        [
+          106.812269,
+          -6.227685
+        ],
+        [
+          106.81227,
+          -6.227685
+        ],
+        [
+          106.81227,
+          -6.227539
+        ]
+      ]
+    },
+    {
+      "id": "498717449",
+      "name": "Élysee",
+      "coords": [
+        [
+          106.813091,
+          -6.226052
+        ],
+        [
+          106.813046,
+          -6.226152
+        ],
+        [
+          106.81301,
+          -6.226192
+        ],
+        [
+          106.812946,
+          -6.226237
+        ],
+        [
+          106.812934,
+          -6.226261
+        ],
+        [
+          106.812937,
+          -6.226297
+        ],
+        [
+          106.812955,
+          -6.22632
+        ],
+        [
+          106.81297,
+          -6.226331
+        ],
+        [
+          106.813089,
+          -6.226353
+        ],
+        [
+          106.813096,
+          -6.226323
+        ],
+        [
+          106.813197,
+          -6.226343
+        ],
+        [
+          106.813233,
+          -6.226079
+        ],
+        [
+          106.81326,
+          -6.226056
+        ],
+        [
+          106.813445,
+          -6.225925
+        ],
+        [
+          106.81321,
+          -6.22557
+        ],
+        [
+          106.81318,
+          -6.225561
+        ],
+        [
+          106.813152,
+          -6.225573
+        ],
+        [
+          106.813146,
+          -6.225606
+        ],
+        [
+          106.813151,
+          -6.225758
+        ],
+        [
+          106.813091,
+          -6.226052
+        ]
+      ]
+    },
+    {
+      "id": "498717450",
+      "coords": [
+        [
+          106.812899,
+          -6.226655
+        ],
+        [
+          106.813021,
+          -6.226653
+        ],
+        [
+          106.813024,
+          -6.226806
+        ],
+        [
+          106.812902,
+          -6.226808
+        ],
+        [
+          106.812899,
+          -6.226655
+        ]
+      ]
+    },
+    {
+      "id": "498717451",
+      "coords": [
+        [
+          106.812824,
+          -6.226365
+        ],
+        [
+          106.812861,
+          -6.226294
+        ],
+        [
+          106.812997,
+          -6.226365
+        ],
+        [
+          106.812959,
+          -6.226436
+        ],
+        [
+          106.812824,
+          -6.226365
+        ]
+      ]
+    },
+    {
+      "id": "498717452",
+      "coords": [
+        [
+          106.812742,
+          -6.226418
+        ],
+        [
+          106.812769,
+          -6.226368
+        ],
+        [
+          106.812966,
+          -6.226471
+        ],
+        [
+          106.812939,
+          -6.226521
+        ],
+        [
+          106.812742,
+          -6.226418
+        ]
+      ]
+    },
+    {
+      "id": "498717453",
+      "coords": [
+        [
+          106.812787,
+          -6.226463
+        ],
+        [
+          106.812883,
+          -6.226511
+        ],
+        [
+          106.812835,
+          -6.226606
+        ],
+        [
+          106.812739,
+          -6.226558
+        ],
+        [
+          106.812787,
+          -6.226463
+        ]
+      ]
+    },
+    {
+      "id": "498977778",
+      "coords": [
+        [
+          106.809977,
+          -6.227606
+        ],
+        [
+          106.809805,
+          -6.227604
+        ],
+        [
+          106.809807,
+          -6.2275
+        ],
+        [
+          106.809979,
+          -6.227502
+        ],
+        [
+          106.809977,
+          -6.227606
+        ]
+      ]
+    },
+    {
+      "id": "498977779",
+      "coords": [
+        [
+          106.809256,
+          -6.227393
+        ],
+        [
+          106.809263,
+          -6.22723
+        ],
+        [
+          106.809434,
+          -6.227237
+        ],
+        [
+          106.80943,
+          -6.22736
+        ],
+        [
+          106.809387,
+          -6.227358
+        ],
+        [
+          106.809386,
+          -6.227398
+        ],
+        [
+          106.809256,
+          -6.227393
+        ]
+      ]
+    },
+    {
+      "id": "498977780",
+      "coords": [
+        [
+          106.809681,
+          -6.227235
+        ],
+        [
+          106.80968,
+          -6.227342
+        ],
+        [
+          106.809482,
+          -6.227339
+        ],
+        [
+          106.809483,
+          -6.227233
+        ],
+        [
+          106.809681,
+          -6.227235
+        ]
+      ]
+    },
+    {
+      "id": "513330872",
+      "name": "Revenue Tower",
+      "coords": [
+        [
+          106.806925,
+          -6.227348
+        ],
+        [
+          106.806886,
+          -6.227692
+        ],
+        [
+          106.80731,
+          -6.227739
+        ],
+        [
+          106.807348,
+          -6.227394
+        ],
+        [
+          106.806925,
+          -6.227348
+        ]
+      ]
+    },
+    {
+      "id": "513514528",
+      "name": "Alila SCBD",
+      "coords": [
+        [
+          106.807778,
+          -6.225473
+        ],
+        [
+          106.808532,
+          -6.225353
+        ],
+        [
+          106.80868,
+          -6.225306
+        ],
+        [
+          106.808753,
+          -6.225249
+        ],
+        [
+          106.808831,
+          -6.225295
+        ],
+        [
+          106.808806,
+          -6.225385
+        ],
+        [
+          106.808803,
+          -6.225493
+        ],
+        [
+          106.808753,
+          -6.225583
+        ],
+        [
+          106.808664,
+          -6.225602
+        ],
+        [
+          106.808429,
+          -6.225614
+        ],
+        [
+          106.808013,
+          -6.225617
+        ],
+        [
+          106.80787,
+          -6.225658
+        ],
+        [
+          106.807804,
+          -6.225634
+        ],
+        [
+          106.807778,
+          -6.225473
+        ]
+      ]
+    },
+    {
+      "id": "513514530",
+      "name": "Sequis Tower",
+      "coords": [
+        [
+          106.807239,
+          -6.225362
+        ],
+        [
+          106.807498,
+          -6.225257
+        ],
+        [
+          106.807575,
+          -6.225442
+        ],
+        [
+          106.8075,
+          -6.225473
+        ],
+        [
+          106.807581,
+          -6.22567
+        ],
+        [
+          106.807375,
+          -6.225753
+        ],
+        [
+          106.807346,
+          -6.225682
+        ],
+        [
+          106.807053,
+          -6.225801
+        ],
+        [
+          106.806977,
+          -6.225618
+        ],
+        [
+          106.807215,
+          -6.225522
+        ],
+        [
+          106.807162,
+          -6.225393
+        ],
+        [
+          106.807239,
+          -6.225362
+        ]
+      ]
+    },
+    {
+      "id": "517813595",
+      "coords": [
+        [
+          106.811683,
+          -6.227527
+        ],
+        [
+          106.811798,
+          -6.227529
+        ],
+        [
+          106.811795,
+          -6.227663
+        ],
+        [
+          106.81168,
+          -6.22766
+        ],
+        [
+          106.811683,
+          -6.227527
+        ]
+      ]
+    },
+    {
+      "id": "517813596",
+      "coords": [
+        [
+          106.81153,
+          -6.227583
+        ],
+        [
+          106.811673,
+          -6.227585
+        ],
+        [
+          106.811669,
+          -6.227745
+        ],
+        [
+          106.811527,
+          -6.227742
+        ],
+        [
+          106.81153,
+          -6.227583
+        ]
+      ]
+    },
+    {
+      "id": "517813597",
+      "coords": [
+        [
+          106.811405,
+          -6.227683
+        ],
+        [
+          106.811517,
+          -6.227685
+        ],
+        [
+          106.811515,
+          -6.227786
+        ],
+        [
+          106.811403,
+          -6.227784
+        ],
+        [
+          106.811405,
+          -6.227683
+        ]
+      ]
+    },
+    {
+      "id": "520234585",
+      "coords": [
+        [
+          106.811478,
+          -6.224493
+        ],
+        [
+          106.81157,
+          -6.224494
+        ],
+        [
+          106.811569,
+          -6.224522
+        ],
+        [
+          106.811579,
+          -6.224522
+        ],
+        [
+          106.811627,
+          -6.224596
+        ],
+        [
+          106.811626,
+          -6.224741
+        ],
+        [
+          106.811715,
+          -6.224742
+        ],
+        [
+          106.811714,
+          -6.224867
+        ],
+        [
+          106.811628,
+          -6.224866
+        ],
+        [
+          106.811628,
+          -6.224879
+        ],
+        [
+          106.811457,
+          -6.224877
+        ],
+        [
+          106.81146,
+          -6.224523
+        ],
+        [
+          106.811478,
+          -6.224523
+        ],
+        [
+          106.811478,
+          -6.224493
+        ]
+      ]
+    },
+    {
+      "id": "520234587",
+      "coords": [
+        [
+          106.811227,
+          -6.223962
+        ],
+        [
+          106.811395,
+          -6.224039
+        ],
+        [
+          106.811305,
+          -6.224234
+        ],
+        [
+          106.811137,
+          -6.224157
+        ],
+        [
+          106.811227,
+          -6.223962
+        ]
+      ]
+    },
+    {
+      "id": "520234589",
+      "coords": [
+        [
+          106.8106,
+          -6.223705
+        ],
+        [
+          106.810777,
+          -6.223586
+        ],
+        [
+          106.810797,
+          -6.223571
+        ],
+        [
+          106.810923,
+          -6.223488
+        ],
+        [
+          106.810973,
+          -6.223561
+        ],
+        [
+          106.81065,
+          -6.223778
+        ],
+        [
+          106.8106,
+          -6.223705
+        ]
+      ]
+    },
+    {
+      "id": "520234591",
+      "coords": [
+        [
+          106.811149,
+          -6.22333
+        ],
+        [
+          106.811275,
+          -6.223245
+        ],
+        [
+          106.81145,
+          -6.223503
+        ],
+        [
+          106.811324,
+          -6.223588
+        ],
+        [
+          106.811149,
+          -6.22333
+        ]
+      ]
+    },
+    {
+      "id": "521807766",
+      "name": "Masjid Al-Kautsar",
+      "coords": [
+        [
+          106.81087,
+          -6.224187
+        ],
+        [
+          106.810794,
+          -6.224131
+        ],
+        [
+          106.810776,
+          -6.224066
+        ],
+        [
+          106.810783,
+          -6.224003
+        ],
+        [
+          106.810904,
+          -6.223758
+        ],
+        [
+          106.810984,
+          -6.223729
+        ],
+        [
+          106.811075,
+          -6.223752
+        ],
+        [
+          106.811151,
+          -6.223808
+        ],
+        [
+          106.811178,
+          -6.223885
+        ],
+        [
+          106.811164,
+          -6.223964
+        ],
+        [
+          106.811121,
+          -6.22406
+        ],
+        [
+          106.811037,
+          -6.224189
+        ],
+        [
+          106.810961,
+          -6.224209
+        ],
+        [
+          106.81087,
+          -6.224187
+        ]
+      ]
+    },
+    {
+      "id": "528667328",
+      "coords": [
+        [
+          106.809465,
+          -6.227873
+        ],
+        [
+          106.809466,
+          -6.227783
+        ],
+        [
+          106.809628,
+          -6.227785
+        ],
+        [
+          106.809627,
+          -6.227875
+        ],
+        [
+          106.809465,
+          -6.227873
+        ]
+      ]
+    },
+    {
+      "id": "528667329",
+      "coords": [
+        [
+          106.809971,
+          -6.227759
+        ],
+        [
+          106.809799,
+          -6.227756
+        ],
+        [
+          106.8098,
+          -6.227652
+        ],
+        [
+          106.809972,
+          -6.227654
+        ],
+        [
+          106.809971,
+          -6.227759
+        ]
+      ]
+    },
+    {
+      "id": "528667393",
+      "coords": [
+        [
+          106.811617,
+          -6.227904
+        ],
+        [
+          106.811869,
+          -6.227906
+        ],
+        [
+          106.811869,
+          -6.227986
+        ],
+        [
+          106.811869,
+          -6.227986
+        ],
+        [
+          106.811867,
+          -6.228158
+        ],
+        [
+          106.811735,
+          -6.228156
+        ],
+        [
+          106.811737,
+          -6.228012
+        ],
+        [
+          106.811616,
+          -6.228011
+        ],
+        [
+          106.811617,
+          -6.227904
+        ]
+      ]
+    },
+    {
+      "id": "528667394",
+      "coords": [
+        [
+          106.811463,
+          -6.227918
+        ],
+        [
+          106.811464,
+          -6.227987
+        ],
+        [
+          106.811397,
+          -6.227988
+        ],
+        [
+          106.811396,
+          -6.227918
+        ],
+        [
+          106.811463,
+          -6.227918
+        ]
+      ]
+    },
+    {
+      "id": "528667395",
+      "coords": [
+        [
+          106.809873,
+          -6.227427
+        ],
+        [
+          106.809988,
+          -6.227428
+        ],
+        [
+          106.809987,
+          -6.22747
+        ],
+        [
+          106.809872,
+          -6.227469
+        ],
+        [
+          106.809873,
+          -6.227427
+        ]
+      ]
+    },
+    {
+      "id": "528667396",
+      "coords": [
+        [
+          106.809972,
+          -6.227888
+        ],
+        [
+          106.8098,
+          -6.227886
+        ],
+        [
+          106.809802,
+          -6.227782
+        ],
+        [
+          106.809974,
+          -6.227784
+        ],
+        [
+          106.809972,
+          -6.227888
+        ]
+      ]
+    },
+    {
+      "id": "528667397",
+      "coords": [
+        [
+          106.811576,
+          -6.227926
+        ],
+        [
+          106.81157,
+          -6.228127
+        ],
+        [
+          106.811474,
+          -6.228124
+        ],
+        [
+          106.811479,
+          -6.227924
+        ],
+        [
+          106.811576,
+          -6.227926
+        ]
+      ]
+    },
+    {
+      "id": "557560303",
+      "coords": [
+        [
+          106.809466,
+          -6.227745
+        ],
+        [
+          106.809468,
+          -6.227654
+        ],
+        [
+          106.809629,
+          -6.227657
+        ],
+        [
+          106.809628,
+          -6.227747
+        ],
+        [
+          106.809466,
+          -6.227745
+        ]
+      ]
+    },
+    {
+      "id": "557560305",
+      "coords": [
+        [
+          106.809631,
+          -6.227364
+        ],
+        [
+          106.809629,
+          -6.22748
+        ],
+        [
+          106.809443,
+          -6.227478
+        ],
+        [
+          106.809445,
+          -6.227361
+        ],
+        [
+          106.809631,
+          -6.227364
+        ]
+      ]
+    },
+    {
+      "id": "557560306",
+      "coords": [
+        [
+          106.809463,
+          -6.227601
+        ],
+        [
+          106.809464,
+          -6.22751
+        ],
+        [
+          106.809626,
+          -6.227513
+        ],
+        [
+          106.809624,
+          -6.227603
+        ],
+        [
+          106.809463,
+          -6.227601
+        ]
+      ]
+    },
+    {
+      "id": "656621434",
+      "name": "Menara Mandiri 2",
+      "coords": [
+        [
+          106.807243,
+          -6.224196
+        ],
+        [
+          106.80757,
+          -6.223991
+        ],
+        [
+          106.807366,
+          -6.223671
+        ],
+        [
+          106.80704,
+          -6.223876
+        ],
+        [
+          106.807243,
+          -6.224196
+        ]
+      ]
+    },
+    {
+      "id": "656621435",
+      "coords": [
+        [
+          106.807969,
+          -6.223892
+        ],
+        [
+          106.807901,
+          -6.223784
+        ],
+        [
+          106.807786,
+          -6.223857
+        ],
+        [
+          106.807747,
+          -6.223796
+        ],
+        [
+          106.807633,
+          -6.223868
+        ],
+        [
+          106.807671,
+          -6.223927
+        ],
+        [
+          106.80757,
+          -6.223991
+        ],
+        [
+          106.807243,
+          -6.224196
+        ],
+        [
+          106.807312,
+          -6.224305
+        ],
+        [
+          106.807645,
+          -6.224096
+        ],
+        [
+          106.807969,
+          -6.223892
+        ]
+      ]
+    },
+    {
+      "id": "656621436",
+      "coords": [
+        [
+          106.807849,
+          -6.224417
+        ],
+        [
+          106.807886,
+          -6.224477
+        ],
+        [
+          106.807947,
+          -6.224562
+        ],
+        [
+          106.807997,
+          -6.22453
+        ],
+        [
+          106.80794,
+          -6.22444
+        ],
+        [
+          106.807906,
+          -6.224381
+        ],
+        [
+          106.807849,
+          -6.224417
+        ]
+      ]
+    },
+    {
+      "id": "656621437",
+      "name": "Gedung Dr KRT Radjiman Wedyodiningrat",
+      "coords": [
+        [
+          106.806827,
+          -6.22459
+        ],
+        [
+          106.806797,
+          -6.224605
+        ],
+        [
+          106.80672,
+          -6.224476
+        ],
+        [
+          106.80676,
+          -6.224453
+        ],
+        [
+          106.806724,
+          -6.22445
+        ],
+        [
+          106.80669,
+          -6.224436
+        ],
+        [
+          106.806663,
+          -6.224411
+        ],
+        [
+          106.806646,
+          -6.224379
+        ],
+        [
+          106.80664,
+          -6.224343
+        ],
+        [
+          106.806646,
+          -6.224308
+        ],
+        [
+          106.806664,
+          -6.224276
+        ],
+        [
+          106.806691,
+          -6.224251
+        ],
+        [
+          106.806724,
+          -6.224237
+        ],
+        [
+          106.80676,
+          -6.224234
+        ],
+        [
+          106.806795,
+          -6.224243
+        ],
+        [
+          106.806825,
+          -6.224263
+        ],
+        [
+          106.806847,
+          -6.224292
+        ],
+        [
+          106.806859,
+          -6.224325
+        ],
+        [
+          106.806859,
+          -6.224361
+        ],
+        [
+          106.806848,
+          -6.224395
+        ],
+        [
+          106.806837,
+          -6.224409
+        ],
+        [
+          106.806879,
+          -6.224478
+        ],
+        [
+          106.806905,
+          -6.22452
+        ],
+        [
+          106.806941,
+          -6.224517
+        ],
+        [
+          106.806976,
+          -6.224526
+        ],
+        [
+          106.807006,
+          -6.224546
+        ],
+        [
+          106.807028,
+          -6.224574
+        ],
+        [
+          106.80704,
+          -6.224608
+        ],
+        [
+          106.80704,
+          -6.224644
+        ],
+        [
+          106.807028,
+          -6.224678
+        ],
+        [
+          106.807006,
+          -6.224707
+        ],
+        [
+          106.806976,
+          -6.224726
+        ],
+        [
+          106.80694,
+          -6.224736
+        ],
+        [
+          106.806904,
+          -6.224733
+        ],
+        [
+          106.806871,
+          -6.224718
+        ],
+        [
+          106.806844,
+          -6.224694
+        ],
+        [
+          106.806826,
+          -6.224662
+        ],
+        [
+          106.80682,
+          -6.224626
+        ],
+        [
+          106.806827,
+          -6.22459
+        ]
+      ]
+    },
+    {
+      "id": "656621439",
+      "coords": [
+        [
+          106.806827,
+          -6.22459
+        ],
+        [
+          106.806797,
+          -6.224605
+        ],
+        [
+          106.806755,
+          -6.224627
+        ],
+        [
+          106.806877,
+          -6.224838
+        ],
+        [
+          106.807168,
+          -6.224703
+        ],
+        [
+          106.807153,
+          -6.22445
+        ],
+        [
+          106.806939,
+          -6.224445
+        ],
+        [
+          106.806879,
+          -6.224478
+        ],
+        [
+          106.806905,
+          -6.22452
+        ],
+        [
+          106.806941,
+          -6.224517
+        ],
+        [
+          106.806976,
+          -6.224526
+        ],
+        [
+          106.807006,
+          -6.224546
+        ],
+        [
+          106.807028,
+          -6.224574
+        ],
+        [
+          106.80704,
+          -6.224608
+        ],
+        [
+          106.80704,
+          -6.224644
+        ],
+        [
+          106.807028,
+          -6.224678
+        ],
+        [
+          106.807006,
+          -6.224707
+        ],
+        [
+          106.806976,
+          -6.224726
+        ],
+        [
+          106.80694,
+          -6.224736
+        ],
+        [
+          106.806904,
+          -6.224733
+        ],
+        [
+          106.806871,
+          -6.224718
+        ],
+        [
+          106.806844,
+          -6.224694
+        ],
+        [
+          106.806826,
+          -6.224662
+        ],
+        [
+          106.80682,
+          -6.224626
+        ],
+        [
+          106.806827,
+          -6.22459
+        ]
+      ]
+    },
+    {
+      "id": "656621440",
+      "coords": [
+        [
+          106.806815,
+          -6.225119
+        ],
+        [
+          106.807083,
+          -6.22501
+        ],
+        [
+          106.807239,
+          -6.225362
+        ],
+        [
+          106.807162,
+          -6.225393
+        ],
+        [
+          106.807215,
+          -6.225522
+        ],
+        [
+          106.806977,
+          -6.225618
+        ],
+        [
+          106.80687,
+          -6.225373
+        ],
+        [
+          106.806913,
+          -6.225357
+        ],
+        [
+          106.806815,
+          -6.225119
+        ]
+      ]
+    },
+    {
+      "id": "656621444",
+      "coords": [
+        [
+          106.806842,
+          -6.226052
+        ],
+        [
+          106.806952,
+          -6.225885
+        ],
+        [
+          106.807022,
+          -6.226026
+        ],
+        [
+          106.806924,
+          -6.226017
+        ],
+        [
+          106.806842,
+          -6.226052
+        ]
+      ]
+    },
+    {
+      "id": "943484447",
+      "coords": [
+        [
+          106.808394,
+          -6.227369
+        ],
+        [
+          106.80826,
+          -6.227365
+        ],
+        [
+          106.808259,
+          -6.227415
+        ],
+        [
+          106.808244,
+          -6.227941
+        ],
+        [
+          106.80824,
+          -6.228091
+        ],
+        [
+          106.808053,
+          -6.228084
+        ],
+        [
+          106.808094,
+          -6.22753
+        ],
+        [
+          106.808119,
+          -6.227306
+        ],
+        [
+          106.808391,
+          -6.227313
+        ],
+        [
+          106.808394,
+          -6.227369
+        ]
+      ]
+    },
+    {
+      "id": "1039442041",
+      "name": "The Ritz-Carlton Jakarta, Pacific Place",
+      "coords": [
+        [
+          106.809478,
+          -6.224145
+        ],
+        [
+          106.809605,
+          -6.223705
+        ],
+        [
+          106.810047,
+          -6.223713
+        ],
+        [
+          106.810241,
+          -6.224053
+        ],
+        [
+          106.81023,
+          -6.22407
+        ],
+        [
+          106.810388,
+          -6.224455
+        ],
+        [
+          106.810153,
+          -6.22454
+        ],
+        [
+          106.810124,
+          -6.224461
+        ],
+        [
+          106.810085,
+          -6.224462
+        ],
+        [
+          106.810084,
+          -6.224421
+        ],
+        [
+          106.809881,
+          -6.224424
+        ],
+        [
+          106.809881,
+          -6.224464
+        ],
+        [
+          106.809806,
+          -6.224465
+        ],
+        [
+          106.809769,
+          -6.224525
+        ],
+        [
+          106.809608,
+          -6.224425
+        ],
+        [
+          106.809478,
+          -6.224145
+        ]
+      ]
+    },
+    {
+      "id": "1047093428",
+      "coords": [
+        [
+          106.809827,
+          -6.227406
+        ],
+        [
+          106.809829,
+          -6.227214
+        ],
+        [
+          106.810321,
+          -6.227219
+        ],
+        [
+          106.810319,
+          -6.227411
+        ],
+        [
+          106.809827,
+          -6.227406
+        ]
+      ]
+    },
+    {
+      "id": "1244186471",
+      "coords": [
+        [
+          106.809232,
+          -6.226122
+        ],
+        [
+          106.809233,
+          -6.225989
+        ],
+        [
+          106.80951,
+          -6.22599
+        ],
+        [
+          106.809509,
+          -6.226123
+        ],
+        [
+          106.809232,
+          -6.226122
+        ]
+      ]
+    },
+    {
+      "id": "1244589742",
+      "coords": [
+        [
+          106.808259,
+          -6.227415
+        ],
+        [
+          106.80826,
+          -6.227365
+        ],
+        [
+          106.808394,
+          -6.227369
+        ],
+        [
+          106.808691,
+          -6.227377
+        ],
+        [
+          106.80869,
+          -6.227427
+        ],
+        [
+          106.808675,
+          -6.227953
+        ],
+        [
+          106.808671,
+          -6.228103
+        ],
+        [
+          106.80824,
+          -6.228091
+        ],
+        [
+          106.808244,
+          -6.227941
+        ],
+        [
+          106.808259,
+          -6.227415
+        ]
+      ]
+    },
+    {
+      "id": "1244589743",
+      "coords": [
+        [
+          106.808713,
+          -6.226198
+        ],
+        [
+          106.808706,
+          -6.226427
+        ],
+        [
+          106.808691,
+          -6.226891
+        ],
+        [
+          106.808235,
+          -6.226876
+        ],
+        [
+          106.80825,
+          -6.226413
+        ],
+        [
+          106.808258,
+          -6.226184
+        ],
+        [
+          106.808262,
+          -6.226072
+        ],
+        [
+          106.808374,
+          -6.226076
+        ],
+        [
+          106.808605,
+          -6.226083
+        ],
+        [
+          106.808717,
+          -6.226087
+        ],
+        [
+          106.808713,
+          -6.226198
+        ]
+      ]
+    },
+    {
+      "id": "1244589744",
+      "coords": [
+        [
+          106.80868,
+          -6.225306
+        ],
+        [
+          106.808806,
+          -6.225385
+        ],
+        [
+          106.808803,
+          -6.225493
+        ],
+        [
+          106.808753,
+          -6.225583
+        ],
+        [
+          106.808664,
+          -6.225602
+        ],
+        [
+          106.808429,
+          -6.225614
+        ],
+        [
+          106.808378,
+          -6.225555
+        ],
+        [
+          106.808359,
+          -6.225506
+        ],
+        [
+          106.808362,
+          -6.225442
+        ],
+        [
+          106.808413,
+          -6.225418
+        ],
+        [
+          106.80852,
+          -6.225398
+        ],
+        [
+          106.80868,
+          -6.225306
+        ]
+      ]
+    },
+    {
+      "id": "1244589745",
+      "name": "Masjid An-Nur",
+      "coords": [
+        [
+          106.807217,
+          -6.22509
+        ],
+        [
+          106.807292,
+          -6.224946
+        ],
+        [
+          106.80743,
+          -6.225017
+        ],
+        [
+          106.807355,
+          -6.225161
+        ],
+        [
+          106.807217,
+          -6.22509
+        ]
+      ]
+    },
+    {
+      "id": "1244589746",
+      "coords": [
+        [
+          106.809945,
+          -6.223562
+        ],
+        [
+          106.810047,
+          -6.223713
+        ],
+        [
+          106.809605,
+          -6.223705
+        ],
+        [
+          106.809698,
+          -6.223556
+        ],
+        [
+          106.809713,
+          -6.223544
+        ],
+        [
+          106.809735,
+          -6.22353
+        ],
+        [
+          106.809759,
+          -6.223519
+        ],
+        [
+          106.809789,
+          -6.223511
+        ],
+        [
+          106.80982,
+          -6.223509
+        ],
+        [
+          106.809848,
+          -6.223511
+        ],
+        [
+          106.809873,
+          -6.223517
+        ],
+        [
+          106.809897,
+          -6.223527
+        ],
+        [
+          106.809916,
+          -6.223538
+        ],
+        [
+          106.809933,
+          -6.22355
+        ],
+        [
+          106.809945,
+          -6.223562
+        ]
+      ]
+    },
+    {
+      "id": "1244589747",
+      "coords": [
+        [
+          106.809418,
+          -6.225301
+        ],
+        [
+          106.809744,
+          -6.225301
+        ],
+        [
+          106.809744,
+          -6.225474
+        ],
+        [
+          106.809418,
+          -6.225474
+        ],
+        [
+          106.809418,
+          -6.225301
+        ]
+      ]
+    },
+    {
+      "id": "1244589748",
+      "coords": [
+        [
+          106.809983,
+          -6.225391
+        ],
+        [
+          106.809983,
+          -6.225206
+        ],
+        [
+          106.810332,
+          -6.225206
+        ],
+        [
+          106.810332,
+          -6.225391
+        ],
+        [
+          106.809983,
+          -6.225391
+        ]
+      ]
+    },
+    {
+      "id": "1244589755",
+      "coords": [
+        [
+          106.811522,
+          -6.22528
+        ],
+        [
+          106.811521,
+          -6.225335
+        ],
+        [
+          106.811563,
+          -6.225335
+        ],
+        [
+          106.811563,
+          -6.225356
+        ],
+        [
+          106.811569,
+          -6.225356
+        ],
+        [
+          106.811568,
+          -6.225402
+        ],
+        [
+          106.811562,
+          -6.225401
+        ],
+        [
+          106.811561,
+          -6.225473
+        ],
+        [
+          106.811567,
+          -6.225474
+        ],
+        [
+          106.811567,
+          -6.225517
+        ],
+        [
+          106.811538,
+          -6.225516
+        ],
+        [
+          106.811538,
+          -6.225533
+        ],
+        [
+          106.811509,
+          -6.225532
+        ],
+        [
+          106.811509,
+          -6.225547
+        ],
+        [
+          106.811463,
+          -6.225547
+        ],
+        [
+          106.811463,
+          -6.225534
+        ],
+        [
+          106.811427,
+          -6.225534
+        ],
+        [
+          106.811427,
+          -6.225547
+        ],
+        [
+          106.811382,
+          -6.225546
+        ],
+        [
+          106.811382,
+          -6.225531
+        ],
+        [
+          106.811354,
+          -6.225531
+        ],
+        [
+          106.811354,
+          -6.225515
+        ],
+        [
+          106.811325,
+          -6.225515
+        ],
+        [
+          106.811326,
+          -6.225472
+        ],
+        [
+          106.811333,
+          -6.225472
+        ],
+        [
+          106.811334,
+          -6.2254
+        ],
+        [
+          106.811326,
+          -6.2254
+        ],
+        [
+          106.811327,
+          -6.225354
+        ],
+        [
+          106.811333,
+          -6.225354
+        ],
+        [
+          106.811333,
+          -6.225333
+        ],
+        [
+          106.811372,
+          -6.225334
+        ],
+        [
+          106.811373,
+          -6.225279
+        ],
+        [
+          106.811331,
+          -6.225278
+        ],
+        [
+          106.811331,
+          -6.225258
+        ],
+        [
+          106.811326,
+          -6.225258
+        ],
+        [
+          106.811326,
+          -6.225212
+        ],
+        [
+          106.811333,
+          -6.225212
+        ],
+        [
+          106.811333,
+          -6.22514
+        ],
+        [
+          106.811327,
+          -6.22514
+        ],
+        [
+          106.811327,
+          -6.225097
+        ],
+        [
+          106.811356,
+          -6.225097
+        ],
+        [
+          106.811357,
+          -6.225081
+        ],
+        [
+          106.811385,
+          -6.225081
+        ],
+        [
+          106.811385,
+          -6.225066
+        ],
+        [
+          106.811432,
+          -6.225067
+        ],
+        [
+          106.811432,
+          -6.225079
+        ],
+        [
+          106.811467,
+          -6.22508
+        ],
+        [
+          106.811467,
+          -6.225067
+        ],
+        [
+          106.811513,
+          -6.225067
+        ],
+        [
+          106.811513,
+          -6.225082
+        ],
+        [
+          106.81154,
+          -6.225082
+        ],
+        [
+          106.81154,
+          -6.225098
+        ],
+        [
+          106.811569,
+          -6.225099
+        ],
+        [
+          106.811569,
+          -6.225142
+        ],
+        [
+          106.811561,
+          -6.225142
+        ],
+        [
+          106.811561,
+          -6.225214
+        ],
+        [
+          106.811568,
+          -6.225214
+        ],
+        [
+          106.811568,
+          -6.225259
+        ],
+        [
+          106.811561,
+          -6.225259
+        ],
+        [
+          106.811561,
+          -6.22528
+        ],
+        [
+          106.811522,
+          -6.22528
+        ]
+      ]
+    },
+    {
+      "id": "1244589756",
+      "coords": [
+        [
+          106.811231,
+          -6.225348
+        ],
+        [
+          106.811213,
+          -6.225348
+        ],
+        [
+          106.811213,
+          -6.225374
+        ],
+        [
+          106.81118,
+          -6.225374
+        ],
+        [
+          106.81118,
+          -6.225391
+        ],
+        [
+          106.811132,
+          -6.22539
+        ],
+        [
+          106.811132,
+          -6.225382
+        ],
+        [
+          106.811097,
+          -6.225381
+        ],
+        [
+          106.811097,
+          -6.22539
+        ],
+        [
+          106.811043,
+          -6.22539
+        ],
+        [
+          106.811043,
+          -6.225373
+        ],
+        [
+          106.811008,
+          -6.225373
+        ],
+        [
+          106.811008,
+          -6.225346
+        ],
+        [
+          106.81099,
+          -6.225346
+        ],
+        [
+          106.81099,
+          -6.225309
+        ],
+        [
+          106.810998,
+          -6.225309
+        ],
+        [
+          106.810998,
+          -6.225224
+        ],
+        [
+          106.810991,
+          -6.225224
+        ],
+        [
+          106.810991,
+          -6.225188
+        ],
+        [
+          106.811009,
+          -6.225188
+        ],
+        [
+          106.811009,
+          -6.225164
+        ],
+        [
+          106.811045,
+          -6.225164
+        ],
+        [
+          106.811045,
+          -6.225147
+        ],
+        [
+          106.811098,
+          -6.225147
+        ],
+        [
+          106.811098,
+          -6.225155
+        ],
+        [
+          106.811134,
+          -6.225156
+        ],
+        [
+          106.811134,
+          -6.225148
+        ],
+        [
+          106.811182,
+          -6.225148
+        ],
+        [
+          106.811182,
+          -6.225165
+        ],
+        [
+          106.811215,
+          -6.225165
+        ],
+        [
+          106.811215,
+          -6.22519
+        ],
+        [
+          106.811232,
+          -6.22519
+        ],
+        [
+          106.811232,
+          -6.225226
+        ],
+        [
+          106.811224,
+          -6.225226
+        ],
+        [
+          106.811223,
+          -6.225311
+        ],
+        [
+          106.811231,
+          -6.225311
+        ],
+        [
+          106.811231,
+          -6.225348
+        ]
+      ]
+    },
+    {
+      "id": "1244589757",
+      "coords": [
+        [
+          106.812396,
+          -6.227034
+        ],
+        [
+          106.812372,
+          -6.226992
+        ],
+        [
+          106.812263,
+          -6.226966
+        ],
+        [
+          106.812223,
+          -6.226989
+        ],
+        [
+          106.812159,
+          -6.226875
+        ],
+        [
+          106.812259,
+          -6.226819
+        ],
+        [
+          106.812445,
+          -6.226863
+        ],
+        [
+          106.812507,
+          -6.226972
+        ],
+        [
+          106.812396,
+          -6.227034
+        ]
+      ]
+    },
+    {
+      "id": "1244589758",
+      "coords": [
+        [
+          106.812037,
+          -6.227186
+        ],
+        [
+          106.811932,
+          -6.227
+        ],
+        [
+          106.812114,
+          -6.226898
+        ],
+        [
+          106.812219,
+          -6.227084
+        ],
+        [
+          106.812037,
+          -6.227186
+        ]
+      ]
+    },
+    {
+      "id": "1244589759",
+      "coords": [
+        [
+          106.812449,
+          -6.227315
+        ],
+        [
+          106.812345,
+          -6.227129
+        ],
+        [
+          106.812527,
+          -6.227027
+        ],
+        [
+          106.812632,
+          -6.227214
+        ],
+        [
+          106.812449,
+          -6.227315
+        ]
+      ]
+    },
+    {
+      "id": "1505405302",
+      "coords": [
+        [
+          106.809314,
+          -6.224672
+        ],
+        [
+          106.809315,
+          -6.224625
+        ],
+        [
+          106.809357,
+          -6.224625
+        ],
+        [
+          106.809354,
+          -6.224862
+        ],
+        [
+          106.809251,
+          -6.224861
+        ],
+        [
+          106.809194,
+          -6.22486
+        ],
+        [
+          106.809198,
+          -6.224438
+        ],
+        [
+          106.809254,
+          -6.224439
+        ],
+        [
+          106.809301,
+          -6.224439
+        ],
+        [
+          106.809301,
+          -6.224507
+        ],
+        [
+          106.809276,
+          -6.224507
+        ],
+        [
+          106.809275,
+          -6.224581
+        ],
+        [
+          106.8093,
+          -6.224581
+        ],
+        [
+          106.809299,
+          -6.224654
+        ],
+        [
+          106.809285,
+          -6.224653
+        ],
+        [
+          106.809285,
+          -6.224672
+        ],
+        [
+          106.809314,
+          -6.224672
+        ]
+      ]
+    },
+    {
+      "id": "1506002548",
+      "coords": [
+        [
+          106.810405,
+          -6.224451
+        ],
+        [
+          106.810406,
+          -6.224511
+        ],
+        [
+          106.810433,
+          -6.224511
+        ],
+        [
+          106.810433,
+          -6.22457
+        ],
+        [
+          106.810404,
+          -6.22457
+        ],
+        [
+          106.810405,
+          -6.224658
+        ],
+        [
+          106.810398,
+          -6.224658
+        ],
+        [
+          106.810398,
+          -6.224608
+        ],
+        [
+          106.810346,
+          -6.224608
+        ],
+        [
+          106.810348,
+          -6.22488
+        ],
+        [
+          106.810449,
+          -6.224879
+        ],
+        [
+          106.810484,
+          -6.224879
+        ],
+        [
+          106.810481,
+          -6.22445
+        ],
+        [
+          106.810451,
+          -6.224451
+        ],
+        [
+          106.810405,
+          -6.224451
+        ]
+      ]
+    },
+    {
+      "id": "1560949446",
+      "name": "Black Owl SCBD",
+      "coords": [
+        [
+          106.80747,
+          -6.227951
+        ],
+        [
+          106.807822,
+          -6.227993
+        ],
+        [
+          106.807732,
+          -6.228543
+        ],
+        [
+          106.807386,
+          -6.228462
+        ],
+        [
+          106.80747,
+          -6.227951
+        ]
+      ]
+    }
+  ],
+  "parks": [
+    {
+      "id": "28197413",
+      "name": "Taman Widya Chandra",
+      "coords": [
+        [
+          106.813462,
+          -6.228497
+        ],
+        [
+          106.813164,
+          -6.228624
+        ],
+        [
+          106.813032,
+          -6.228124
+        ],
+        [
+          106.81296,
+          -6.227794
+        ],
+        [
+          106.812917,
+          -6.227629
+        ],
+        [
+          106.812863,
+          -6.227403
+        ],
+        [
+          106.813462,
+          -6.228497
+        ]
+      ]
+    },
+    {
+      "id": "528667327",
+      "name": "SCBD Park",
+      "coords": [
+        [
+          106.809184,
+          -6.22587
+        ],
+        [
+          106.8105,
+          -6.225879
+        ],
+        [
+          106.810532,
+          -6.225914
+        ],
+        [
+          106.810462,
+          -6.228369
+        ],
+        [
+          106.810407,
+          -6.228691
+        ],
+        [
+          106.81034,
+          -6.228886
+        ],
+        [
+          106.810217,
+          -6.22912
+        ],
+        [
+          106.809967,
+          -6.229431
+        ],
+        [
+          106.809881,
+          -6.229495
+        ],
+        [
+          106.809771,
+          -6.229524
+        ],
+        [
+          106.809678,
+          -6.229507
+        ],
+        [
+          106.809509,
+          -6.229436
+        ],
+        [
+          106.809419,
+          -6.229336
+        ],
+        [
+          106.809238,
+          -6.229074
+        ],
+        [
+          106.809133,
+          -6.228863
+        ],
+        [
+          106.809054,
+          -6.228618
+        ],
+        [
+          106.809018,
+          -6.228435
+        ],
+        [
+          106.809065,
+          -6.225924
+        ],
+        [
+          106.809094,
+          -6.225887
+        ],
+        [
+          106.809184,
+          -6.22587
+        ]
+      ]
+    },
+    {
+      "id": "943460509",
+      "coords": [
+        [
+          106.807942,
+          -6.227089
+        ],
+        [
+          106.80788,
+          -6.227079
+        ],
+        [
+          106.807741,
+          -6.227063
+        ],
+        [
+          106.807749,
+          -6.227171
+        ],
+        [
+          106.80787,
+          -6.227165
+        ],
+        [
+          106.807992,
+          -6.227149
+        ],
+        [
+          106.808127,
+          -6.227127
+        ],
+        [
+          106.808122,
+          -6.22711
+        ],
+        [
+          106.807942,
+          -6.227089
+        ]
+      ]
+    },
+    {
+      "id": "943460510",
+      "coords": [
+        [
+          106.808019,
+          -6.227269
+        ],
+        [
+          106.808033,
+          -6.22731
+        ],
+        [
+          106.808033,
+          -6.227357
+        ],
+        [
+          106.808043,
+          -6.227356
+        ],
+        [
+          106.808052,
+          -6.227302
+        ],
+        [
+          106.808065,
+          -6.227268
+        ],
+        [
+          106.808108,
+          -6.227198
+        ],
+        [
+          106.807984,
+          -6.22721
+        ],
+        [
+          106.808019,
+          -6.227269
+        ]
+      ]
+    }
+  ]
+}

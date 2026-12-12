@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="960" height="960" rx="220" fill="url(#bg)" stroke="#38bdf8" stroke-width="24"/>
+  <!-- Crossroads -->
+  <rect x="412" y="96" width="200" height="832" rx="24" fill="url(#road)"/>
+  <rect x="96" y="412" width="832" height="200" rx="24" fill="url(#road)"/>
+  <!-- Traffic light housing -->
+  <rect x="352" y="176" width="320" height="672" rx="96" fill="#020617" stroke="#64748b" stroke-width="22"/>
+  <!-- Red, Amber, Green lights -->
+  <circle cx="512" cy="316" r="78" fill="#ef4444"/>
+  <circle cx="512" cy="512" r="78" fill="#facc15"/>
+  <circle cx="512" cy="708" r="78" fill="#22c55e"/>
+</svg>

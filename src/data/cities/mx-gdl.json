@@ -1,0 +1,4215 @@
+{
+  "id": "mx-gdl",
+  "name": "Centro Historico",
+  "city": "Guadalajara",
+  "country": "Mexico",
+  "countryCode": "MX",
+  "drivingSide": "right",
+  "bbox": [
+    -103.353,
+    20.6745,
+    -103.3465,
+    20.679
+  ],
+  "description": "Orthogonal Guadalajara downtown blocks with lively right-hand commercial flow.",
+  "trafficProfile": {
+    "spawnRatePerMin": 35,
+    "mix": {
+      "car": 0.5,
+      "motorcycle": 0.18,
+      "van": 0.2,
+      "truck": 0.12
+    },
+    "aggressiveness": 0.54,
+    "baseSpeedKmh": 38
+  },
+  "center": [
+    -103.34975,
+    20.67675
+  ],
+  "nodes": [
+    {
+      "id": "1369529309",
+      "lon": -103.351393,
+      "lat": 20.677269,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1041147115",
+      "lon": -103.350558,
+      "lat": 20.677288,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "291180168",
+      "lon": -103.351491,
+      "lat": 20.674226,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "6929932163",
+      "lon": -103.351481,
+      "lat": 20.675018,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1341846739",
+      "lon": -103.349656,
+      "lat": 20.674269,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "1341846736",
+      "lon": -103.349675,
+      "lat": 20.675071,
+      "hasSignalTag": true,
+      "degree": 3
+    },
+    {
+      "id": "1394290418",
+      "lon": -103.352404,
+      "lat": 20.674991,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "291180166",
+      "lon": -103.352436,
+      "lat": 20.674201,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "1369529335",
+      "lon": -103.348864,
+      "lat": 20.675099,
+      "hasSignalTag": true,
+      "degree": 3
+    },
+    {
+      "id": "1369529286",
+      "lon": -103.348817,
+      "lat": 20.674292,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "801436704",
+      "lon": -103.346628,
+      "lat": 20.678114,
+      "hasSignalTag": true,
+      "degree": 3
+    },
+    {
+      "id": "7147588950",
+      "lon": -103.347455,
+      "lat": 20.678091,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "801436694",
+      "lon": -103.35235,
+      "lat": 20.679416,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "801436688",
+      "lon": -103.35237,
+      "lat": 20.678694,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1369529337",
+      "lon": -103.352407,
+      "lat": 20.67802,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1369529333",
+      "lon": -103.352393,
+      "lat": 20.677249,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1369529331",
+      "lon": -103.352338,
+      "lat": 20.676422,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "291180106",
+      "lon": -103.34646,
+      "lat": 20.674377,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "130153753",
+      "lon": -103.346506,
+      "lat": 20.675168,
+      "hasSignalTag": true,
+      "degree": 3
+    },
+    {
+      "id": "1369529315",
+      "lon": -103.351355,
+      "lat": 20.678,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "801436671",
+      "lon": -103.351338,
+      "lat": 20.678722,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "801436659",
+      "lon": -103.351307,
+      "lat": 20.679437,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "801436698",
+      "lon": -103.350387,
+      "lat": 20.679462,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "801436683",
+      "lon": -103.350414,
+      "lat": 20.678736,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1975868123",
+      "lon": -103.350453,
+      "lat": 20.678009,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "4308305490",
+      "lon": -103.350474,
+      "lat": 20.677242,
+      "hasSignalTag": true,
+      "degree": 2
+    },
+    {
+      "id": "1975878327",
+      "lon": -103.349057,
+      "lat": 20.678786,
+      "hasSignalTag": true,
+      "degree": 3
+    },
+    {
+      "id": "801436632",
+      "lon": -103.349007,
+      "lat": 20.678034,
+      "hasSignalTag": true,
+      "degree": 3
+    },
+    {
+      "id": "7914822015",
+      "lon": -103.346545,
+      "lat": 20.676596,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "7599240098",
+      "lon": -103.346575,
+      "lat": 20.677349,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "1975878328",
+      "lon": -103.346674,
+      "lat": 20.678853,
+      "hasSignalTag": true,
+      "degree": 2
+    },
+    {
+      "id": "1975868126",
+      "lon": -103.348202,
+      "lat": 20.678066,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "1975868130",
+      "lon": -103.348271,
+      "lat": 20.678816,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "11627463145",
+      "lon": -103.3465,
+      "lat": 20.677373,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "8390244081",
+      "lon": -103.347283,
+      "lat": 20.675147,
+      "hasSignalTag": true,
+      "degree": 2
+    },
+    {
+      "id": "6492906163",
+      "lon": -103.347508,
+      "lat": 20.678838,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "1767721271",
+      "lon": -103.353444,
+      "lat": 20.675716,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "1369529345",
+      "lon": -103.352364,
+      "lat": 20.675736,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1224744792",
+      "lon": -103.351432,
+      "lat": 20.675757,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1459071594",
+      "lon": -103.350558,
+      "lat": 20.67577,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1369105715",
+      "lon": -103.349706,
+      "lat": 20.675783,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1369529327",
+      "lon": -103.350512,
+      "lat": 20.676507,
+      "hasSignalTag": true,
+      "degree": 3
+    },
+    {
+      "id": "477086493",
+      "lon": -103.353333,
+      "lat": 20.678051,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "1394317038",
+      "lon": -103.349807,
+      "lat": 20.678015,
+      "hasSignalTag": true,
+      "degree": 3
+    },
+    {
+      "id": "1394317042",
+      "lon": -103.349844,
+      "lat": 20.678756,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1394317026",
+      "lon": -103.349885,
+      "lat": 20.679487,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "11623571931",
+      "lon": -103.346485,
+      "lat": 20.677348,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1369529293",
+      "lon": -103.351416,
+      "lat": 20.676491,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1369529329",
+      "lon": -103.35287,
+      "lat": 20.677235,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "6492906169",
+      "lon": -103.347595,
+      "lat": 20.678087,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "6492906170",
+      "lon": -103.347631,
+      "lat": 20.678836,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "801436708",
+      "lon": -103.353242,
+      "lat": 20.678686,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "801504802",
+      "lon": -103.3506,
+      "lat": 20.675044,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "291180169",
+      "lon": -103.350642,
+      "lat": 20.674237,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "7788347200",
+      "lon": -103.35176,
+      "lat": 20.677266,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "1287228751",
+      "lon": -103.353421,
+      "lat": 20.677223,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "1224435528",
+      "lon": -103.35342,
+      "lat": 20.676381,
+      "hasSignalTag": true,
+      "degree": 1
+    },
+    {
+      "id": "12772647327",
+      "lon": -103.35305,
+      "lat": 20.674966,
+      "hasSignalTag": false,
+      "degree": 1
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_1",
+      "from": "1369529309",
+      "to": "1041147115",
+      "name": "Avenida Hidalgo",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -103.351393,
+          20.677269
+        ],
+        [
+          -103.350558,
+          20.677288
+        ]
+      ]
+    },
+    {
+      "id": "seg_2",
+      "from": "291180168",
+      "to": "6929932163",
+      "name": "Calle Enrique González Martínez",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351491,
+          20.674226
+        ],
+        [
+          -103.351481,
+          20.675018
+        ]
+      ]
+    },
+    {
+      "id": "seg_3",
+      "from": "1341846739",
+      "to": "1341846736",
+      "name": "Calle Ocampo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.349656,
+          20.674269
+        ],
+        [
+          -103.349675,
+          20.675071
+        ]
+      ]
+    },
+    {
+      "id": "seg_4",
+      "from": "1394290418",
+      "to": "291180166",
+      "name": "Avenida 8 de Julio",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.352404,
+          20.674991
+        ],
+        [
+          -103.352424,
+          20.674511
+        ],
+        [
+          -103.352436,
+          20.674201
+        ]
+      ]
+    },
+    {
+      "id": "seg_5",
+      "from": "1369529335",
+      "to": "1369529286",
+      "name": "Calle Galeana",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.348864,
+          20.675099
+        ],
+        [
+          -103.348817,
+          20.674292
+        ]
+      ]
+    },
+    {
+      "id": "seg_6",
+      "from": "801436704",
+      "to": "7147588950",
+      "name": "Calle Independencia",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -103.346628,
+          20.678114
+        ],
+        [
+          -103.347032,
+          20.678105
+        ],
+        [
+          -103.347455,
+          20.678091
+        ]
+      ]
+    },
+    {
+      "id": "seg_7",
+      "from": "801436694",
+      "to": "801436688",
+      "name": "Calle Mariano de la Bárcena",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -103.35235,
+          20.679416
+        ],
+        [
+          -103.35237,
+          20.678694
+        ]
+      ]
+    },
+    {
+      "id": "seg_8",
+      "from": "801436688",
+      "to": "1369529337",
+      "name": "Calle Mariano de la Bárcena",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -103.35237,
+          20.678694
+        ],
+        [
+          -103.352407,
+          20.67802
+        ]
+      ]
+    },
+    {
+      "id": "seg_9",
+      "from": "1369529337",
+      "to": "1369529333",
+      "name": "Calle Mariano de la Bárcena",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -103.352407,
+          20.67802
+        ],
+        [
+          -103.352426,
+          20.677481
+        ],
+        [
+          -103.352422,
+          20.677371
+        ],
+        [
+          -103.352393,
+          20.677249
+        ]
+      ]
+    },
+    {
+      "id": "seg_10",
+      "from": "1369529333",
+      "to": "1369529331",
+      "name": "Calle Mariano de la Bárcena",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -103.352393,
+          20.677249
+        ],
+        [
+          -103.352384,
+          20.677209
+        ],
+        [
+          -103.352374,
+          20.677161
+        ],
+        [
+          -103.35236,
+          20.677071
+        ],
+        [
+          -103.352338,
+          20.676422
+        ]
+      ]
+    },
+    {
+      "id": "seg_11",
+      "from": "291180106",
+      "to": "130153753",
+      "name": "Avenida Ramón Corona",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.34646,
+          20.674377
+        ],
+        [
+          -103.346479,
+          20.674667
+        ],
+        [
+          -103.346506,
+          20.675168
+        ]
+      ]
+    },
+    {
+      "id": "seg_12",
+      "from": "1369529315",
+      "to": "801436671",
+      "name": "Calle Contreras Medellín",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351355,
+          20.678
+        ],
+        [
+          -103.351338,
+          20.678722
+        ]
+      ]
+    },
+    {
+      "id": "seg_13",
+      "from": "801436671",
+      "to": "801436659",
+      "name": "Calle Contreras Medellín",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351338,
+          20.678722
+        ],
+        [
+          -103.351307,
+          20.679437
+        ]
+      ]
+    },
+    {
+      "id": "seg_14",
+      "from": "801436698",
+      "to": "801436683",
+      "name": "Calle Jesús González Ortega",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350387,
+          20.679462
+        ],
+        [
+          -103.350414,
+          20.678736
+        ]
+      ]
+    },
+    {
+      "id": "seg_15",
+      "from": "801436683",
+      "to": "1975868123",
+      "name": "Calle Jesús González Ortega",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350414,
+          20.678736
+        ],
+        [
+          -103.350453,
+          20.678009
+        ]
+      ]
+    },
+    {
+      "id": "seg_16",
+      "from": "1975868123",
+      "to": "4308305490",
+      "name": "Calle Jesús González Ortega",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350453,
+          20.678009
+        ],
+        [
+          -103.350467,
+          20.677354
+        ],
+        [
+          -103.350474,
+          20.677242
+        ]
+      ]
+    },
+    {
+      "id": "seg_17",
+      "from": "1975878327",
+      "to": "801436632",
+      "name": "Calle Santa Mónica",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -103.349057,
+          20.678786
+        ],
+        [
+          -103.349007,
+          20.678034
+        ]
+      ]
+    },
+    {
+      "id": "seg_18",
+      "from": "130153753",
+      "to": "7914822015",
+      "name": "Avenida Ramón Corona",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.346506,
+          20.675168
+        ],
+        [
+          -103.346524,
+          20.675862
+        ],
+        [
+          -103.346525,
+          20.675894
+        ],
+        [
+          -103.346545,
+          20.676596
+        ]
+      ]
+    },
+    {
+      "id": "seg_19",
+      "from": "7914822015",
+      "to": "7599240098",
+      "name": "Calle Liceo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.346545,
+          20.676596
+        ],
+        [
+          -103.346564,
+          20.677309
+        ],
+        [
+          -103.346575,
+          20.677349
+        ]
+      ]
+    },
+    {
+      "id": "seg_20",
+      "from": "7599240098",
+      "to": "801436704",
+      "name": "Calle Liceo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.346575,
+          20.677349
+        ],
+        [
+          -103.346592,
+          20.677433
+        ],
+        [
+          -103.346608,
+          20.677781
+        ],
+        [
+          -103.346628,
+          20.678114
+        ]
+      ]
+    },
+    {
+      "id": "seg_21",
+      "from": "801436704",
+      "to": "1975878328",
+      "name": "Calle Liceo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.346628,
+          20.678114
+        ],
+        [
+          -103.346674,
+          20.678853
+        ]
+      ]
+    },
+    {
+      "id": "seg_22",
+      "from": "1975868126",
+      "to": "1975868130",
+      "name": "Calle Pedro Loza",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.348202,
+          20.678066
+        ],
+        [
+          -103.348271,
+          20.678816
+        ]
+      ]
+    },
+    {
+      "id": "seg_23",
+      "from": "1041147115",
+      "to": "11627463145",
+      "name": "Avenida Hidalgo",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -103.350558,
+          20.677288
+        ],
+        [
+          -103.349811,
+          20.677318
+        ],
+        [
+          -103.347366,
+          20.677428
+        ],
+        [
+          -103.3465,
+          20.677373
+        ]
+      ]
+    },
+    {
+      "id": "seg_24",
+      "from": "8390244081",
+      "to": "1369529335",
+      "name": "Avenida Juárez",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.347283,
+          20.675147
+        ],
+        [
+          -103.347295,
+          20.675147
+        ],
+        [
+          -103.347332,
+          20.675147
+        ],
+        [
+          -103.347367,
+          20.675146
+        ],
+        [
+          -103.347381,
+          20.675146
+        ],
+        [
+          -103.347419,
+          20.675147
+        ],
+        [
+          -103.348042,
+          20.675128
+        ],
+        [
+          -103.348864,
+          20.675099
+        ]
+      ]
+    },
+    {
+      "id": "seg_25",
+      "from": "1369529335",
+      "to": "1341846736",
+      "name": "Avenida Juárez",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.348864,
+          20.675099
+        ],
+        [
+          -103.349675,
+          20.675071
+        ]
+      ]
+    },
+    {
+      "id": "seg_26",
+      "from": "6492906163",
+      "to": "1975878328",
+      "name": "Calle Juan Manuel",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -103.347508,
+          20.678838
+        ],
+        [
+          -103.346674,
+          20.678853
+        ]
+      ]
+    },
+    {
+      "id": "seg_27",
+      "from": "1767721271",
+      "to": "1369529345",
+      "name": "Calle Pedro Moreno",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.353444,
+          20.675716
+        ],
+        [
+          -103.352857,
+          20.675724
+        ],
+        [
+          -103.352364,
+          20.675736
+        ]
+      ]
+    },
+    {
+      "id": "seg_28",
+      "from": "1369529345",
+      "to": "1224744792",
+      "name": "Calle Pedro Moreno",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.352364,
+          20.675736
+        ],
+        [
+          -103.351432,
+          20.675757
+        ]
+      ]
+    },
+    {
+      "id": "seg_29",
+      "from": "1224744792",
+      "to": "1459071594",
+      "name": "Calle Pedro Moreno",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351432,
+          20.675757
+        ],
+        [
+          -103.350825,
+          20.675766
+        ],
+        [
+          -103.350558,
+          20.67577
+        ]
+      ]
+    },
+    {
+      "id": "seg_30",
+      "from": "1459071594",
+      "to": "1369105715",
+      "name": "Calle Pedro Moreno",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350558,
+          20.67577
+        ],
+        [
+          -103.349706,
+          20.675783
+        ]
+      ]
+    },
+    {
+      "id": "seg_31",
+      "from": "4308305490",
+      "to": "1369529327",
+      "name": "Calle Jesús González Ortega",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350474,
+          20.677242
+        ],
+        [
+          -103.350475,
+          20.677225
+        ],
+        [
+          -103.350512,
+          20.676507
+        ]
+      ]
+    },
+    {
+      "id": "seg_32",
+      "from": "1369529315",
+      "to": "1369529337",
+      "name": "Calle Independencia",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351355,
+          20.678
+        ],
+        [
+          -103.352407,
+          20.67802
+        ]
+      ]
+    },
+    {
+      "id": "seg_33",
+      "from": "1369529337",
+      "to": "477086493",
+      "name": "Calle Independencia",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.352407,
+          20.67802
+        ],
+        [
+          -103.352993,
+          20.678042
+        ],
+        [
+          -103.353333,
+          20.678051
+        ]
+      ]
+    },
+    {
+      "id": "seg_34",
+      "from": "1394317038",
+      "to": "1394317042",
+      "name": "Calle Ignacio Zaragoza",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.349807,
+          20.678015
+        ],
+        [
+          -103.349844,
+          20.678756
+        ]
+      ]
+    },
+    {
+      "id": "seg_35",
+      "from": "1394317042",
+      "to": "1394317026",
+      "name": "Calle Ignacio Zaragoza",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.349844,
+          20.678756
+        ],
+        [
+          -103.349885,
+          20.679487
+        ]
+      ]
+    },
+    {
+      "id": "seg_36",
+      "from": "801436632",
+      "to": "1394317038",
+      "name": "Calle Independencia",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.349007,
+          20.678034
+        ],
+        [
+          -103.34907,
+          20.678032
+        ],
+        [
+          -103.349683,
+          20.678017
+        ],
+        [
+          -103.349807,
+          20.678015
+        ]
+      ]
+    },
+    {
+      "id": "seg_37",
+      "from": "7599240098",
+      "to": "11623571931",
+      "name": "Avenida Hidalgo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.346575,
+          20.677349
+        ],
+        [
+          -103.346485,
+          20.677348
+        ]
+      ]
+    },
+    {
+      "id": "seg_38",
+      "from": "1369529293",
+      "to": "1369529309",
+      "name": "Calle Contreras Medellín",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351416,
+          20.676491
+        ],
+        [
+          -103.351395,
+          20.677231
+        ],
+        [
+          -103.351393,
+          20.677269
+        ]
+      ]
+    },
+    {
+      "id": "seg_39",
+      "from": "1369529309",
+      "to": "1369529315",
+      "name": "Calle Contreras Medellín",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351393,
+          20.677269
+        ],
+        [
+          -103.351391,
+          20.677329
+        ],
+        [
+          -103.351355,
+          20.678
+        ]
+      ]
+    },
+    {
+      "id": "seg_40",
+      "from": "1394317038",
+      "to": "1975868123",
+      "name": "Calle Independencia",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.349807,
+          20.678015
+        ],
+        [
+          -103.350148,
+          20.678011
+        ],
+        [
+          -103.350453,
+          20.678009
+        ]
+      ]
+    },
+    {
+      "id": "seg_41",
+      "from": "1975868123",
+      "to": "1369529315",
+      "name": "Calle Independencia",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350453,
+          20.678009
+        ],
+        [
+          -103.351355,
+          20.678
+        ]
+      ]
+    },
+    {
+      "id": "seg_42",
+      "from": "1369529331",
+      "to": "1369529345",
+      "name": "Avenida 8 de Julio",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.352338,
+          20.676422
+        ],
+        [
+          -103.352364,
+          20.675736
+        ]
+      ]
+    },
+    {
+      "id": "seg_43",
+      "from": "1369529345",
+      "to": "1394290418",
+      "name": "Avenida 8 de Julio",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.352364,
+          20.675736
+        ],
+        [
+          -103.352404,
+          20.674991
+        ]
+      ]
+    },
+    {
+      "id": "seg_44",
+      "from": "1369529329",
+      "to": "1369529333",
+      "name": "Avenida Hidalgo",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.35287,
+          20.677235
+        ],
+        [
+          -103.352393,
+          20.677249
+        ]
+      ]
+    },
+    {
+      "id": "seg_45",
+      "from": "7147588950",
+      "to": "6492906169",
+      "name": "Calle Independencia",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.347455,
+          20.678091
+        ],
+        [
+          -103.34748,
+          20.678089
+        ],
+        [
+          -103.347526,
+          20.678089
+        ],
+        [
+          -103.347571,
+          20.678088
+        ],
+        [
+          -103.347595,
+          20.678087
+        ]
+      ]
+    },
+    {
+      "id": "seg_46",
+      "from": "6492906169",
+      "to": "1975868126",
+      "name": "Calle Independencia",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.347595,
+          20.678087
+        ],
+        [
+          -103.348202,
+          20.678066
+        ]
+      ]
+    },
+    {
+      "id": "seg_47",
+      "from": "1975868126",
+      "to": "801436632",
+      "name": "Calle Independencia",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.348202,
+          20.678066
+        ],
+        [
+          -103.349007,
+          20.678034
+        ]
+      ]
+    },
+    {
+      "id": "seg_48",
+      "from": "6492906170",
+      "to": "6492906163",
+      "name": "Calle Juan Manuel",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.347631,
+          20.678836
+        ],
+        [
+          -103.347614,
+          20.678836
+        ],
+        [
+          -103.347567,
+          20.678836
+        ],
+        [
+          -103.347522,
+          20.678837
+        ],
+        [
+          -103.347508,
+          20.678838
+        ]
+      ]
+    },
+    {
+      "id": "seg_49",
+      "from": "801436708",
+      "to": "801436688",
+      "name": "Calle Juan Manuel",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.353242,
+          20.678686
+        ],
+        [
+          -103.35237,
+          20.678694
+        ]
+      ]
+    },
+    {
+      "id": "seg_50",
+      "from": "801436688",
+      "to": "801436671",
+      "name": "Calle Juan Manuel",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.35237,
+          20.678694
+        ],
+        [
+          -103.351338,
+          20.678722
+        ]
+      ]
+    },
+    {
+      "id": "seg_51",
+      "from": "801436671",
+      "to": "801436683",
+      "name": "Calle Juan Manuel",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351338,
+          20.678722
+        ],
+        [
+          -103.350783,
+          20.67873
+        ],
+        [
+          -103.350414,
+          20.678736
+        ]
+      ]
+    },
+    {
+      "id": "seg_52",
+      "from": "801436683",
+      "to": "1394317042",
+      "name": "Calle Juan Manuel",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350414,
+          20.678736
+        ],
+        [
+          -103.349844,
+          20.678756
+        ]
+      ]
+    },
+    {
+      "id": "seg_53",
+      "from": "1394317042",
+      "to": "1975878327",
+      "name": "Calle Juan Manuel",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.349844,
+          20.678756
+        ],
+        [
+          -103.349057,
+          20.678786
+        ]
+      ]
+    },
+    {
+      "id": "seg_54",
+      "from": "1975878327",
+      "to": "1975868130",
+      "name": "Calle Juan Manuel",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.349057,
+          20.678786
+        ],
+        [
+          -103.348271,
+          20.678816
+        ]
+      ]
+    },
+    {
+      "id": "seg_55",
+      "from": "1975868130",
+      "to": "6492906170",
+      "name": "Calle Juan Manuel",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.348271,
+          20.678816
+        ],
+        [
+          -103.347631,
+          20.678836
+        ]
+      ]
+    },
+    {
+      "id": "seg_56",
+      "from": "801504802",
+      "to": "291180169",
+      "name": "Calle Donato Guerra",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.3506,
+          20.675044
+        ],
+        [
+          -103.350642,
+          20.674237
+        ]
+      ]
+    },
+    {
+      "id": "seg_57",
+      "from": "7788347200",
+      "to": "1369529309",
+      "name": "Avenida Hidalgo",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.35176,
+          20.677266
+        ],
+        [
+          -103.351393,
+          20.677269
+        ]
+      ]
+    },
+    {
+      "id": "seg_58",
+      "from": "1369529333",
+      "to": "7788347200",
+      "name": "Avenida Hidalgo",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.352393,
+          20.677249
+        ],
+        [
+          -103.352098,
+          20.677258
+        ],
+        [
+          -103.35176,
+          20.677266
+        ]
+      ]
+    },
+    {
+      "id": "seg_59",
+      "from": "1287228751",
+      "to": "1369529329",
+      "name": "Avenida Hidalgo",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.353421,
+          20.677223
+        ],
+        [
+          -103.35287,
+          20.677235
+        ]
+      ]
+    },
+    {
+      "id": "seg_60",
+      "from": "1369529327",
+      "to": "1369529293",
+      "name": "Calle Morelos",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350512,
+          20.676507
+        ],
+        [
+          -103.351035,
+          20.676498
+        ],
+        [
+          -103.351416,
+          20.676491
+        ]
+      ]
+    },
+    {
+      "id": "seg_61",
+      "from": "1369529293",
+      "to": "1369529331",
+      "name": "Calle Morelos",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351416,
+          20.676491
+        ],
+        [
+          -103.351844,
+          20.676459
+        ],
+        [
+          -103.352338,
+          20.676422
+        ]
+      ]
+    },
+    {
+      "id": "seg_62",
+      "from": "1369529331",
+      "to": "1224435528",
+      "name": "Calle Morelos",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.352338,
+          20.676422
+        ],
+        [
+          -103.352862,
+          20.676403
+        ],
+        [
+          -103.35342,
+          20.676381
+        ]
+      ]
+    },
+    {
+      "id": "seg_63",
+      "from": "1394290418",
+      "to": "12772647327",
+      "name": "Avenida Juárez",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.352404,
+          20.674991
+        ],
+        [
+          -103.352829,
+          20.674975
+        ],
+        [
+          -103.35305,
+          20.674966
+        ]
+      ]
+    },
+    {
+      "id": "seg_64",
+      "from": "6929932163",
+      "to": "1224744792",
+      "name": "Calle Enrique González Martínez",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351481,
+          20.675018
+        ],
+        [
+          -103.351432,
+          20.675757
+        ]
+      ]
+    },
+    {
+      "id": "seg_65",
+      "from": "1224744792",
+      "to": "1369529293",
+      "name": "Calle Enrique González Martínez",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.351432,
+          20.675757
+        ],
+        [
+          -103.351416,
+          20.676491
+        ]
+      ]
+    },
+    {
+      "id": "seg_66",
+      "from": "1341846736",
+      "to": "801504802",
+      "name": "Avenida Juárez",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.349675,
+          20.675071
+        ],
+        [
+          -103.3506,
+          20.675044
+        ]
+      ]
+    },
+    {
+      "id": "seg_67",
+      "from": "801504802",
+      "to": "6929932163",
+      "name": "Avenida Juárez",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.3506,
+          20.675044
+        ],
+        [
+          -103.351481,
+          20.675018
+        ]
+      ]
+    },
+    {
+      "id": "seg_68",
+      "from": "1369529327",
+      "to": "1459071594",
+      "name": "Calle Donato Guerra",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350512,
+          20.676507
+        ],
+        [
+          -103.350542,
+          20.676029
+        ],
+        [
+          -103.350558,
+          20.67577
+        ]
+      ]
+    },
+    {
+      "id": "seg_69",
+      "from": "1459071594",
+      "to": "801504802",
+      "name": "Calle Donato Guerra",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -103.350558,
+          20.67577
+        ],
+        [
+          -103.3506,
+          20.675044
+        ]
+      ]
+    },
+    {
+      "id": "seg_70",
+      "from": "6929932163",
+      "to": "1394290418",
+      "name": "Avenida Juárez",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.351481,
+          20.675018
+        ],
+        [
+          -103.352404,
+          20.674991
+        ]
+      ]
+    },
+    {
+      "id": "seg_71",
+      "from": "130153753",
+      "to": "8390244081",
+      "name": "Avenida Juárez",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -103.346506,
+          20.675168
+        ],
+        [
+          -103.347241,
+          20.675148
+        ],
+        [
+          -103.347283,
+          20.675147
+        ]
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "89819878",
+      "name": "Catedral de la Asunción de María Santísima",
+      "coords": [
+        [
+          -103.347343,
+          20.677264
+        ],
+        [
+          -103.347237,
+          20.677267
+        ],
+        [
+          -103.347007,
+          20.677275
+        ],
+        [
+          -103.346609,
+          20.677289
+        ],
+        [
+          -103.34659,
+          20.676913
+        ],
+        [
+          -103.346729,
+          20.676907
+        ],
+        [
+          -103.346733,
+          20.677003
+        ],
+        [
+          -103.347062,
+          20.676991
+        ],
+        [
+          -103.347224,
+          20.676985
+        ],
+        [
+          -103.347332,
+          20.676982
+        ],
+        [
+          -103.347343,
+          20.677264
+        ]
+      ]
+    },
+    {
+      "id": "144358074",
+      "name": "Sagrario Metropolitano",
+      "coords": [
+        [
+          -103.347327,
+          20.67685
+        ],
+        [
+          -103.347158,
+          20.676855
+        ],
+        [
+          -103.34716,
+          20.676902
+        ],
+        [
+          -103.347059,
+          20.676905
+        ],
+        [
+          -103.347023,
+          20.676906
+        ],
+        [
+          -103.347021,
+          20.676856
+        ],
+        [
+          -103.346869,
+          20.676861
+        ],
+        [
+          -103.34686,
+          20.67664
+        ],
+        [
+          -103.34732,
+          20.676627
+        ],
+        [
+          -103.347327,
+          20.67685
+        ]
+      ]
+    },
+    {
+      "id": "158307961",
+      "name": "CASA REMUS",
+      "coords": [
+        [
+          -103.347979,
+          20.675011
+        ],
+        [
+          -103.347944,
+          20.675048
+        ],
+        [
+          -103.347807,
+          20.675054
+        ],
+        [
+          -103.347803,
+          20.674964
+        ],
+        [
+          -103.347746,
+          20.674967
+        ],
+        [
+          -103.347744,
+          20.674934
+        ],
+        [
+          -103.347975,
+          20.674924
+        ],
+        [
+          -103.347979,
+          20.675011
+        ]
+      ]
+    },
+    {
+      "id": "158308187",
+      "name": "Teatro Variedades",
+      "coords": [
+        [
+          -103.350007,
+          20.674994
+        ],
+        [
+          -103.350003,
+          20.67453
+        ],
+        [
+          -103.349942,
+          20.67453
+        ],
+        [
+          -103.349941,
+          20.674491
+        ],
+        [
+          -103.349794,
+          20.674492
+        ],
+        [
+          -103.349706,
+          20.674548
+        ],
+        [
+          -103.349708,
+          20.674952
+        ],
+        [
+          -103.349754,
+          20.674996
+        ],
+        [
+          -103.350007,
+          20.674994
+        ]
+      ]
+    },
+    {
+      "id": "165212179",
+      "name": ".",
+      "coords": [
+        [
+          -103.347406,
+          20.678622
+        ],
+        [
+          -103.347108,
+          20.678634
+        ],
+        [
+          -103.347088,
+          20.67819
+        ],
+        [
+          -103.347385,
+          20.678179
+        ],
+        [
+          -103.347406,
+          20.678622
+        ]
+      ]
+    },
+    {
+      "id": "220547130",
+      "name": "Plaza de la Tecnología",
+      "coords": [
+        [
+          -103.347604,
+          20.674394
+        ],
+        [
+          -103.347446,
+          20.674401
+        ],
+        [
+          -103.34745,
+          20.674553
+        ],
+        [
+          -103.347568,
+          20.674549
+        ],
+        [
+          -103.347569,
+          20.674626
+        ],
+        [
+          -103.347663,
+          20.674624
+        ],
+        [
+          -103.347662,
+          20.674549
+        ],
+        [
+          -103.347611,
+          20.674549
+        ],
+        [
+          -103.347604,
+          20.674394
+        ]
+      ]
+    },
+    {
+      "id": "220547356",
+      "name": "Iglesia de La Merced",
+      "coords": [
+        [
+          -103.348454,
+          20.677575
+        ],
+        [
+          -103.348227,
+          20.677588
+        ],
+        [
+          -103.348262,
+          20.678004
+        ],
+        [
+          -103.34847,
+          20.678
+        ],
+        [
+          -103.348465,
+          20.677871
+        ],
+        [
+          -103.348454,
+          20.677575
+        ]
+      ]
+    },
+    {
+      "id": "368640819",
+      "name": "Liverpool",
+      "coords": [
+        [
+          -103.347222,
+          20.675563
+        ],
+        [
+          -103.346994,
+          20.675572
+        ],
+        [
+          -103.346977,
+          20.675322
+        ],
+        [
+          -103.347215,
+          20.675315
+        ],
+        [
+          -103.347222,
+          20.675563
+        ]
+      ]
+    },
+    {
+      "id": "388588855",
+      "name": "Hotel Rotonda",
+      "coords": [
+        [
+          -103.346615,
+          20.678657
+        ],
+        [
+          -103.346607,
+          20.678489
+        ],
+        [
+          -103.346317,
+          20.678501
+        ],
+        [
+          -103.346326,
+          20.678669
+        ],
+        [
+          -103.346615,
+          20.678657
+        ]
+      ]
+    },
+    {
+      "id": "388589800",
+      "name": "Kiosko de la Plaza de Armas",
+      "coords": [
+        [
+          -103.346927,
+          20.676272
+        ],
+        [
+          -103.34689,
+          20.676272
+        ],
+        [
+          -103.346861,
+          20.67625
+        ],
+        [
+          -103.346859,
+          20.676211
+        ],
+        [
+          -103.346887,
+          20.676185
+        ],
+        [
+          -103.346923,
+          20.676184
+        ],
+        [
+          -103.346954,
+          20.676208
+        ],
+        [
+          -103.346955,
+          20.676248
+        ],
+        [
+          -103.346927,
+          20.676272
+        ]
+      ]
+    },
+    {
+      "id": "453216288",
+      "name": "Massive PC",
+      "coords": [
+        [
+          -103.346577,
+          20.674568
+        ],
+        [
+          -103.346836,
+          20.674565
+        ],
+        [
+          -103.346835,
+          20.674431
+        ],
+        [
+          -103.346576,
+          20.674434
+        ],
+        [
+          -103.346577,
+          20.674568
+        ]
+      ]
+    },
+    {
+      "id": "480916487",
+      "name": "Antiguo Edificio Teléfonos de México",
+      "coords": [
+        [
+          -103.350833,
+          20.675169
+        ],
+        [
+          -103.350836,
+          20.675362
+        ],
+        [
+          -103.350619,
+          20.675365
+        ],
+        [
+          -103.350616,
+          20.675172
+        ],
+        [
+          -103.350696,
+          20.67517
+        ],
+        [
+          -103.350833,
+          20.675169
+        ]
+      ]
+    },
+    {
+      "id": "480916488",
+      "name": "Biblioteca Iberoamericana Octavio Paz",
+      "coords": [
+        [
+          -103.348809,
+          20.675534
+        ],
+        [
+          -103.348816,
+          20.675739
+        ],
+        [
+          -103.348815,
+          20.675749
+        ],
+        [
+          -103.34881,
+          20.67576
+        ],
+        [
+          -103.348801,
+          20.675765
+        ],
+        [
+          -103.348788,
+          20.675768
+        ],
+        [
+          -103.348431,
+          20.675778
+        ],
+        [
+          -103.348429,
+          20.675732
+        ],
+        [
+          -103.348341,
+          20.675735
+        ],
+        [
+          -103.348334,
+          20.675565
+        ],
+        [
+          -103.348417,
+          20.675562
+        ],
+        [
+          -103.348417,
+          20.675544
+        ],
+        [
+          -103.348461,
+          20.675543
+        ],
+        [
+          -103.348463,
+          20.675584
+        ],
+        [
+          -103.348526,
+          20.675583
+        ],
+        [
+          -103.348524,
+          20.675542
+        ],
+        [
+          -103.348809,
+          20.675534
+        ]
+      ]
+    },
+    {
+      "id": "680240514",
+      "name": "Templo de Santa Teresa de Jesús",
+      "coords": [
+        [
+          -103.350313,
+          20.676377
+        ],
+        [
+          -103.350195,
+          20.676379
+        ],
+        [
+          -103.349938,
+          20.676384
+        ],
+        [
+          -103.349938,
+          20.676417
+        ],
+        [
+          -103.349896,
+          20.676418
+        ],
+        [
+          -103.349892,
+          20.676207
+        ],
+        [
+          -103.350077,
+          20.676204
+        ],
+        [
+          -103.350078,
+          20.676269
+        ],
+        [
+          -103.35025,
+          20.676266
+        ],
+        [
+          -103.35031,
+          20.676265
+        ],
+        [
+          -103.350313,
+          20.676377
+        ]
+      ]
+    },
+    {
+      "id": "680241732",
+      "name": "UNE Centro",
+      "coords": [
+        [
+          -103.348809,
+          20.675534
+        ],
+        [
+          -103.348799,
+          20.675245
+        ],
+        [
+          -103.348763,
+          20.675231
+        ],
+        [
+          -103.348452,
+          20.675245
+        ],
+        [
+          -103.348409,
+          20.675269
+        ],
+        [
+          -103.348417,
+          20.675544
+        ],
+        [
+          -103.348461,
+          20.675543
+        ],
+        [
+          -103.348463,
+          20.675584
+        ],
+        [
+          -103.348526,
+          20.675583
+        ],
+        [
+          -103.348524,
+          20.675542
+        ],
+        [
+          -103.348809,
+          20.675534
+        ]
+      ]
+    },
+    {
+      "id": "680241844",
+      "name": "Universidad Azteca de Guadalajara",
+      "coords": [
+        [
+          -103.348002,
+          20.675433
+        ],
+        [
+          -103.347922,
+          20.675435
+        ],
+        [
+          -103.347921,
+          20.675409
+        ],
+        [
+          -103.347771,
+          20.675414
+        ],
+        [
+          -103.347772,
+          20.675435
+        ],
+        [
+          -103.347719,
+          20.675437
+        ],
+        [
+          -103.347713,
+          20.675264
+        ],
+        [
+          -103.347996,
+          20.675257
+        ],
+        [
+          -103.348002,
+          20.675433
+        ]
+      ]
+    },
+    {
+      "id": "680242017",
+      "name": "ONE Hotel",
+      "coords": [
+        [
+          -103.347488,
+          20.67588
+        ],
+        [
+          -103.347639,
+          20.675859
+        ],
+        [
+          -103.347648,
+          20.676085
+        ],
+        [
+          -103.34768,
+          20.676084
+        ],
+        [
+          -103.347683,
+          20.676169
+        ],
+        [
+          -103.3478,
+          20.676165
+        ],
+        [
+          -103.347807,
+          20.676343
+        ],
+        [
+          -103.347643,
+          20.676349
+        ],
+        [
+          -103.347647,
+          20.676529
+        ],
+        [
+          -103.347518,
+          20.676533
+        ],
+        [
+          -103.347488,
+          20.67588
+        ]
+      ]
+    },
+    {
+      "id": "680243082",
+      "name": "Templo de Jesús María",
+      "coords": [
+        [
+          -103.351456,
+          20.67659
+        ],
+        [
+          -103.351455,
+          20.676763
+        ],
+        [
+          -103.351739,
+          20.676764
+        ],
+        [
+          -103.35174,
+          20.6767
+        ],
+        [
+          -103.352007,
+          20.676701
+        ],
+        [
+          -103.352007,
+          20.676569
+        ],
+        [
+          -103.351971,
+          20.676569
+        ],
+        [
+          -103.351971,
+          20.676592
+        ],
+        [
+          -103.351456,
+          20.67659
+        ]
+      ]
+    },
+    {
+      "id": "854092068",
+      "coords": [
+        [
+          -103.350482,
+          20.676219
+        ],
+        [
+          -103.350466,
+          20.676421
+        ],
+        [
+          -103.350195,
+          20.676427
+        ],
+        [
+          -103.350195,
+          20.676379
+        ],
+        [
+          -103.350313,
+          20.676377
+        ],
+        [
+          -103.35031,
+          20.676265
+        ],
+        [
+          -103.35025,
+          20.676266
+        ],
+        [
+          -103.350249,
+          20.676202
+        ],
+        [
+          -103.350311,
+          20.676201
+        ],
+        [
+          -103.350311,
+          20.67623
+        ],
+        [
+          -103.350369,
+          20.67623
+        ],
+        [
+          -103.350369,
+          20.676218
+        ],
+        [
+          -103.350482,
+          20.676219
+        ]
+      ]
+    },
+    {
+      "id": "854092069",
+      "coords": [
+        [
+          -103.349938,
+          20.676417
+        ],
+        [
+          -103.349939,
+          20.676436
+        ],
+        [
+          -103.349895,
+          20.676437
+        ],
+        [
+          -103.349896,
+          20.676457
+        ],
+        [
+          -103.349859,
+          20.676481
+        ],
+        [
+          -103.349808,
+          20.676481
+        ],
+        [
+          -103.349767,
+          20.676438
+        ],
+        [
+          -103.349754,
+          20.676025
+        ],
+        [
+          -103.349955,
+          20.676022
+        ],
+        [
+          -103.349955,
+          20.676064
+        ],
+        [
+          -103.349888,
+          20.676066
+        ],
+        [
+          -103.349892,
+          20.676207
+        ],
+        [
+          -103.349896,
+          20.676418
+        ],
+        [
+          -103.349938,
+          20.676417
+        ]
+      ]
+    },
+    {
+      "id": "854092070",
+      "coords": [
+        [
+          -103.349955,
+          20.676022
+        ],
+        [
+          -103.349754,
+          20.676025
+        ],
+        [
+          -103.34975,
+          20.675853
+        ],
+        [
+          -103.349788,
+          20.675821
+        ],
+        [
+          -103.349952,
+          20.67582
+        ],
+        [
+          -103.349955,
+          20.676022
+        ]
+      ]
+    },
+    {
+      "id": "854092071",
+      "coords": [
+        [
+          -103.350368,
+          20.675992
+        ],
+        [
+          -103.350369,
+          20.676098
+        ],
+        [
+          -103.35037,
+          20.676162
+        ],
+        [
+          -103.35031,
+          20.676163
+        ],
+        [
+          -103.350311,
+          20.676201
+        ],
+        [
+          -103.350249,
+          20.676202
+        ],
+        [
+          -103.35025,
+          20.676266
+        ],
+        [
+          -103.350078,
+          20.676269
+        ],
+        [
+          -103.350077,
+          20.676204
+        ],
+        [
+          -103.349892,
+          20.676207
+        ],
+        [
+          -103.349888,
+          20.676066
+        ],
+        [
+          -103.349955,
+          20.676064
+        ],
+        [
+          -103.349955,
+          20.676022
+        ],
+        [
+          -103.349952,
+          20.67582
+        ],
+        [
+          -103.350003,
+          20.67582
+        ],
+        [
+          -103.350005,
+          20.675971
+        ],
+        [
+          -103.350005,
+          20.675997
+        ],
+        [
+          -103.350328,
+          20.675993
+        ],
+        [
+          -103.350368,
+          20.675992
+        ]
+      ]
+    },
+    {
+      "id": "854092072",
+      "coords": [
+        [
+          -103.350003,
+          20.67582
+        ],
+        [
+          -103.3502,
+          20.675818
+        ],
+        [
+          -103.350202,
+          20.675969
+        ],
+        [
+          -103.350005,
+          20.675971
+        ],
+        [
+          -103.350003,
+          20.67582
+        ]
+      ]
+    },
+    {
+      "id": "854092073",
+      "coords": [
+        [
+          -103.3502,
+          20.675818
+        ],
+        [
+          -103.350328,
+          20.675817
+        ],
+        [
+          -103.35033,
+          20.675967
+        ],
+        [
+          -103.350202,
+          20.675969
+        ],
+        [
+          -103.3502,
+          20.675818
+        ]
+      ]
+    },
+    {
+      "id": "854092074",
+      "coords": [
+        [
+          -103.350369,
+          20.676098
+        ],
+        [
+          -103.350486,
+          20.676098
+        ],
+        [
+          -103.3505,
+          20.675816
+        ],
+        [
+          -103.350328,
+          20.675817
+        ],
+        [
+          -103.35033,
+          20.675967
+        ],
+        [
+          -103.350328,
+          20.675993
+        ],
+        [
+          -103.350368,
+          20.675992
+        ],
+        [
+          -103.350369,
+          20.676098
+        ]
+      ]
+    },
+    {
+      "id": "854092075",
+      "coords": [
+        [
+          -103.350482,
+          20.676219
+        ],
+        [
+          -103.350486,
+          20.676098
+        ],
+        [
+          -103.350369,
+          20.676098
+        ],
+        [
+          -103.35037,
+          20.676162
+        ],
+        [
+          -103.350369,
+          20.676218
+        ],
+        [
+          -103.350482,
+          20.676219
+        ]
+      ]
+    },
+    {
+      "id": "854111528",
+      "coords": [
+        [
+          -103.350476,
+          20.675732
+        ],
+        [
+          -103.350514,
+          20.675698
+        ],
+        [
+          -103.35053,
+          20.675368
+        ],
+        [
+          -103.350294,
+          20.675371
+        ],
+        [
+          -103.350282,
+          20.675376
+        ],
+        [
+          -103.35027,
+          20.675386
+        ],
+        [
+          -103.350266,
+          20.675403
+        ],
+        [
+          -103.350267,
+          20.675732
+        ],
+        [
+          -103.350476,
+          20.675732
+        ]
+      ]
+    },
+    {
+      "id": "854111529",
+      "coords": [
+        [
+          -103.35053,
+          20.675368
+        ],
+        [
+          -103.350537,
+          20.675168
+        ],
+        [
+          -103.350257,
+          20.675172
+        ],
+        [
+          -103.350258,
+          20.675372
+        ],
+        [
+          -103.350294,
+          20.675371
+        ],
+        [
+          -103.35053,
+          20.675368
+        ]
+      ]
+    },
+    {
+      "id": "859509408",
+      "coords": [
+        [
+          -103.347713,
+          20.675264
+        ],
+        [
+          -103.347445,
+          20.67528
+        ],
+        [
+          -103.347471,
+          20.675779
+        ],
+        [
+          -103.3479,
+          20.675769
+        ],
+        [
+          -103.347899,
+          20.675737
+        ],
+        [
+          -103.347893,
+          20.675737
+        ],
+        [
+          -103.347893,
+          20.675716
+        ],
+        [
+          -103.347834,
+          20.675718
+        ],
+        [
+          -103.347833,
+          20.675675
+        ],
+        [
+          -103.347802,
+          20.675676
+        ],
+        [
+          -103.347801,
+          20.675659
+        ],
+        [
+          -103.347798,
+          20.675576
+        ],
+        [
+          -103.347831,
+          20.675576
+        ],
+        [
+          -103.34783,
+          20.675536
+        ],
+        [
+          -103.347826,
+          20.675434
+        ],
+        [
+          -103.347772,
+          20.675435
+        ],
+        [
+          -103.347719,
+          20.675437
+        ],
+        [
+          -103.347713,
+          20.675264
+        ]
+      ]
+    },
+    {
+      "id": "958305211",
+      "name": "Plaza Universidad",
+      "coords": [
+        [
+          -103.348486,
+          20.675206
+        ],
+        [
+          -103.348482,
+          20.675044
+        ],
+        [
+          -103.3478,
+          20.675063
+        ],
+        [
+          -103.347808,
+          20.675236
+        ],
+        [
+          -103.348238,
+          20.675224
+        ],
+        [
+          -103.348289,
+          20.675306
+        ],
+        [
+          -103.348342,
+          20.675283
+        ],
+        [
+          -103.348373,
+          20.675261
+        ],
+        [
+          -103.348332,
+          20.675209
+        ],
+        [
+          -103.348486,
+          20.675206
+        ]
+      ]
+    },
+    {
+      "id": "958305212",
+      "name": "Guadalajara Centro",
+      "coords": [
+        [
+          -103.347448,
+          20.675788
+        ],
+        [
+          -103.347424,
+          20.675294
+        ],
+        [
+          -103.34726,
+          20.675301
+        ],
+        [
+          -103.347287,
+          20.675755
+        ],
+        [
+          -103.347291,
+          20.675792
+        ],
+        [
+          -103.347448,
+          20.675788
+        ]
+      ]
+    },
+    {
+      "id": "1250064775",
+      "coords": [
+        [
+          -103.347224,
+          20.676985
+        ],
+        [
+          -103.347221,
+          20.676885
+        ],
+        [
+          -103.347328,
+          20.676882
+        ],
+        [
+          -103.347332,
+          20.676982
+        ],
+        [
+          -103.347224,
+          20.676985
+        ]
+      ]
+    },
+    {
+      "id": "1250064776",
+      "coords": [
+        [
+          -103.34724,
+          20.677364
+        ],
+        [
+          -103.347237,
+          20.677267
+        ],
+        [
+          -103.347343,
+          20.677264
+        ],
+        [
+          -103.347349,
+          20.67736
+        ],
+        [
+          -103.34724,
+          20.677364
+        ]
+      ]
+    },
+    {
+      "id": "1250064777",
+      "coords": [
+        [
+          -103.34659,
+          20.676913
+        ],
+        [
+          -103.346578,
+          20.676648
+        ],
+        [
+          -103.346759,
+          20.676642
+        ],
+        [
+          -103.346772,
+          20.676905
+        ],
+        [
+          -103.346729,
+          20.676907
+        ],
+        [
+          -103.34659,
+          20.676913
+        ]
+      ]
+    },
+    {
+      "id": "1250064778",
+      "coords": [
+        [
+          -103.347062,
+          20.676991
+        ],
+        [
+          -103.347059,
+          20.676905
+        ],
+        [
+          -103.347023,
+          20.676906
+        ],
+        [
+          -103.347021,
+          20.676856
+        ],
+        [
+          -103.346869,
+          20.676861
+        ],
+        [
+          -103.34686,
+          20.67664
+        ],
+        [
+          -103.346759,
+          20.676642
+        ],
+        [
+          -103.346772,
+          20.676905
+        ],
+        [
+          -103.346729,
+          20.676907
+        ],
+        [
+          -103.346733,
+          20.677003
+        ],
+        [
+          -103.347062,
+          20.676991
+        ]
+      ]
+    },
+    {
+      "id": "1250064779",
+      "coords": [
+        [
+          -103.34724,
+          20.677364
+        ],
+        [
+          -103.347007,
+          20.677275
+        ],
+        [
+          -103.347237,
+          20.677267
+        ],
+        [
+          -103.34724,
+          20.677364
+        ]
+      ]
+    },
+    {
+      "id": "1250582122",
+      "coords": [
+        [
+          -103.347041,
+          20.675933
+        ],
+        [
+          -103.346864,
+          20.675939
+        ],
+        [
+          -103.346862,
+          20.675892
+        ],
+        [
+          -103.346861,
+          20.675865
+        ],
+        [
+          -103.347038,
+          20.675859
+        ],
+        [
+          -103.347041,
+          20.675933
+        ]
+      ]
+    },
+    {
+      "id": "1250582124",
+      "coords": [
+        [
+          -103.347729,
+          20.67669
+        ],
+        [
+          -103.347596,
+          20.676693
+        ],
+        [
+          -103.347593,
+          20.676593
+        ],
+        [
+          -103.347726,
+          20.676591
+        ],
+        [
+          -103.347729,
+          20.67669
+        ]
+      ]
+    },
+    {
+      "id": "1250582125",
+      "coords": [
+        [
+          -103.347936,
+          20.676683
+        ],
+        [
+          -103.347815,
+          20.676686
+        ],
+        [
+          -103.347812,
+          20.676577
+        ],
+        [
+          -103.347931,
+          20.676576
+        ],
+        [
+          -103.347936,
+          20.676683
+        ]
+      ]
+    },
+    {
+      "id": "1250872106",
+      "coords": [
+        [
+          -103.348454,
+          20.67748
+        ],
+        [
+          -103.348454,
+          20.677448
+        ],
+        [
+          -103.348925,
+          20.677425
+        ],
+        [
+          -103.348943,
+          20.677854
+        ],
+        [
+          -103.348465,
+          20.677871
+        ],
+        [
+          -103.348454,
+          20.677575
+        ],
+        [
+          -103.348454,
+          20.67748
+        ]
+      ]
+    },
+    {
+      "id": "1250872108",
+      "coords": [
+        [
+          -103.34847,
+          20.678
+        ],
+        [
+          -103.348948,
+          20.677983
+        ],
+        [
+          -103.348943,
+          20.677854
+        ],
+        [
+          -103.348465,
+          20.677871
+        ],
+        [
+          -103.34847,
+          20.678
+        ]
+      ]
+    },
+    {
+      "id": "1377471358",
+      "coords": [
+        [
+          -103.347983,
+          20.675767
+        ],
+        [
+          -103.348011,
+          20.67574
+        ],
+        [
+          -103.348008,
+          20.675655
+        ],
+        [
+          -103.347801,
+          20.675659
+        ],
+        [
+          -103.347802,
+          20.675676
+        ],
+        [
+          -103.347833,
+          20.675675
+        ],
+        [
+          -103.347834,
+          20.675718
+        ],
+        [
+          -103.347893,
+          20.675716
+        ],
+        [
+          -103.347893,
+          20.675737
+        ],
+        [
+          -103.347899,
+          20.675737
+        ],
+        [
+          -103.3479,
+          20.675769
+        ],
+        [
+          -103.347983,
+          20.675767
+        ]
+      ]
+    },
+    {
+      "id": "1377471359",
+      "coords": [
+        [
+          -103.348005,
+          20.675531
+        ],
+        [
+          -103.34783,
+          20.675536
+        ],
+        [
+          -103.347831,
+          20.675576
+        ],
+        [
+          -103.347798,
+          20.675576
+        ],
+        [
+          -103.347801,
+          20.675659
+        ],
+        [
+          -103.348008,
+          20.675655
+        ],
+        [
+          -103.348005,
+          20.675531
+        ]
+      ]
+    },
+    {
+      "id": "1377471360",
+      "coords": [
+        [
+          -103.348005,
+          20.675531
+        ],
+        [
+          -103.348002,
+          20.675433
+        ],
+        [
+          -103.347922,
+          20.675435
+        ],
+        [
+          -103.347921,
+          20.675409
+        ],
+        [
+          -103.347771,
+          20.675414
+        ],
+        [
+          -103.347772,
+          20.675435
+        ],
+        [
+          -103.347826,
+          20.675434
+        ],
+        [
+          -103.34783,
+          20.675536
+        ],
+        [
+          -103.348005,
+          20.675531
+        ]
+      ]
+    },
+    {
+      "id": "1379368060",
+      "coords": [
+        [
+          -103.353197,
+          20.675083
+        ],
+        [
+          -103.353209,
+          20.675487
+        ],
+        [
+          -103.353066,
+          20.675488
+        ],
+        [
+          -103.353064,
+          20.675311
+        ],
+        [
+          -103.353091,
+          20.675311
+        ],
+        [
+          -103.353088,
+          20.675215
+        ],
+        [
+          -103.353037,
+          20.675215
+        ],
+        [
+          -103.353032,
+          20.675091
+        ],
+        [
+          -103.352888,
+          20.675097
+        ],
+        [
+          -103.35291,
+          20.675609
+        ],
+        [
+          -103.35322,
+          20.675606
+        ],
+        [
+          -103.353218,
+          20.675532
+        ],
+        [
+          -103.353283,
+          20.67553
+        ],
+        [
+          -103.35327,
+          20.67508
+        ],
+        [
+          -103.353197,
+          20.675083
+        ]
+      ]
+    }
+  ],
+  "parks": [
+    {
+      "id": "125568386",
+      "name": "Jardín del Carmen",
+      "coords": [
+        [
+          -103.353067,
+          20.674888
+        ],
+        [
+          -103.352506,
+          20.674893
+        ],
+        [
+          -103.352512,
+          20.674481
+        ],
+        [
+          -103.353062,
+          20.674483
+        ],
+        [
+          -103.353067,
+          20.674888
+        ]
+      ]
+    },
+    {
+      "id": "159782342",
+      "name": "Plaza Universidad",
+      "coords": [
+        [
+          -103.348344,
+          20.675787
+        ],
+        [
+          -103.348097,
+          20.675796
+        ],
+        [
+          -103.348074,
+          20.675249
+        ],
+        [
+          -103.348404,
+          20.675237
+        ],
+        [
+          -103.348417,
+          20.675544
+        ],
+        [
+          -103.348417,
+          20.675562
+        ],
+        [
+          -103.348334,
+          20.675565
+        ],
+        [
+          -103.348341,
+          20.675735
+        ],
+        [
+          -103.348344,
+          20.675787
+        ]
+      ]
+    },
+    {
+      "id": "388589791",
+      "coords": [
+        [
+          -103.346761,
+          20.676472
+        ],
+        [
+          -103.347098,
+          20.676463
+        ],
+        [
+          -103.347122,
+          20.67644
+        ],
+        [
+          -103.34704,
+          20.676368
+        ],
+        [
+          -103.346807,
+          20.676378
+        ],
+        [
+          -103.346734,
+          20.676456
+        ],
+        [
+          -103.346761,
+          20.676472
+        ]
+      ]
+    },
+    {
+      "id": "388589793",
+      "coords": [
+        [
+          -103.347141,
+          20.676397
+        ],
+        [
+          -103.347128,
+          20.676036
+        ],
+        [
+          -103.347051,
+          20.676118
+        ],
+        [
+          -103.347055,
+          20.676322
+        ],
+        [
+          -103.347141,
+          20.676397
+        ]
+      ]
+    },
+    {
+      "id": "388589795",
+      "coords": [
+        [
+          -103.346687,
+          20.676418
+        ],
+        [
+          -103.346768,
+          20.676332
+        ],
+        [
+          -103.34676,
+          20.676123
+        ],
+        [
+          -103.346677,
+          20.67605
+        ],
+        [
+          -103.346687,
+          20.676418
+        ]
+      ]
+    },
+    {
+      "id": "388589798",
+      "coords": [
+        [
+          -103.347057,
+          20.675985
+        ],
+        [
+          -103.347082,
+          20.675998
+        ],
+        [
+          -103.347009,
+          20.676075
+        ],
+        [
+          -103.34678,
+          20.676081
+        ],
+        [
+          -103.346709,
+          20.676018
+        ],
+        [
+          -103.346729,
+          20.675994
+        ],
+        [
+          -103.347057,
+          20.675985
+        ]
+      ]
+    },
+    {
+      "id": "765266629",
+      "name": "Plaza Corona",
+      "coords": [
+        [
+          -103.349729,
+          20.677442
+        ],
+        [
+          -103.349027,
+          20.677466
+        ],
+        [
+          -103.349026,
+          20.67731
+        ],
+        [
+          -103.349726,
+          20.677282
+        ],
+        [
+          -103.349729,
+          20.677442
+        ]
+      ]
+    },
+    {
+      "id": "1250498173",
+      "name": "Plaza Guadalajara",
+      "coords": [
+        [
+          -103.348184,
+          20.676521
+        ],
+        [
+          -103.347504,
+          20.67655
+        ],
+        [
+          -103.347505,
+          20.676564
+        ],
+        [
+          -103.34755,
+          20.677345
+        ],
+        [
+          -103.347577,
+          20.677344
+        ],
+        [
+          -103.347693,
+          20.677333
+        ],
+        [
+          -103.347726,
+          20.677303
+        ],
+        [
+          -103.348056,
+          20.677286
+        ],
+        [
+          -103.348075,
+          20.677308
+        ],
+        [
+          -103.348149,
+          20.677306
+        ],
+        [
+          -103.348208,
+          20.677302
+        ],
+        [
+          -103.348184,
+          20.676521
+        ]
+      ]
+    },
+    {
+      "id": "1250498174",
+      "coords": [
+        [
+          -103.346986,
+          20.678019
+        ],
+        [
+          -103.346988,
+          20.677961
+        ],
+        [
+          -103.346929,
+          20.677947
+        ],
+        [
+          -103.346882,
+          20.67792
+        ],
+        [
+          -103.346845,
+          20.677882
+        ],
+        [
+          -103.346819,
+          20.677836
+        ],
+        [
+          -103.346807,
+          20.677804
+        ],
+        [
+          -103.346693,
+          20.677806
+        ],
+        [
+          -103.346703,
+          20.678025
+        ],
+        [
+          -103.346986,
+          20.678019
+        ]
+      ]
+    },
+    {
+      "id": "1250498175",
+      "coords": [
+        [
+          -103.347071,
+          20.678016
+        ],
+        [
+          -103.347068,
+          20.677959
+        ],
+        [
+          -103.347103,
+          20.677946
+        ],
+        [
+          -103.34715,
+          20.677918
+        ],
+        [
+          -103.347187,
+          20.67788
+        ],
+        [
+          -103.347212,
+          20.677834
+        ],
+        [
+          -103.347224,
+          20.677793
+        ],
+        [
+          -103.347323,
+          20.677791
+        ],
+        [
+          -103.34733,
+          20.678012
+        ],
+        [
+          -103.347071,
+          20.678016
+        ]
+      ]
+    },
+    {
+      "id": "1250498176",
+      "coords": [
+        [
+          -103.347321,
+          20.677731
+        ],
+        [
+          -103.347221,
+          20.677733
+        ],
+        [
+          -103.3472,
+          20.677677
+        ],
+        [
+          -103.347162,
+          20.677629
+        ],
+        [
+          -103.34711,
+          20.677594
+        ],
+        [
+          -103.34705,
+          20.677576
+        ],
+        [
+          -103.347048,
+          20.677508
+        ],
+        [
+          -103.347313,
+          20.6775
+        ],
+        [
+          -103.347321,
+          20.677731
+        ]
+      ]
+    },
+    {
+      "id": "1250498177",
+      "coords": [
+        [
+          -103.34668,
+          20.677536
+        ],
+        [
+          -103.34671,
+          20.677514
+        ],
+        [
+          -103.346977,
+          20.677509
+        ],
+        [
+          -103.346979,
+          20.677576
+        ],
+        [
+          -103.346917,
+          20.677596
+        ],
+        [
+          -103.346864,
+          20.677633
+        ],
+        [
+          -103.346826,
+          20.677684
+        ],
+        [
+          -103.346808,
+          20.677744
+        ],
+        [
+          -103.346681,
+          20.677746
+        ],
+        [
+          -103.34668,
+          20.677536
+        ]
+      ]
+    },
+    {
+      "id": "1250869972",
+      "coords": [
+        [
+          -103.350412,
+          20.677334
+        ],
+        [
+          -103.350416,
+          20.677264
+        ],
+        [
+          -103.349831,
+          20.677285
+        ],
+        [
+          -103.349833,
+          20.67735
+        ],
+        [
+          -103.350412,
+          20.677334
+        ]
+      ]
+    }
+  ]
+}

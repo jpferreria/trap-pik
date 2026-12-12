@@ -1,0 +1,8813 @@
+{
+  "id": "mx-mty",
+  "name": "Centro / Barrio Antiguo",
+  "city": "Monterrey",
+  "country": "Mexico",
+  "countryCode": "MX",
+  "drivingSide": "right",
+  "bbox": [
+    -100.3145,
+    25.6675,
+    -100.308,
+    25.672
+  ],
+  "description": "Crisp central Monterrey grid balancing commuter cars and industrial freight.",
+  "trafficProfile": {
+    "spawnRatePerMin": 36,
+    "mix": {
+      "car": 0.52,
+      "motorcycle": 0.14,
+      "van": 0.2,
+      "truck": 0.14
+    },
+    "aggressiveness": 0.55,
+    "baseSpeedKmh": 40
+  },
+  "center": [
+    -100.31125,
+    25.66975
+  ],
+  "nodes": [
+    {
+      "id": "7962453305",
+      "lon": -100.311176,
+      "lat": 25.672472,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "5264425910",
+      "lon": -100.31128,
+      "lat": 25.671724,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "7215653804",
+      "lon": -100.311333,
+      "lat": 25.671148,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509330",
+      "lon": -100.308918,
+      "lat": 25.670783,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "293712509",
+      "lon": -100.308331,
+      "lat": 25.67069,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "344509352",
+      "lon": -100.309924,
+      "lat": 25.671653,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "344509322",
+      "lon": -100.312355,
+      "lat": 25.671789,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509320",
+      "lon": -100.313166,
+      "lat": 25.671824,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509318",
+      "lon": -100.313896,
+      "lat": 25.671889,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "11781149712",
+      "lon": -100.313991,
+      "lat": 25.671896,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1069873726",
+      "lon": -100.308589,
+      "lat": 25.671864,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "1069873518",
+      "lon": -100.3087,
+      "lat": 25.672359,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1069873666",
+      "lon": -100.308469,
+      "lat": 25.671442,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "1069874179",
+      "lon": -100.308394,
+      "lat": 25.671834,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "293543107",
+      "lon": -100.308658,
+      "lat": 25.671479,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "1304896244",
+      "lon": -100.309334,
+      "lat": 25.668671,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "293712507",
+      "lon": -100.308718,
+      "lat": 25.668565,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "8764623126",
+      "lon": -100.307987,
+      "lat": 25.669633,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "293712508",
+      "lon": -100.308479,
+      "lat": 25.669677,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "1363623433",
+      "lon": -100.310628,
+      "lat": 25.668875,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "1363623435",
+      "lon": -100.310486,
+      "lat": 25.668851,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1704788876",
+      "lon": -100.309507,
+      "lat": 25.668699,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "7278289481",
+      "lon": -100.308165,
+      "lat": 25.670673,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1704788854",
+      "lon": -100.309546,
+      "lat": 25.668511,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "5481013633",
+      "lon": -100.309071,
+      "lat": 25.670807,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "293543106",
+      "lon": -100.308937,
+      "lat": 25.671085,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "1363602900",
+      "lon": -100.311785,
+      "lat": 25.668031,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "344509396",
+      "lon": -100.312934,
+      "lat": 25.668239,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "293716975",
+      "lon": -100.313786,
+      "lat": 25.668351,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "8761480931",
+      "lon": -100.307721,
+      "lat": 25.668359,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1704788899",
+      "lon": -100.308962,
+      "lat": 25.66745,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "1704788869",
+      "lon": -100.309724,
+      "lat": 25.667638,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1704811150",
+      "lon": -100.31069,
+      "lat": 25.667828,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1704811148",
+      "lon": -100.309992,
+      "lat": 25.671228,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "5481013634",
+      "lon": -100.31004,
+      "lat": 25.670961,
+      "hasSignalTag": true,
+      "degree": 4
+    },
+    {
+      "id": "1704811141",
+      "lon": -100.310518,
+      "lat": 25.668681,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "4324449279",
+      "lon": -100.314804,
+      "lat": 25.669568,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "344509388",
+      "lon": -100.314222,
+      "lat": 25.669482,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509389",
+      "lon": -100.313609,
+      "lat": 25.66938,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509390",
+      "lon": -100.31273,
+      "lat": 25.6692,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509391",
+      "lon": -100.311633,
+      "lat": 25.669026,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509399",
+      "lon": -100.311502,
+      "lat": 25.669929,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "344509394",
+      "lon": -100.312589,
+      "lat": 25.670045,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509393",
+      "lon": -100.313446,
+      "lat": 25.670132,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509392",
+      "lon": -100.314103,
+      "lat": 25.670211,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "4325997710",
+      "lon": -100.314666,
+      "lat": 25.670273,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "344509323",
+      "lon": -100.312423,
+      "lat": 25.671208,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509321",
+      "lon": -100.313265,
+      "lat": 25.671246,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "344509319",
+      "lon": -100.313963,
+      "lat": 25.67129,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "6596041673",
+      "lon": -100.314986,
+      "lat": 25.671331,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "344509329",
+      "lon": -100.310211,
+      "lat": 25.670988,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "7215653802",
+      "lon": -100.31243,
+      "lat": 25.671144,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "7962453304",
+      "lon": -100.312264,
+      "lat": 25.672366,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "7215653799",
+      "lon": -100.314991,
+      "lat": 25.671267,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "7215653800",
+      "lon": -100.31398,
+      "lat": 25.671211,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "7215653801",
+      "lon": -100.313276,
+      "lat": 25.671181,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "7215653803",
+      "lon": -100.311342,
+      "lat": 25.671086,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "7495457831",
+      "lon": -100.31127,
+      "lat": 25.671108,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "5641950612",
+      "lon": -100.313081,
+      "lat": 25.672311,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1835793225",
+      "lon": -100.314378,
+      "lat": 25.668445,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "11907464213",
+      "lon": -100.308973,
+      "lat": 25.667394,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "7454854324",
+      "lon": -100.309803,
+      "lat": 25.667243,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "8792318650",
+      "lon": -100.309817,
+      "lat": 25.672328,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1069874195",
+      "lon": -100.308028,
+      "lat": 25.67232,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "7962065578",
+      "lon": -100.313833,
+      "lat": 25.672286,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "293542852",
+      "lon": -100.310839,
+      "lat": 25.66703,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1363623443",
+      "lon": -100.314707,
+      "lat": 25.668494,
+      "hasSignalTag": false,
+      "degree": 1
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_1",
+      "from": "7962453305",
+      "to": "5264425910",
+      "name": "Calle Mariano Escobedo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.311176,
+          25.672472
+        ],
+        [
+          -100.31128,
+          25.671724
+        ]
+      ]
+    },
+    {
+      "id": "seg_2",
+      "from": "5264425910",
+      "to": "7215653804",
+      "name": "Calle Mariano Escobedo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.31128,
+          25.671724
+        ],
+        [
+          -100.311333,
+          25.671148
+        ]
+      ]
+    },
+    {
+      "id": "seg_3",
+      "from": "344509330",
+      "to": "293712509",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.308918,
+          25.670783
+        ],
+        [
+          -100.308331,
+          25.67069
+        ]
+      ]
+    },
+    {
+      "id": "seg_4",
+      "from": "344509352",
+      "to": "5264425910",
+      "name": "Calle 15 de Mayo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.309924,
+          25.671653
+        ],
+        [
+          -100.310013,
+          25.671657
+        ],
+        [
+          -100.310173,
+          25.671666
+        ],
+        [
+          -100.311207,
+          25.67172
+        ],
+        [
+          -100.31128,
+          25.671724
+        ]
+      ]
+    },
+    {
+      "id": "seg_5",
+      "from": "5264425910",
+      "to": "344509322",
+      "name": "Calle 15 de Mayo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.31128,
+          25.671724
+        ],
+        [
+          -100.312355,
+          25.671789
+        ]
+      ]
+    },
+    {
+      "id": "seg_6",
+      "from": "344509322",
+      "to": "344509320",
+      "name": "Calle 15 de Mayo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.312355,
+          25.671789
+        ],
+        [
+          -100.313166,
+          25.671824
+        ]
+      ]
+    },
+    {
+      "id": "seg_7",
+      "from": "344509320",
+      "to": "344509318",
+      "name": "Calle 15 de Mayo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313166,
+          25.671824
+        ],
+        [
+          -100.313896,
+          25.671889
+        ]
+      ]
+    },
+    {
+      "id": "seg_8",
+      "from": "344509318",
+      "to": "11781149712",
+      "name": "Calle 15 de Mayo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313896,
+          25.671889
+        ],
+        [
+          -100.313991,
+          25.671896
+        ]
+      ]
+    },
+    {
+      "id": "seg_9",
+      "from": "1069873726",
+      "to": "1069873518",
+      "name": "Calle General Juan Zuazua",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.308589,
+          25.671864
+        ],
+        [
+          -100.308606,
+          25.671971
+        ],
+        [
+          -100.308628,
+          25.672046
+        ],
+        [
+          -100.308665,
+          25.672163
+        ],
+        [
+          -100.3087,
+          25.672359
+        ]
+      ]
+    },
+    {
+      "id": "seg_10",
+      "from": "1069873666",
+      "to": "1069874179",
+      "name": "Calle Doctor José María Coss",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.308469,
+          25.671442
+        ],
+        [
+          -100.308463,
+          25.671574
+        ],
+        [
+          -100.30846,
+          25.671616
+        ],
+        [
+          -100.308451,
+          25.67166
+        ],
+        [
+          -100.308394,
+          25.671834
+        ]
+      ]
+    },
+    {
+      "id": "seg_11",
+      "from": "293543107",
+      "to": "1069873726",
+      "name": "Calle General Juan Zuazua",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.308658,
+          25.671479
+        ],
+        [
+          -100.308618,
+          25.671608
+        ],
+        [
+          -100.308599,
+          25.671695
+        ],
+        [
+          -100.308592,
+          25.671781
+        ],
+        [
+          -100.308589,
+          25.671864
+        ]
+      ]
+    },
+    {
+      "id": "seg_12",
+      "from": "1304896244",
+      "to": "293712507",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.309334,
+          25.668671
+        ],
+        [
+          -100.308809,
+          25.66858
+        ],
+        [
+          -100.308718,
+          25.668565
+        ]
+      ]
+    },
+    {
+      "id": "seg_13",
+      "from": "8764623126",
+      "to": "293712508",
+      "name": "Calle Ignacio Allende",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.307987,
+          25.669633
+        ],
+        [
+          -100.308479,
+          25.669677
+        ]
+      ]
+    },
+    {
+      "id": "seg_14",
+      "from": "1363623433",
+      "to": "1363623435",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.310628,
+          25.668875
+        ],
+        [
+          -100.310486,
+          25.668851
+        ]
+      ]
+    },
+    {
+      "id": "seg_15",
+      "from": "1363623435",
+      "to": "1704788876",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.310486,
+          25.668851
+        ],
+        [
+          -100.310353,
+          25.668831
+        ],
+        [
+          -100.310125,
+          25.668795
+        ],
+        [
+          -100.310078,
+          25.668788
+        ],
+        [
+          -100.309902,
+          25.668761
+        ],
+        [
+          -100.309624,
+          25.668717
+        ],
+        [
+          -100.309582,
+          25.668711
+        ],
+        [
+          -100.309507,
+          25.668699
+        ]
+      ]
+    },
+    {
+      "id": "seg_16",
+      "from": "1704788876",
+      "to": "1304896244",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.309507,
+          25.668699
+        ],
+        [
+          -100.309437,
+          25.668689
+        ],
+        [
+          -100.309334,
+          25.668671
+        ]
+      ]
+    },
+    {
+      "id": "seg_17",
+      "from": "293712509",
+      "to": "7278289481",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.308331,
+          25.67069
+        ],
+        [
+          -100.308165,
+          25.670673
+        ]
+      ]
+    },
+    {
+      "id": "seg_18",
+      "from": "1704788854",
+      "to": "1704788876",
+      "name": "Calle General Juan Zuazua",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.309546,
+          25.668511
+        ],
+        [
+          -100.309517,
+          25.668652
+        ],
+        [
+          -100.309515,
+          25.668663
+        ],
+        [
+          -100.309507,
+          25.668699
+        ]
+      ]
+    },
+    {
+      "id": "seg_19",
+      "from": "1704788876",
+      "to": "5481013633",
+      "name": "Calle General Juan Zuazua",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.309507,
+          25.668699
+        ],
+        [
+          -100.309497,
+          25.668751
+        ],
+        [
+          -100.309463,
+          25.668913
+        ],
+        [
+          -100.309101,
+          25.670661
+        ],
+        [
+          -100.309086,
+          25.670732
+        ],
+        [
+          -100.309071,
+          25.670807
+        ]
+      ]
+    },
+    {
+      "id": "seg_20",
+      "from": "293543106",
+      "to": "293543107",
+      "name": "Calle General Juan Zuazua",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.308937,
+          25.671085
+        ],
+        [
+          -100.308877,
+          25.671159
+        ],
+        [
+          -100.308789,
+          25.671255
+        ],
+        [
+          -100.308704,
+          25.67137
+        ],
+        [
+          -100.308658,
+          25.671479
+        ]
+      ]
+    },
+    {
+      "id": "seg_21",
+      "from": "1363602900",
+      "to": "344509396",
+      "name": "Calle Padre Mier",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.311785,
+          25.668031
+        ],
+        [
+          -100.312583,
+          25.66818
+        ],
+        [
+          -100.312934,
+          25.668239
+        ]
+      ]
+    },
+    {
+      "id": "seg_22",
+      "from": "344509396",
+      "to": "293716975",
+      "name": "Calle Padre Mier",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.312934,
+          25.668239
+        ],
+        [
+          -100.313786,
+          25.668351
+        ]
+      ]
+    },
+    {
+      "id": "seg_23",
+      "from": "293712507",
+      "to": "8761480931",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.308718,
+          25.668565
+        ],
+        [
+          -100.308672,
+          25.668555
+        ],
+        [
+          -100.307721,
+          25.668359
+        ]
+      ]
+    },
+    {
+      "id": "seg_24",
+      "from": "1704788899",
+      "to": "1704788869",
+      "name": "Calle Padre Mier",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.308962,
+          25.66745
+        ],
+        [
+          -100.309036,
+          25.667484
+        ],
+        [
+          -100.30909,
+          25.667509
+        ],
+        [
+          -100.309601,
+          25.667612
+        ],
+        [
+          -100.309724,
+          25.667638
+        ]
+      ]
+    },
+    {
+      "id": "seg_25",
+      "from": "1704788869",
+      "to": "1704811150",
+      "name": "Calle Padre Mier",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.309724,
+          25.667638
+        ],
+        [
+          -100.309858,
+          25.667665
+        ],
+        [
+          -100.310569,
+          25.667804
+        ],
+        [
+          -100.31069,
+          25.667828
+        ]
+      ]
+    },
+    {
+      "id": "seg_26",
+      "from": "1704811148",
+      "to": "5481013634",
+      "name": "Calle Ignacio Zaragoza",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.309992,
+          25.671228
+        ],
+        [
+          -100.31003,
+          25.671016
+        ],
+        [
+          -100.31004,
+          25.670961
+        ]
+      ]
+    },
+    {
+      "id": "seg_27",
+      "from": "5481013634",
+      "to": "1363623435",
+      "name": "Calle Ignacio Zaragoza",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.31004,
+          25.670961
+        ],
+        [
+          -100.310056,
+          25.670885
+        ],
+        [
+          -100.310072,
+          25.670809
+        ],
+        [
+          -100.310182,
+          25.670284
+        ],
+        [
+          -100.310486,
+          25.668851
+        ]
+      ]
+    },
+    {
+      "id": "seg_28",
+      "from": "1363623435",
+      "to": "1704811141",
+      "name": "Calle Ignacio Zaragoza",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.310486,
+          25.668851
+        ],
+        [
+          -100.310495,
+          25.668804
+        ],
+        [
+          -100.310518,
+          25.668681
+        ]
+      ]
+    },
+    {
+      "id": "seg_29",
+      "from": "4324449279",
+      "to": "344509388",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.314804,
+          25.669568
+        ],
+        [
+          -100.314504,
+          25.66952
+        ],
+        [
+          -100.314222,
+          25.669482
+        ]
+      ]
+    },
+    {
+      "id": "seg_30",
+      "from": "344509388",
+      "to": "344509389",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.314222,
+          25.669482
+        ],
+        [
+          -100.313909,
+          25.669431
+        ],
+        [
+          -100.313724,
+          25.669398
+        ],
+        [
+          -100.313609,
+          25.66938
+        ]
+      ]
+    },
+    {
+      "id": "seg_31",
+      "from": "344509389",
+      "to": "344509390",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.313609,
+          25.66938
+        ],
+        [
+          -100.31295,
+          25.669243
+        ],
+        [
+          -100.312824,
+          25.669217
+        ],
+        [
+          -100.312777,
+          25.669209
+        ],
+        [
+          -100.31273,
+          25.6692
+        ]
+      ]
+    },
+    {
+      "id": "seg_32",
+      "from": "344509390",
+      "to": "344509391",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.31273,
+          25.6692
+        ],
+        [
+          -100.312381,
+          25.669137
+        ],
+        [
+          -100.312318,
+          25.669125
+        ],
+        [
+          -100.312061,
+          25.669092
+        ],
+        [
+          -100.311633,
+          25.669026
+        ]
+      ]
+    },
+    {
+      "id": "seg_33",
+      "from": "344509399",
+      "to": "344509394",
+      "name": "Ignacio Allende",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.311502,
+          25.669929
+        ],
+        [
+          -100.311937,
+          25.669977
+        ],
+        [
+          -100.312103,
+          25.669994
+        ],
+        [
+          -100.312188,
+          25.670003
+        ],
+        [
+          -100.312589,
+          25.670045
+        ]
+      ]
+    },
+    {
+      "id": "seg_34",
+      "from": "344509394",
+      "to": "344509393",
+      "name": "Ignacio Allende",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.312589,
+          25.670045
+        ],
+        [
+          -100.31313,
+          25.6701
+        ],
+        [
+          -100.313446,
+          25.670132
+        ]
+      ]
+    },
+    {
+      "id": "seg_35",
+      "from": "344509393",
+      "to": "344509392",
+      "name": "Ignacio Allende",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313446,
+          25.670132
+        ],
+        [
+          -100.314103,
+          25.670211
+        ]
+      ]
+    },
+    {
+      "id": "seg_36",
+      "from": "344509392",
+      "to": "4325997710",
+      "name": "Ignacio Allende",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.314103,
+          25.670211
+        ],
+        [
+          -100.314614,
+          25.670267
+        ],
+        [
+          -100.314666,
+          25.670273
+        ]
+      ]
+    },
+    {
+      "id": "seg_37",
+      "from": "7215653804",
+      "to": "344509323",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.311333,
+          25.671148
+        ],
+        [
+          -100.311667,
+          25.671171
+        ],
+        [
+          -100.312423,
+          25.671208
+        ]
+      ]
+    },
+    {
+      "id": "seg_38",
+      "from": "344509323",
+      "to": "344509321",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.312423,
+          25.671208
+        ],
+        [
+          -100.313265,
+          25.671246
+        ]
+      ]
+    },
+    {
+      "id": "seg_39",
+      "from": "344509321",
+      "to": "344509319",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.313265,
+          25.671246
+        ],
+        [
+          -100.313963,
+          25.67129
+        ]
+      ]
+    },
+    {
+      "id": "seg_40",
+      "from": "344509319",
+      "to": "6596041673",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.313963,
+          25.67129
+        ],
+        [
+          -100.314986,
+          25.671331
+        ]
+      ]
+    },
+    {
+      "id": "seg_41",
+      "from": "344509329",
+      "to": "5481013634",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.310211,
+          25.670988
+        ],
+        [
+          -100.310132,
+          25.670975
+        ],
+        [
+          -100.31004,
+          25.670961
+        ]
+      ]
+    },
+    {
+      "id": "seg_42",
+      "from": "5481013634",
+      "to": "5481013633",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.31004,
+          25.670961
+        ],
+        [
+          -100.309944,
+          25.670946
+        ],
+        [
+          -100.309196,
+          25.670828
+        ],
+        [
+          -100.309071,
+          25.670807
+        ]
+      ]
+    },
+    {
+      "id": "seg_43",
+      "from": "344509396",
+      "to": "344509390",
+      "name": "Calle Emilio Carranza",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.312934,
+          25.668239
+        ],
+        [
+          -100.312816,
+          25.668829
+        ],
+        [
+          -100.31273,
+          25.6692
+        ]
+      ]
+    },
+    {
+      "id": "seg_44",
+      "from": "344509390",
+      "to": "344509394",
+      "name": "Calle Emilio Carranza",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.31273,
+          25.6692
+        ],
+        [
+          -100.312724,
+          25.669223
+        ],
+        [
+          -100.312589,
+          25.670045
+        ]
+      ]
+    },
+    {
+      "id": "seg_45",
+      "from": "344509394",
+      "to": "7215653802",
+      "name": "Calle Emilio Carranza",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.312589,
+          25.670045
+        ],
+        [
+          -100.31243,
+          25.671144
+        ]
+      ]
+    },
+    {
+      "id": "seg_46",
+      "from": "7215653802",
+      "to": "344509323",
+      "name": "Calle Emilio Carranza",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.31243,
+          25.671144
+        ],
+        [
+          -100.312423,
+          25.671208
+        ]
+      ]
+    },
+    {
+      "id": "seg_47",
+      "from": "344509323",
+      "to": "344509322",
+      "name": "Calle Emilio Carranza",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.312423,
+          25.671208
+        ],
+        [
+          -100.312355,
+          25.671789
+        ]
+      ]
+    },
+    {
+      "id": "seg_48",
+      "from": "344509322",
+      "to": "7962453304",
+      "name": "Calle Emilio Carranza",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.312355,
+          25.671789
+        ],
+        [
+          -100.312264,
+          25.672366
+        ]
+      ]
+    },
+    {
+      "id": "seg_49",
+      "from": "1704811150",
+      "to": "1363602900",
+      "name": "Calle Padre Mier",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.31069,
+          25.667828
+        ],
+        [
+          -100.31074,
+          25.667837
+        ],
+        [
+          -100.31126,
+          25.667934
+        ],
+        [
+          -100.311785,
+          25.668031
+        ]
+      ]
+    },
+    {
+      "id": "seg_50",
+      "from": "7215653799",
+      "to": "7215653800",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.314991,
+          25.671267
+        ],
+        [
+          -100.314605,
+          25.671249
+        ],
+        [
+          -100.31454,
+          25.671246
+        ],
+        [
+          -100.314036,
+          25.671214
+        ],
+        [
+          -100.31398,
+          25.671211
+        ]
+      ]
+    },
+    {
+      "id": "seg_51",
+      "from": "7215653800",
+      "to": "7215653801",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.31398,
+          25.671211
+        ],
+        [
+          -100.313675,
+          25.671197
+        ],
+        [
+          -100.313276,
+          25.671181
+        ]
+      ]
+    },
+    {
+      "id": "seg_52",
+      "from": "7215653801",
+      "to": "7215653802",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.313276,
+          25.671181
+        ],
+        [
+          -100.312774,
+          25.671159
+        ],
+        [
+          -100.31243,
+          25.671144
+        ]
+      ]
+    },
+    {
+      "id": "seg_53",
+      "from": "7215653802",
+      "to": "7215653803",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.31243,
+          25.671144
+        ],
+        [
+          -100.311342,
+          25.671086
+        ]
+      ]
+    },
+    {
+      "id": "seg_54",
+      "from": "7215653804",
+      "to": "7215653803",
+      "name": "Calle Mariano Escobedo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.311333,
+          25.671148
+        ],
+        [
+          -100.311335,
+          25.671123
+        ],
+        [
+          -100.311342,
+          25.671086
+        ]
+      ]
+    },
+    {
+      "id": "seg_55",
+      "from": "7215653803",
+      "to": "344509399",
+      "name": "Calle Mariano Escobedo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.311342,
+          25.671086
+        ],
+        [
+          -100.3114,
+          25.670669
+        ],
+        [
+          -100.311449,
+          25.670309
+        ],
+        [
+          -100.311502,
+          25.669929
+        ]
+      ]
+    },
+    {
+      "id": "seg_56",
+      "from": "344509399",
+      "to": "344509391",
+      "name": "Calle Mariano Escobedo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.311502,
+          25.669929
+        ],
+        [
+          -100.311633,
+          25.669026
+        ]
+      ]
+    },
+    {
+      "id": "seg_57",
+      "from": "344509391",
+      "to": "1363602900",
+      "name": "Calle Mariano Escobedo",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.311633,
+          25.669026
+        ],
+        [
+          -100.31166,
+          25.668843
+        ],
+        [
+          -100.311689,
+          25.668634
+        ],
+        [
+          -100.311711,
+          25.668524
+        ],
+        [
+          -100.311785,
+          25.668031
+        ]
+      ]
+    },
+    {
+      "id": "seg_58",
+      "from": "7495457831",
+      "to": "344509329",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.31127,
+          25.671108
+        ],
+        [
+          -100.310774,
+          25.671082
+        ],
+        [
+          -100.310211,
+          25.670988
+        ]
+      ]
+    },
+    {
+      "id": "seg_59",
+      "from": "5641950612",
+      "to": "344509320",
+      "name": "Calle Hermenegildo Galeana",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313081,
+          25.672311
+        ],
+        [
+          -100.313114,
+          25.672112
+        ],
+        [
+          -100.313166,
+          25.671824
+        ]
+      ]
+    },
+    {
+      "id": "seg_60",
+      "from": "344509320",
+      "to": "344509321",
+      "name": "Calle Hermenegildo Galeana",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313166,
+          25.671824
+        ],
+        [
+          -100.313265,
+          25.671246
+        ]
+      ]
+    },
+    {
+      "id": "seg_61",
+      "from": "344509321",
+      "to": "7215653801",
+      "name": "Calle Hermenegildo Galeana",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313265,
+          25.671246
+        ],
+        [
+          -100.313276,
+          25.671181
+        ]
+      ]
+    },
+    {
+      "id": "seg_62",
+      "from": "7215653801",
+      "to": "344509393",
+      "name": "Calle Hermenegildo Galeana",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313276,
+          25.671181
+        ],
+        [
+          -100.313446,
+          25.670132
+        ]
+      ]
+    },
+    {
+      "id": "seg_63",
+      "from": "344509393",
+      "to": "344509389",
+      "name": "Calle Hermenegildo Galeana",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313446,
+          25.670132
+        ],
+        [
+          -100.313609,
+          25.66938
+        ]
+      ]
+    },
+    {
+      "id": "seg_64",
+      "from": "344509389",
+      "to": "293716975",
+      "name": "Calle Hermenegildo Galeana",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313609,
+          25.66938
+        ],
+        [
+          -100.313786,
+          25.668351
+        ]
+      ]
+    },
+    {
+      "id": "seg_65",
+      "from": "7215653800",
+      "to": "344509392",
+      "name": "Calle Vicente Guerrero",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.31398,
+          25.671211
+        ],
+        [
+          -100.31406,
+          25.670531
+        ],
+        [
+          -100.314103,
+          25.670211
+        ]
+      ]
+    },
+    {
+      "id": "seg_66",
+      "from": "344509392",
+      "to": "344509388",
+      "name": "Calle Vicente Guerrero",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.314103,
+          25.670211
+        ],
+        [
+          -100.314222,
+          25.669482
+        ]
+      ]
+    },
+    {
+      "id": "seg_67",
+      "from": "344509388",
+      "to": "1835793225",
+      "name": "Calle Vicente Guerrero",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.314222,
+          25.669482
+        ],
+        [
+          -100.3143,
+          25.668965
+        ],
+        [
+          -100.314378,
+          25.668445
+        ]
+      ]
+    },
+    {
+      "id": "seg_68",
+      "from": "11907464213",
+      "to": "1704788899",
+      "name": "Calle Doctor José María Coss",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.308973,
+          25.667394
+        ],
+        [
+          -100.308962,
+          25.66745
+        ]
+      ]
+    },
+    {
+      "id": "seg_69",
+      "from": "1704788899",
+      "to": "293712507",
+      "name": "Calle Doctor José María Coss",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.308962,
+          25.66745
+        ],
+        [
+          -100.308947,
+          25.667514
+        ],
+        [
+          -100.308836,
+          25.668018
+        ],
+        [
+          -100.308805,
+          25.66816
+        ],
+        [
+          -100.308728,
+          25.66852
+        ],
+        [
+          -100.308718,
+          25.668565
+        ]
+      ]
+    },
+    {
+      "id": "seg_70",
+      "from": "293712507",
+      "to": "293712508",
+      "name": "Calle Doctor José María Coss",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.308718,
+          25.668565
+        ],
+        [
+          -100.308707,
+          25.668615
+        ],
+        [
+          -100.308543,
+          25.669383
+        ],
+        [
+          -100.308479,
+          25.669677
+        ]
+      ]
+    },
+    {
+      "id": "seg_71",
+      "from": "293712508",
+      "to": "293712509",
+      "name": "Calle Doctor José María Coss",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.308479,
+          25.669677
+        ],
+        [
+          -100.30842,
+          25.669964
+        ],
+        [
+          -100.308327,
+          25.6704
+        ],
+        [
+          -100.308306,
+          25.670503
+        ],
+        [
+          -100.308312,
+          25.670589
+        ],
+        [
+          -100.308331,
+          25.67069
+        ]
+      ]
+    },
+    {
+      "id": "seg_72",
+      "from": "293712509",
+      "to": "1069873666",
+      "name": "Calle Doctor José María Coss",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.308331,
+          25.67069
+        ],
+        [
+          -100.30835,
+          25.670781
+        ],
+        [
+          -100.308353,
+          25.670797
+        ],
+        [
+          -100.308408,
+          25.671042
+        ],
+        [
+          -100.308462,
+          25.671236
+        ],
+        [
+          -100.308472,
+          25.67133
+        ],
+        [
+          -100.308469,
+          25.671442
+        ]
+      ]
+    },
+    {
+      "id": "seg_73",
+      "from": "1704811141",
+      "to": "1704811150",
+      "name": "Calle Ignacio Zaragoza",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.310518,
+          25.668681
+        ],
+        [
+          -100.310676,
+          25.667902
+        ],
+        [
+          -100.31069,
+          25.667828
+        ]
+      ]
+    },
+    {
+      "id": "seg_74",
+      "from": "1704788869",
+      "to": "1704788854",
+      "name": "Calle General Juan Zuazua",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.309724,
+          25.667638
+        ],
+        [
+          -100.309709,
+          25.667712
+        ],
+        [
+          -100.309561,
+          25.668442
+        ],
+        [
+          -100.309546,
+          25.668511
+        ]
+      ]
+    },
+    {
+      "id": "seg_75",
+      "from": "7454854324",
+      "to": "1704788869",
+      "name": "Calle General Juan Zuazua",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.309803,
+          25.667243
+        ],
+        [
+          -100.309743,
+          25.667548
+        ],
+        [
+          -100.309724,
+          25.667638
+        ]
+      ]
+    },
+    {
+      "id": "seg_76",
+      "from": "5481013633",
+      "to": "344509330",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.309071,
+          25.670807
+        ],
+        [
+          -100.308918,
+          25.670783
+        ]
+      ]
+    },
+    {
+      "id": "seg_77",
+      "from": "7215653803",
+      "to": "7495457831",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.311342,
+          25.671086
+        ],
+        [
+          -100.31127,
+          25.671108
+        ]
+      ]
+    },
+    {
+      "id": "seg_78",
+      "from": "7495457831",
+      "to": "7215653804",
+      "name": "Calle Juan Ignacio Ramón",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.31127,
+          25.671108
+        ],
+        [
+          -100.311333,
+          25.671148
+        ]
+      ]
+    },
+    {
+      "id": "seg_79",
+      "from": "8792318650",
+      "to": "344509352",
+      "name": "Calle Ignacio Zaragoza",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.309817,
+          25.672328
+        ],
+        [
+          -100.309917,
+          25.671701
+        ],
+        [
+          -100.309924,
+          25.671653
+        ]
+      ]
+    },
+    {
+      "id": "seg_80",
+      "from": "344509352",
+      "to": "1704811148",
+      "name": "Calle Ignacio Zaragoza",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 4,
+      "coords": [
+        [
+          -100.309924,
+          25.671653
+        ],
+        [
+          -100.309932,
+          25.671608
+        ],
+        [
+          -100.309992,
+          25.671228
+        ]
+      ]
+    },
+    {
+      "id": "seg_81",
+      "from": "5481013633",
+      "to": "293543106",
+      "name": "Calle General Juan Zuazua",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.309071,
+          25.670807
+        ],
+        [
+          -100.309061,
+          25.670857
+        ],
+        [
+          -100.309025,
+          25.670941
+        ],
+        [
+          -100.308937,
+          25.671085
+        ]
+      ]
+    },
+    {
+      "id": "seg_82",
+      "from": "1069874179",
+      "to": "1069874195",
+      "name": "Calle Doctor José María Coss",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.308394,
+          25.671834
+        ],
+        [
+          -100.308351,
+          25.671915
+        ],
+        [
+          -100.308295,
+          25.671984
+        ],
+        [
+          -100.308243,
+          25.672048
+        ],
+        [
+          -100.308147,
+          25.672147
+        ],
+        [
+          -100.308028,
+          25.67232
+        ]
+      ]
+    },
+    {
+      "id": "seg_83",
+      "from": "344509391",
+      "to": "1363623433",
+      "name": "Calle Mariano Matamoros",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.311633,
+          25.669026
+        ],
+        [
+          -100.311075,
+          25.66895
+        ],
+        [
+          -100.310628,
+          25.668875
+        ]
+      ]
+    },
+    {
+      "id": "seg_84",
+      "from": "7962065578",
+      "to": "344509318",
+      "name": "Calle Vicente Guerrero",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313833,
+          25.672286
+        ],
+        [
+          -100.313896,
+          25.671889
+        ]
+      ]
+    },
+    {
+      "id": "seg_85",
+      "from": "344509318",
+      "to": "344509319",
+      "name": "Calle Vicente Guerrero",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -100.313896,
+          25.671889
+        ],
+        [
+          -100.313963,
+          25.67129
+        ]
+      ]
+    },
+    {
+      "id": "seg_86",
+      "from": "344509319",
+      "to": "7215653800",
+      "name": "Calle Vicente Guerrero",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -100.313963,
+          25.67129
+        ],
+        [
+          -100.31398,
+          25.671211
+        ]
+      ]
+    },
+    {
+      "id": "seg_87",
+      "from": "1704811150",
+      "to": "293542852",
+      "name": "Calle Ignacio Zaragoza",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.31069,
+          25.667828
+        ],
+        [
+          -100.310708,
+          25.667743
+        ],
+        [
+          -100.310839,
+          25.66703
+        ]
+      ]
+    },
+    {
+      "id": "seg_88",
+      "from": "293716975",
+      "to": "1835793225",
+      "name": "Calle Padre Mier",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.313786,
+          25.668351
+        ],
+        [
+          -100.314378,
+          25.668445
+        ]
+      ]
+    },
+    {
+      "id": "seg_89",
+      "from": "1835793225",
+      "to": "1363623443",
+      "name": "Calle Padre Mier",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 3,
+      "coords": [
+        [
+          -100.314378,
+          25.668445
+        ],
+        [
+          -100.314707,
+          25.668494
+        ]
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "115517057",
+      "name": "Teatro de la Ciudad",
+      "coords": [
+        [
+          -100.30903,
+          25.669112
+        ],
+        [
+          -100.309338,
+          25.669165
+        ],
+        [
+          -100.309426,
+          25.668765
+        ],
+        [
+          -100.308842,
+          25.668668
+        ],
+        [
+          -100.308832,
+          25.668671
+        ],
+        [
+          -100.308825,
+          25.668677
+        ],
+        [
+          -100.308708,
+          25.669277
+        ],
+        [
+          -100.308714,
+          25.669287
+        ],
+        [
+          -100.308723,
+          25.669294
+        ],
+        [
+          -100.308982,
+          25.669339
+        ],
+        [
+          -100.30903,
+          25.669112
+        ]
+      ]
+    },
+    {
+      "id": "290695768",
+      "name": "Capilla de los Dulces Nombres de Jesús, María y José",
+      "coords": [
+        [
+          -100.309053,
+          25.668567
+        ],
+        [
+          -100.308846,
+          25.668529
+        ],
+        [
+          -100.308884,
+          25.668362
+        ],
+        [
+          -100.30909,
+          25.668401
+        ],
+        [
+          -100.309053,
+          25.668567
+        ]
+      ]
+    },
+    {
+      "id": "345536971",
+      "name": "Torre de la Biblioteca Central",
+      "coords": [
+        [
+          -100.308723,
+          25.66996
+        ],
+        [
+          -100.308914,
+          25.669837
+        ],
+        [
+          -100.309003,
+          25.669845
+        ],
+        [
+          -100.308987,
+          25.669916
+        ],
+        [
+          -100.30896,
+          25.669927
+        ],
+        [
+          -100.309027,
+          25.669943
+        ],
+        [
+          -100.309012,
+          25.669994
+        ],
+        [
+          -100.308797,
+          25.670117
+        ],
+        [
+          -100.308747,
+          25.670101
+        ],
+        [
+          -100.308761,
+          25.670025
+        ],
+        [
+          -100.308711,
+          25.670009
+        ],
+        [
+          -100.308723,
+          25.66996
+        ]
+      ]
+    },
+    {
+      "id": "345536973",
+      "name": "Congreso del Estado",
+      "coords": [
+        [
+          -100.310552,
+          25.669503
+        ],
+        [
+          -100.31072,
+          25.669528
+        ],
+        [
+          -100.311054,
+          25.669578
+        ],
+        [
+          -100.311102,
+          25.669585
+        ],
+        [
+          -100.311117,
+          25.669505
+        ],
+        [
+          -100.311182,
+          25.66909
+        ],
+        [
+          -100.310549,
+          25.668997
+        ],
+        [
+          -100.310813,
+          25.669338
+        ],
+        [
+          -100.31068,
+          25.669422
+        ],
+        [
+          -100.310552,
+          25.669503
+        ]
+      ]
+    },
+    {
+      "id": "345536976",
+      "name": "Latino",
+      "coords": [
+        [
+          -100.310816,
+          25.671014
+        ],
+        [
+          -100.310841,
+          25.670795
+        ],
+        [
+          -100.311305,
+          25.670837
+        ],
+        [
+          -100.31128,
+          25.671058
+        ],
+        [
+          -100.310816,
+          25.671014
+        ]
+      ]
+    },
+    {
+      "id": "345536978",
+      "name": "Tribunal Superior de Justicia",
+      "coords": [
+        [
+          -100.310496,
+          25.670725
+        ],
+        [
+          -100.310593,
+          25.670681
+        ],
+        [
+          -100.310632,
+          25.670664
+        ],
+        [
+          -100.310615,
+          25.670633
+        ],
+        [
+          -100.310703,
+          25.670593
+        ],
+        [
+          -100.310693,
+          25.670574
+        ],
+        [
+          -100.310761,
+          25.670543
+        ],
+        [
+          -100.310727,
+          25.670482
+        ],
+        [
+          -100.310704,
+          25.670492
+        ],
+        [
+          -100.310661,
+          25.670414
+        ],
+        [
+          -100.310641,
+          25.670424
+        ],
+        [
+          -100.310584,
+          25.670321
+        ],
+        [
+          -100.310537,
+          25.670342
+        ],
+        [
+          -100.310486,
+          25.670248
+        ],
+        [
+          -100.310481,
+          25.670239
+        ],
+        [
+          -100.31039,
+          25.67028
+        ],
+        [
+          -100.310301,
+          25.670267
+        ],
+        [
+          -100.310235,
+          25.670639
+        ],
+        [
+          -100.310304,
+          25.670649
+        ],
+        [
+          -100.31036,
+          25.670749
+        ],
+        [
+          -100.310479,
+          25.670695
+        ],
+        [
+          -100.310496,
+          25.670725
+        ]
+      ]
+    },
+    {
+      "id": "345540846",
+      "name": "Infonavit",
+      "coords": [
+        [
+          -100.310682,
+          25.66828
+        ],
+        [
+          -100.310601,
+          25.668716
+        ],
+        [
+          -100.310586,
+          25.668795
+        ],
+        [
+          -100.310644,
+          25.668804
+        ],
+        [
+          -100.311021,
+          25.668863
+        ],
+        [
+          -100.311118,
+          25.668347
+        ],
+        [
+          -100.310919,
+          25.668316
+        ],
+        [
+          -100.310682,
+          25.66828
+        ]
+      ]
+    },
+    {
+      "id": "375251381",
+      "name": "Plaza México",
+      "coords": [
+        [
+          -100.313505,
+          25.668218
+        ],
+        [
+          -100.313602,
+          25.667649
+        ],
+        [
+          -100.313626,
+          25.667514
+        ],
+        [
+          -100.313132,
+          25.667452
+        ],
+        [
+          -100.313107,
+          25.667474
+        ],
+        [
+          -100.312979,
+          25.66813
+        ],
+        [
+          -100.313505,
+          25.668218
+        ]
+      ]
+    },
+    {
+      "id": "375259583",
+      "name": "Torre Meridiano",
+      "coords": [
+        [
+          -100.308443,
+          25.66919
+        ],
+        [
+          -100.308501,
+          25.668957
+        ],
+        [
+          -100.307984,
+          25.668853
+        ],
+        [
+          -100.307927,
+          25.669085
+        ],
+        [
+          -100.308443,
+          25.66919
+        ]
+      ]
+    },
+    {
+      "id": "378840806",
+      "name": "HSBC",
+      "coords": [
+        [
+          -100.312516,
+          25.668068
+        ],
+        [
+          -100.312564,
+          25.667798
+        ],
+        [
+          -100.312406,
+          25.667775
+        ],
+        [
+          -100.312358,
+          25.668044
+        ],
+        [
+          -100.312516,
+          25.668068
+        ]
+      ]
+    },
+    {
+      "id": "378840807",
+      "name": "Scotiabank",
+      "coords": [
+        [
+          -100.312358,
+          25.668044
+        ],
+        [
+          -100.312406,
+          25.667775
+        ],
+        [
+          -100.312303,
+          25.66776
+        ],
+        [
+          -100.312254,
+          25.668029
+        ],
+        [
+          -100.312358,
+          25.668044
+        ]
+      ]
+    },
+    {
+      "id": "378840808",
+      "name": "Bancomer",
+      "coords": [
+        [
+          -100.312019,
+          25.667987
+        ],
+        [
+          -100.312066,
+          25.667719
+        ],
+        [
+          -100.311997,
+          25.667709
+        ],
+        [
+          -100.311915,
+          25.667694
+        ],
+        [
+          -100.311863,
+          25.667964
+        ],
+        [
+          -100.312019,
+          25.667987
+        ]
+      ]
+    },
+    {
+      "id": "378840810",
+      "name": "Librería Iztaccíhuatl",
+      "coords": [
+        [
+          -100.312265,
+          25.667557
+        ],
+        [
+          -100.312306,
+          25.667338
+        ],
+        [
+          -100.312103,
+          25.667307
+        ],
+        [
+          -100.312065,
+          25.667522
+        ],
+        [
+          -100.312265,
+          25.667557
+        ]
+      ]
+    },
+    {
+      "id": "379421506",
+      "name": "Oxxo",
+      "coords": [
+        [
+          -100.313866,
+          25.667686
+        ],
+        [
+          -100.31389,
+          25.667568
+        ],
+        [
+          -100.313874,
+          25.667543
+        ],
+        [
+          -100.313626,
+          25.667514
+        ],
+        [
+          -100.313602,
+          25.667649
+        ],
+        [
+          -100.313866,
+          25.667686
+        ]
+      ]
+    },
+    {
+      "id": "379433564",
+      "coords": [
+        [
+          -100.314188,
+          25.671856
+        ],
+        [
+          -100.31419,
+          25.671839
+        ],
+        [
+          -100.314225,
+          25.671557
+        ],
+        [
+          -100.314141,
+          25.67155
+        ],
+        [
+          -100.314131,
+          25.671649
+        ],
+        [
+          -100.314107,
+          25.671859
+        ],
+        [
+          -100.314188,
+          25.671856
+        ]
+      ]
+    },
+    {
+      "id": "379433566",
+      "coords": [
+        [
+          -100.313824,
+          25.671837
+        ],
+        [
+          -100.313853,
+          25.671601
+        ],
+        [
+          -100.313657,
+          25.671583
+        ],
+        [
+          -100.313629,
+          25.671826
+        ],
+        [
+          -100.313824,
+          25.671837
+        ]
+      ]
+    },
+    {
+      "id": "379448519",
+      "name": "Gran Plaza",
+      "coords": [
+        [
+          -100.31156,
+          25.672046
+        ],
+        [
+          -100.311588,
+          25.671797
+        ],
+        [
+          -100.311336,
+          25.671776
+        ],
+        [
+          -100.311294,
+          25.672025
+        ],
+        [
+          -100.31156,
+          25.672046
+        ]
+      ]
+    },
+    {
+      "id": "379448520",
+      "coords": [
+        [
+          -100.311517,
+          25.671684
+        ],
+        [
+          -100.311541,
+          25.671422
+        ],
+        [
+          -100.311369,
+          25.671411
+        ],
+        [
+          -100.311346,
+          25.671675
+        ],
+        [
+          -100.311517,
+          25.671684
+        ]
+      ]
+    },
+    {
+      "id": "379448521",
+      "name": "Notaría Pública # 97",
+      "coords": [
+        [
+          -100.312291,
+          25.671728
+        ],
+        [
+          -100.312308,
+          25.671634
+        ],
+        [
+          -100.31225,
+          25.671631
+        ],
+        [
+          -100.311653,
+          25.671601
+        ],
+        [
+          -100.311639,
+          25.6717
+        ],
+        [
+          -100.312291,
+          25.671728
+        ]
+      ]
+    },
+    {
+      "id": "379448523",
+      "name": "Impuls",
+      "coords": [
+        [
+          -100.313119,
+          25.671794
+        ],
+        [
+          -100.313206,
+          25.671271
+        ],
+        [
+          -100.312823,
+          25.671258
+        ],
+        [
+          -100.312808,
+          25.671378
+        ],
+        [
+          -100.312779,
+          25.671546
+        ],
+        [
+          -100.312747,
+          25.671775
+        ],
+        [
+          -100.313119,
+          25.671794
+        ]
+      ]
+    },
+    {
+      "id": "379465557",
+      "name": "Poder Judicial del Estado",
+      "coords": [
+        [
+          -100.311303,
+          25.670433
+        ],
+        [
+          -100.311455,
+          25.669552
+        ],
+        [
+          -100.311117,
+          25.669505
+        ],
+        [
+          -100.311102,
+          25.669585
+        ],
+        [
+          -100.311029,
+          25.669978
+        ],
+        [
+          -100.310866,
+          25.669955
+        ],
+        [
+          -100.3108,
+          25.670336
+        ],
+        [
+          -100.31075,
+          25.670358
+        ],
+        [
+          -100.310738,
+          25.670425
+        ],
+        [
+          -100.310919,
+          25.67045
+        ],
+        [
+          -100.310927,
+          25.670404
+        ],
+        [
+          -100.310977,
+          25.670411
+        ],
+        [
+          -100.310981,
+          25.670388
+        ],
+        [
+          -100.311021,
+          25.670392
+        ],
+        [
+          -100.311041,
+          25.670432
+        ],
+        [
+          -100.311071,
+          25.670457
+        ],
+        [
+          -100.311109,
+          25.670471
+        ],
+        [
+          -100.31115,
+          25.670473
+        ],
+        [
+          -100.311189,
+          25.670462
+        ],
+        [
+          -100.311221,
+          25.67044
+        ],
+        [
+          -100.311234,
+          25.670424
+        ],
+        [
+          -100.311268,
+          25.670428
+        ],
+        [
+          -100.311303,
+          25.670433
+        ]
+      ]
+    },
+    {
+      "id": "379465559",
+      "name": "Sultanes Sport",
+      "coords": [
+        [
+          -100.311611,
+          25.668971
+        ],
+        [
+          -100.311646,
+          25.668643
+        ],
+        [
+          -100.31121,
+          25.668572
+        ],
+        [
+          -100.311155,
+          25.668886
+        ],
+        [
+          -100.311611,
+          25.668971
+        ]
+      ]
+    },
+    {
+      "id": "379465560",
+      "name": "La Casa Encantada",
+      "coords": [
+        [
+          -100.31132,
+          25.667849
+        ],
+        [
+          -100.311354,
+          25.667639
+        ],
+        [
+          -100.311221,
+          25.667618
+        ],
+        [
+          -100.311144,
+          25.667603
+        ],
+        [
+          -100.3111,
+          25.667812
+        ],
+        [
+          -100.31132,
+          25.667849
+        ]
+      ]
+    },
+    {
+      "id": "402785685",
+      "name": "Edificio Santa Lucía",
+      "coords": [
+        [
+          -100.308131,
+          25.670923
+        ],
+        [
+          -100.308167,
+          25.67074
+        ],
+        [
+          -100.307136,
+          25.670577
+        ],
+        [
+          -100.3071,
+          25.67076
+        ],
+        [
+          -100.308131,
+          25.670923
+        ]
+      ]
+    },
+    {
+      "id": "422080170",
+      "name": "Nike Factory",
+      "coords": [
+        [
+          -100.314066,
+          25.668326
+        ],
+        [
+          -100.314114,
+          25.66804
+        ],
+        [
+          -100.313908,
+          25.668005
+        ],
+        [
+          -100.313874,
+          25.668268
+        ],
+        [
+          -100.313901,
+          25.668305
+        ],
+        [
+          -100.314066,
+          25.668326
+        ]
+      ]
+    },
+    {
+      "id": "422080171",
+      "name": "García",
+      "coords": [
+        [
+          -100.313755,
+          25.668255
+        ],
+        [
+          -100.313505,
+          25.668218
+        ],
+        [
+          -100.313602,
+          25.667649
+        ],
+        [
+          -100.313866,
+          25.667686
+        ],
+        [
+          -100.313755,
+          25.668255
+        ]
+      ]
+    },
+    {
+      "id": "434229605",
+      "coords": [
+        [
+          -100.314229,
+          25.667597
+        ],
+        [
+          -100.314005,
+          25.667569
+        ],
+        [
+          -100.313961,
+          25.667595
+        ],
+        [
+          -100.313936,
+          25.667786
+        ],
+        [
+          -100.314197,
+          25.667818
+        ],
+        [
+          -100.314229,
+          25.667607
+        ],
+        [
+          -100.314229,
+          25.667597
+        ]
+      ]
+    },
+    {
+      "id": "434229607",
+      "coords": [
+        [
+          -100.31401,
+          25.668944
+        ],
+        [
+          -100.314087,
+          25.668505
+        ],
+        [
+          -100.313807,
+          25.668459
+        ],
+        [
+          -100.313732,
+          25.668897
+        ],
+        [
+          -100.31401,
+          25.668944
+        ]
+      ]
+    },
+    {
+      "id": "434229608",
+      "coords": [
+        [
+          -100.314233,
+          25.668932
+        ],
+        [
+          -100.314298,
+          25.66854
+        ],
+        [
+          -100.314087,
+          25.668505
+        ],
+        [
+          -100.31402,
+          25.668898
+        ],
+        [
+          -100.314233,
+          25.668932
+        ]
+      ]
+    },
+    {
+      "id": "434229609",
+      "coords": [
+        [
+          -100.314663,
+          25.668887
+        ],
+        [
+          -100.314674,
+          25.668812
+        ],
+        [
+          -100.314621,
+          25.668805
+        ],
+        [
+          -100.314652,
+          25.668598
+        ],
+        [
+          -100.314439,
+          25.668548
+        ],
+        [
+          -100.314394,
+          25.668852
+        ],
+        [
+          -100.314663,
+          25.668887
+        ]
+      ]
+    },
+    {
+      "id": "434229611",
+      "coords": [
+        [
+          -100.314781,
+          25.669206
+        ],
+        [
+          -100.314359,
+          25.669134
+        ],
+        [
+          -100.314394,
+          25.668852
+        ],
+        [
+          -100.314663,
+          25.668887
+        ],
+        [
+          -100.314859,
+          25.668911
+        ],
+        [
+          -100.314842,
+          25.668965
+        ],
+        [
+          -100.314788,
+          25.669177
+        ],
+        [
+          -100.314781,
+          25.669206
+        ]
+      ]
+    },
+    {
+      "id": "434229612",
+      "coords": [
+        [
+          -100.314759,
+          25.66932
+        ],
+        [
+          -100.314781,
+          25.669206
+        ],
+        [
+          -100.314359,
+          25.669134
+        ],
+        [
+          -100.314343,
+          25.669267
+        ],
+        [
+          -100.314759,
+          25.66932
+        ]
+      ]
+    },
+    {
+      "id": "434229623",
+      "coords": [
+        [
+          -100.314196,
+          25.669317
+        ],
+        [
+          -100.314088,
+          25.669301
+        ],
+        [
+          -100.314112,
+          25.669167
+        ],
+        [
+          -100.314075,
+          25.669162
+        ],
+        [
+          -100.314032,
+          25.669412
+        ],
+        [
+          -100.313943,
+          25.6694
+        ],
+        [
+          -100.31399,
+          25.6691
+        ],
+        [
+          -100.314221,
+          25.669129
+        ],
+        [
+          -100.314196,
+          25.669317
+        ]
+      ]
+    },
+    {
+      "id": "434229624",
+      "coords": [
+        [
+          -100.313437,
+          25.669848
+        ],
+        [
+          -100.313524,
+          25.669423
+        ],
+        [
+          -100.312997,
+          25.669325
+        ],
+        [
+          -100.312992,
+          25.669348
+        ],
+        [
+          -100.312904,
+          25.669759
+        ],
+        [
+          -100.312947,
+          25.669766
+        ],
+        [
+          -100.313437,
+          25.669848
+        ]
+      ]
+    },
+    {
+      "id": "434229625",
+      "coords": [
+        [
+          -100.312747,
+          25.668784
+        ],
+        [
+          -100.312837,
+          25.668298
+        ],
+        [
+          -100.312307,
+          25.668204
+        ],
+        [
+          -100.312279,
+          25.668376
+        ],
+        [
+          -100.312245,
+          25.668583
+        ],
+        [
+          -100.312236,
+          25.668637
+        ],
+        [
+          -100.312362,
+          25.668654
+        ],
+        [
+          -100.312351,
+          25.668737
+        ],
+        [
+          -100.312747,
+          25.668784
+        ]
+      ]
+    },
+    {
+      "id": "434229626",
+      "coords": [
+        [
+          -100.312929,
+          25.668124
+        ],
+        [
+          -100.312633,
+          25.668081
+        ],
+        [
+          -100.31273,
+          25.667558
+        ],
+        [
+          -100.313022,
+          25.667602
+        ],
+        [
+          -100.312929,
+          25.668124
+        ]
+      ]
+    },
+    {
+      "id": "434229627",
+      "coords": [
+        [
+          -100.313022,
+          25.667602
+        ],
+        [
+          -100.31273,
+          25.667558
+        ],
+        [
+          -100.312758,
+          25.667409
+        ],
+        [
+          -100.313049,
+          25.667453
+        ],
+        [
+          -100.313022,
+          25.667602
+        ]
+      ]
+    },
+    {
+      "id": "434229628",
+      "coords": [
+        [
+          -100.312564,
+          25.667798
+        ],
+        [
+          -100.312668,
+          25.667433
+        ],
+        [
+          -100.312643,
+          25.66739
+        ],
+        [
+          -100.312306,
+          25.667338
+        ],
+        [
+          -100.312265,
+          25.667557
+        ],
+        [
+          -100.312229,
+          25.667747
+        ],
+        [
+          -100.312303,
+          25.66776
+        ],
+        [
+          -100.312406,
+          25.667775
+        ],
+        [
+          -100.312564,
+          25.667798
+        ]
+      ]
+    },
+    {
+      "id": "434229629",
+      "coords": [
+        [
+          -100.312229,
+          25.667747
+        ],
+        [
+          -100.312159,
+          25.667734
+        ],
+        [
+          -100.312171,
+          25.667659
+        ],
+        [
+          -100.31201,
+          25.667634
+        ],
+        [
+          -100.311997,
+          25.667709
+        ],
+        [
+          -100.311915,
+          25.667694
+        ],
+        [
+          -100.311949,
+          25.667501
+        ],
+        [
+          -100.312065,
+          25.667522
+        ],
+        [
+          -100.312265,
+          25.667557
+        ],
+        [
+          -100.312229,
+          25.667747
+        ]
+      ]
+    },
+    {
+      "id": "434229631",
+      "coords": [
+        [
+          -100.311552,
+          25.667887
+        ],
+        [
+          -100.311625,
+          25.667493
+        ],
+        [
+          -100.311386,
+          25.667453
+        ],
+        [
+          -100.311354,
+          25.667639
+        ],
+        [
+          -100.31132,
+          25.667849
+        ],
+        [
+          -100.311552,
+          25.667887
+        ]
+      ]
+    },
+    {
+      "id": "434229632",
+      "coords": [
+        [
+          -100.311552,
+          25.667887
+        ],
+        [
+          -100.311746,
+          25.667923
+        ],
+        [
+          -100.311794,
+          25.667891
+        ],
+        [
+          -100.311892,
+          25.667449
+        ],
+        [
+          -100.31164,
+          25.667412
+        ],
+        [
+          -100.311625,
+          25.667493
+        ],
+        [
+          -100.311552,
+          25.667887
+        ]
+      ]
+    },
+    {
+      "id": "434229634",
+      "name": "Banco Mercantil",
+      "coords": [
+        [
+          -100.311059,
+          25.667559
+        ],
+        [
+          -100.311078,
+          25.667446
+        ],
+        [
+          -100.311131,
+          25.667453
+        ],
+        [
+          -100.311182,
+          25.667144
+        ],
+        [
+          -100.311003,
+          25.667115
+        ],
+        [
+          -100.310945,
+          25.667146
+        ],
+        [
+          -100.310864,
+          25.667532
+        ],
+        [
+          -100.311059,
+          25.667559
+        ]
+      ]
+    },
+    {
+      "id": "434229635",
+      "coords": [
+        [
+          -100.312245,
+          25.668583
+        ],
+        [
+          -100.312279,
+          25.668376
+        ],
+        [
+          -100.3118,
+          25.668312
+        ],
+        [
+          -100.311771,
+          25.668513
+        ],
+        [
+          -100.312245,
+          25.668583
+        ]
+      ]
+    },
+    {
+      "id": "434229636",
+      "coords": [
+        [
+          -100.312279,
+          25.668376
+        ],
+        [
+          -100.312307,
+          25.668204
+        ],
+        [
+          -100.311826,
+          25.668126
+        ],
+        [
+          -100.3118,
+          25.668312
+        ],
+        [
+          -100.312279,
+          25.668376
+        ]
+      ]
+    },
+    {
+      "id": "434577925",
+      "coords": [
+        [
+          -100.314642,
+          25.671882
+        ],
+        [
+          -100.314435,
+          25.67186
+        ],
+        [
+          -100.31447,
+          25.671592
+        ],
+        [
+          -100.314641,
+          25.67161
+        ],
+        [
+          -100.314676,
+          25.671613
+        ],
+        [
+          -100.314665,
+          25.671703
+        ],
+        [
+          -100.314642,
+          25.671882
+        ]
+      ]
+    },
+    {
+      "id": "434577926",
+      "coords": [
+        [
+          -100.314435,
+          25.67186
+        ],
+        [
+          -100.314287,
+          25.671848
+        ],
+        [
+          -100.314322,
+          25.671589
+        ],
+        [
+          -100.31447,
+          25.671592
+        ],
+        [
+          -100.314435,
+          25.67186
+        ]
+      ]
+    },
+    {
+      "id": "434577927",
+      "coords": [
+        [
+          -100.314287,
+          25.671848
+        ],
+        [
+          -100.31419,
+          25.671839
+        ],
+        [
+          -100.314225,
+          25.671557
+        ],
+        [
+          -100.314322,
+          25.671566
+        ],
+        [
+          -100.314287,
+          25.671848
+        ]
+      ]
+    },
+    {
+      "id": "434577928",
+      "coords": [
+        [
+          -100.314107,
+          25.671859
+        ],
+        [
+          -100.31392,
+          25.671842
+        ],
+        [
+          -100.313944,
+          25.671631
+        ],
+        [
+          -100.314131,
+          25.671649
+        ],
+        [
+          -100.314107,
+          25.671859
+        ]
+      ]
+    },
+    {
+      "id": "434577929",
+      "coords": [
+        [
+          -100.314131,
+          25.671649
+        ],
+        [
+          -100.313944,
+          25.671631
+        ],
+        [
+          -100.313955,
+          25.671532
+        ],
+        [
+          -100.314141,
+          25.67155
+        ],
+        [
+          -100.314131,
+          25.671649
+        ]
+      ]
+    },
+    {
+      "id": "434577930",
+      "coords": [
+        [
+          -100.314322,
+          25.671566
+        ],
+        [
+          -100.314334,
+          25.671438
+        ],
+        [
+          -100.314335,
+          25.671422
+        ],
+        [
+          -100.313975,
+          25.671411
+        ],
+        [
+          -100.313955,
+          25.671532
+        ],
+        [
+          -100.314141,
+          25.67155
+        ],
+        [
+          -100.314225,
+          25.671557
+        ],
+        [
+          -100.314322,
+          25.671566
+        ]
+      ]
+    },
+    {
+      "id": "434577932",
+      "coords": [
+        [
+          -100.314931,
+          25.671492
+        ],
+        [
+          -100.314941,
+          25.671383
+        ],
+        [
+          -100.31434,
+          25.671342
+        ],
+        [
+          -100.314335,
+          25.671422
+        ],
+        [
+          -100.314334,
+          25.671438
+        ],
+        [
+          -100.314663,
+          25.671468
+        ],
+        [
+          -100.314931,
+          25.671492
+        ]
+      ]
+    },
+    {
+      "id": "434577942",
+      "coords": [
+        [
+          -100.313853,
+          25.671601
+        ],
+        [
+          -100.313657,
+          25.671583
+        ],
+        [
+          -100.313678,
+          25.671376
+        ],
+        [
+          -100.31388,
+          25.67139
+        ],
+        [
+          -100.313853,
+          25.671601
+        ]
+      ]
+    },
+    {
+      "id": "434577956",
+      "coords": [
+        [
+          -100.314518,
+          25.671008
+        ],
+        [
+          -100.314533,
+          25.670874
+        ],
+        [
+          -100.314374,
+          25.670859
+        ],
+        [
+          -100.314397,
+          25.670653
+        ],
+        [
+          -100.31424,
+          25.670639
+        ],
+        [
+          -100.314196,
+          25.671043
+        ],
+        [
+          -100.314339,
+          25.671056
+        ],
+        [
+          -100.314346,
+          25.670992
+        ],
+        [
+          -100.314518,
+          25.671008
+        ]
+      ]
+    },
+    {
+      "id": "434577960",
+      "name": "CFE",
+      "coords": [
+        [
+          -100.314447,
+          25.670524
+        ],
+        [
+          -100.314476,
+          25.670297
+        ],
+        [
+          -100.314202,
+          25.670265
+        ],
+        [
+          -100.314176,
+          25.670497
+        ],
+        [
+          -100.314447,
+          25.670524
+        ]
+      ]
+    },
+    {
+      "id": "434577974",
+      "coords": [
+        [
+          -100.31392,
+          25.67113
+        ],
+        [
+          -100.313689,
+          25.671118
+        ],
+        [
+          -100.313723,
+          25.67085
+        ],
+        [
+          -100.313771,
+          25.670856
+        ],
+        [
+          -100.31379,
+          25.670674
+        ],
+        [
+          -100.313994,
+          25.670703
+        ],
+        [
+          -100.31392,
+          25.67113
+        ]
+      ]
+    },
+    {
+      "id": "434577977",
+      "coords": [
+        [
+          -100.313421,
+          25.671582
+        ],
+        [
+          -100.313424,
+          25.671556
+        ],
+        [
+          -100.313451,
+          25.671357
+        ],
+        [
+          -100.313413,
+          25.671355
+        ],
+        [
+          -100.313406,
+          25.671445
+        ],
+        [
+          -100.313292,
+          25.671436
+        ],
+        [
+          -100.313274,
+          25.671569
+        ],
+        [
+          -100.313421,
+          25.671582
+        ]
+      ]
+    },
+    {
+      "id": "434577979",
+      "coords": [
+        [
+          -100.313545,
+          25.671613
+        ],
+        [
+          -100.31342,
+          25.671605
+        ],
+        [
+          -100.313451,
+          25.671357
+        ],
+        [
+          -100.313454,
+          25.671322
+        ],
+        [
+          -100.313582,
+          25.671328
+        ],
+        [
+          -100.313576,
+          25.671371
+        ],
+        [
+          -100.313545,
+          25.671613
+        ]
+      ]
+    },
+    {
+      "id": "434577980",
+      "coords": [
+        [
+          -100.313657,
+          25.671583
+        ],
+        [
+          -100.313551,
+          25.671575
+        ],
+        [
+          -100.313576,
+          25.671371
+        ],
+        [
+          -100.313678,
+          25.671376
+        ],
+        [
+          -100.313657,
+          25.671583
+        ]
+      ]
+    },
+    {
+      "id": "434577981",
+      "name": "Oxford",
+      "coords": [
+        [
+          -100.313994,
+          25.670703
+        ],
+        [
+          -100.314013,
+          25.670553
+        ],
+        [
+          -100.313909,
+          25.670545
+        ],
+        [
+          -100.313904,
+          25.670572
+        ],
+        [
+          -100.313436,
+          25.670505
+        ],
+        [
+          -100.313415,
+          25.670614
+        ],
+        [
+          -100.31368,
+          25.670662
+        ],
+        [
+          -100.31379,
+          25.670674
+        ],
+        [
+          -100.313994,
+          25.670703
+        ]
+      ]
+    },
+    {
+      "id": "434577982",
+      "coords": [
+        [
+          -100.313629,
+          25.671826
+        ],
+        [
+          -100.313517,
+          25.67182
+        ],
+        [
+          -100.313545,
+          25.671613
+        ],
+        [
+          -100.313551,
+          25.671575
+        ],
+        [
+          -100.313657,
+          25.671583
+        ],
+        [
+          -100.313629,
+          25.671826
+        ]
+      ]
+    },
+    {
+      "id": "434577983",
+      "coords": [
+        [
+          -100.313517,
+          25.67182
+        ],
+        [
+          -100.313241,
+          25.671801
+        ],
+        [
+          -100.313274,
+          25.671569
+        ],
+        [
+          -100.313421,
+          25.671582
+        ],
+        [
+          -100.31342,
+          25.671605
+        ],
+        [
+          -100.313545,
+          25.671613
+        ],
+        [
+          -100.313517,
+          25.67182
+        ]
+      ]
+    },
+    {
+      "id": "434577984",
+      "coords": [
+        [
+          -100.314013,
+          25.670553
+        ],
+        [
+          -100.31403,
+          25.670435
+        ],
+        [
+          -100.313771,
+          25.670407
+        ],
+        [
+          -100.313716,
+          25.670402
+        ],
+        [
+          -100.313709,
+          25.670521
+        ],
+        [
+          -100.314013,
+          25.670553
+        ]
+      ]
+    },
+    {
+      "id": "434577985",
+      "coords": [
+        [
+          -100.31403,
+          25.670435
+        ],
+        [
+          -100.314039,
+          25.670376
+        ],
+        [
+          -100.313834,
+          25.670354
+        ],
+        [
+          -100.313778,
+          25.67035
+        ],
+        [
+          -100.313771,
+          25.670407
+        ],
+        [
+          -100.31403,
+          25.670435
+        ]
+      ]
+    },
+    {
+      "id": "434577986",
+      "coords": [
+        [
+          -100.314039,
+          25.670376
+        ],
+        [
+          -100.314059,
+          25.670243
+        ],
+        [
+          -100.313852,
+          25.670219
+        ],
+        [
+          -100.313834,
+          25.670354
+        ],
+        [
+          -100.314039,
+          25.670376
+        ]
+      ]
+    },
+    {
+      "id": "434578005",
+      "coords": [
+        [
+          -100.314539,
+          25.670199
+        ],
+        [
+          -100.314361,
+          25.670181
+        ],
+        [
+          -100.31438,
+          25.669989
+        ],
+        [
+          -100.314387,
+          25.669913
+        ],
+        [
+          -100.314473,
+          25.669917
+        ],
+        [
+          -100.314564,
+          25.669922
+        ],
+        [
+          -100.314539,
+          25.670199
+        ]
+      ]
+    },
+    {
+      "id": "434578006",
+      "coords": [
+        [
+          -100.314361,
+          25.670181
+        ],
+        [
+          -100.314202,
+          25.670168
+        ],
+        [
+          -100.314226,
+          25.670033
+        ],
+        [
+          -100.314172,
+          25.670023
+        ],
+        [
+          -100.314179,
+          25.669966
+        ],
+        [
+          -100.31438,
+          25.669989
+        ],
+        [
+          -100.314361,
+          25.670181
+        ]
+      ]
+    },
+    {
+      "id": "434578007",
+      "coords": [
+        [
+          -100.314179,
+          25.669966
+        ],
+        [
+          -100.314205,
+          25.669791
+        ],
+        [
+          -100.314298,
+          25.669802
+        ],
+        [
+          -100.314389,
+          25.669812
+        ],
+        [
+          -100.314387,
+          25.669913
+        ],
+        [
+          -100.31438,
+          25.669989
+        ],
+        [
+          -100.314179,
+          25.669966
+        ]
+      ]
+    },
+    {
+      "id": "434578008",
+      "coords": [
+        [
+          -100.314298,
+          25.669802
+        ],
+        [
+          -100.314324,
+          25.669611
+        ],
+        [
+          -100.314331,
+          25.669558
+        ],
+        [
+          -100.314238,
+          25.669543
+        ],
+        [
+          -100.314205,
+          25.669791
+        ],
+        [
+          -100.314298,
+          25.669802
+        ]
+      ]
+    },
+    {
+      "id": "434578009",
+      "coords": [
+        [
+          -100.314389,
+          25.669812
+        ],
+        [
+          -100.314417,
+          25.669619
+        ],
+        [
+          -100.314324,
+          25.669611
+        ],
+        [
+          -100.314298,
+          25.669802
+        ],
+        [
+          -100.314389,
+          25.669812
+        ]
+      ]
+    },
+    {
+      "id": "434578010",
+      "coords": [
+        [
+          -100.314473,
+          25.669917
+        ],
+        [
+          -100.31451,
+          25.669589
+        ],
+        [
+          -100.314511,
+          25.669579
+        ],
+        [
+          -100.314429,
+          25.669566
+        ],
+        [
+          -100.314417,
+          25.669619
+        ],
+        [
+          -100.314389,
+          25.669812
+        ],
+        [
+          -100.314387,
+          25.669913
+        ],
+        [
+          -100.314473,
+          25.669917
+        ]
+      ]
+    },
+    {
+      "id": "434578011",
+      "coords": [
+        [
+          -100.314564,
+          25.669922
+        ],
+        [
+          -100.314602,
+          25.669604
+        ],
+        [
+          -100.31451,
+          25.669589
+        ],
+        [
+          -100.314473,
+          25.669917
+        ],
+        [
+          -100.314564,
+          25.669922
+        ]
+      ]
+    },
+    {
+      "id": "439166988",
+      "coords": [
+        [
+          -100.314657,
+          25.668411
+        ],
+        [
+          -100.31422,
+          25.66835
+        ],
+        [
+          -100.314257,
+          25.668061
+        ],
+        [
+          -100.314421,
+          25.66809
+        ],
+        [
+          -100.314525,
+          25.66811
+        ],
+        [
+          -100.314711,
+          25.668147
+        ],
+        [
+          -100.314657,
+          25.668411
+        ]
+      ]
+    },
+    {
+      "id": "439166989",
+      "coords": [
+        [
+          -100.31422,
+          25.66835
+        ],
+        [
+          -100.314066,
+          25.668326
+        ],
+        [
+          -100.314114,
+          25.66804
+        ],
+        [
+          -100.314257,
+          25.668061
+        ],
+        [
+          -100.31422,
+          25.66835
+        ]
+      ]
+    },
+    {
+      "id": "439166990",
+      "coords": [
+        [
+          -100.314257,
+          25.668061
+        ],
+        [
+          -100.314285,
+          25.667828
+        ],
+        [
+          -100.314197,
+          25.667818
+        ],
+        [
+          -100.313936,
+          25.667786
+        ],
+        [
+          -100.313908,
+          25.668005
+        ],
+        [
+          -100.314257,
+          25.668061
+        ]
+      ]
+    },
+    {
+      "id": "439166991",
+      "coords": [
+        [
+          -100.314285,
+          25.667828
+        ],
+        [
+          -100.314317,
+          25.667833
+        ],
+        [
+          -100.314349,
+          25.667613
+        ],
+        [
+          -100.314229,
+          25.667597
+        ],
+        [
+          -100.314197,
+          25.667818
+        ],
+        [
+          -100.314285,
+          25.667828
+        ]
+      ]
+    },
+    {
+      "id": "439166992",
+      "coords": [
+        [
+          -100.314421,
+          25.66809
+        ],
+        [
+          -100.314439,
+          25.667964
+        ],
+        [
+          -100.314449,
+          25.667873
+        ],
+        [
+          -100.31448,
+          25.667629
+        ],
+        [
+          -100.314349,
+          25.667613
+        ],
+        [
+          -100.314317,
+          25.667833
+        ],
+        [
+          -100.314285,
+          25.667828
+        ],
+        [
+          -100.314257,
+          25.668061
+        ],
+        [
+          -100.314421,
+          25.66809
+        ]
+      ]
+    },
+    {
+      "id": "439166993",
+      "coords": [
+        [
+          -100.314616,
+          25.667894
+        ],
+        [
+          -100.314652,
+          25.667651
+        ],
+        [
+          -100.31448,
+          25.667629
+        ],
+        [
+          -100.314449,
+          25.667873
+        ],
+        [
+          -100.314616,
+          25.667894
+        ]
+      ]
+    },
+    {
+      "id": "439166995",
+      "coords": [
+        [
+          -100.314776,
+          25.667915
+        ],
+        [
+          -100.314762,
+          25.668004
+        ],
+        [
+          -100.314751,
+          25.668003
+        ],
+        [
+          -100.314539,
+          25.667976
+        ],
+        [
+          -100.314439,
+          25.667964
+        ],
+        [
+          -100.314449,
+          25.667873
+        ],
+        [
+          -100.314616,
+          25.667894
+        ],
+        [
+          -100.314776,
+          25.667915
+        ]
+      ]
+    },
+    {
+      "id": "439166997",
+      "coords": [
+        [
+          -100.312065,
+          25.667522
+        ],
+        [
+          -100.311949,
+          25.667501
+        ],
+        [
+          -100.311994,
+          25.66729
+        ],
+        [
+          -100.312103,
+          25.667307
+        ],
+        [
+          -100.312065,
+          25.667522
+        ]
+      ]
+    },
+    {
+      "id": "439166998",
+      "coords": [
+        [
+          -100.312254,
+          25.668029
+        ],
+        [
+          -100.312019,
+          25.667987
+        ],
+        [
+          -100.312066,
+          25.667719
+        ],
+        [
+          -100.312159,
+          25.667734
+        ],
+        [
+          -100.312229,
+          25.667747
+        ],
+        [
+          -100.312303,
+          25.66776
+        ],
+        [
+          -100.312254,
+          25.668029
+        ]
+      ]
+    },
+    {
+      "id": "439166999",
+      "coords": [
+        [
+          -100.311432,
+          25.667185
+        ],
+        [
+          -100.311297,
+          25.667163
+        ],
+        [
+          -100.311221,
+          25.667618
+        ],
+        [
+          -100.311354,
+          25.667639
+        ],
+        [
+          -100.311386,
+          25.667453
+        ],
+        [
+          -100.311432,
+          25.667185
+        ]
+      ]
+    },
+    {
+      "id": "439167000",
+      "coords": [
+        [
+          -100.3111,
+          25.667812
+        ],
+        [
+          -100.310823,
+          25.667763
+        ],
+        [
+          -100.310864,
+          25.667532
+        ],
+        [
+          -100.311059,
+          25.667559
+        ],
+        [
+          -100.31115,
+          25.667573
+        ],
+        [
+          -100.311144,
+          25.667603
+        ],
+        [
+          -100.3111,
+          25.667812
+        ]
+      ]
+    },
+    {
+      "id": "439167001",
+      "coords": [
+        [
+          -100.311297,
+          25.667163
+        ],
+        [
+          -100.311182,
+          25.667144
+        ],
+        [
+          -100.311131,
+          25.667453
+        ],
+        [
+          -100.311078,
+          25.667446
+        ],
+        [
+          -100.311059,
+          25.667559
+        ],
+        [
+          -100.31115,
+          25.667573
+        ],
+        [
+          -100.311144,
+          25.667603
+        ],
+        [
+          -100.311221,
+          25.667618
+        ],
+        [
+          -100.311297,
+          25.667163
+        ]
+      ]
+    },
+    {
+      "id": "450410822",
+      "coords": [
+        [
+          -100.312747,
+          25.668784
+        ],
+        [
+          -100.312684,
+          25.669132
+        ],
+        [
+          -100.312301,
+          25.669084
+        ],
+        [
+          -100.312351,
+          25.668737
+        ],
+        [
+          -100.312747,
+          25.668784
+        ]
+      ]
+    },
+    {
+      "id": "450410829",
+      "coords": [
+        [
+          -100.311305,
+          25.670837
+        ],
+        [
+          -100.311322,
+          25.670678
+        ],
+        [
+          -100.31118,
+          25.670665
+        ],
+        [
+          -100.311196,
+          25.670526
+        ],
+        [
+          -100.310854,
+          25.670494
+        ],
+        [
+          -100.310836,
+          25.670644
+        ],
+        [
+          -100.310747,
+          25.670636
+        ],
+        [
+          -100.31073,
+          25.670786
+        ],
+        [
+          -100.310841,
+          25.670795
+        ],
+        [
+          -100.311305,
+          25.670837
+        ]
+      ]
+    },
+    {
+      "id": "450410836",
+      "coords": [
+        [
+          -100.312477,
+          25.669844
+        ],
+        [
+          -100.312385,
+          25.669833
+        ],
+        [
+          -100.312461,
+          25.669344
+        ],
+        [
+          -100.312546,
+          25.669355
+        ],
+        [
+          -100.312477,
+          25.669844
+        ]
+      ]
+    },
+    {
+      "id": "450410837",
+      "coords": [
+        [
+          -100.312341,
+          25.669822
+        ],
+        [
+          -100.312255,
+          25.669809
+        ],
+        [
+          -100.312335,
+          25.669325
+        ],
+        [
+          -100.312422,
+          25.669342
+        ],
+        [
+          -100.312341,
+          25.669822
+        ]
+      ]
+    },
+    {
+      "id": "450410839",
+      "name": "LLF",
+      "coords": [
+        [
+          -100.312705,
+          25.669487
+        ],
+        [
+          -100.312826,
+          25.669505
+        ],
+        [
+          -100.312857,
+          25.669349
+        ],
+        [
+          -100.312739,
+          25.669324
+        ],
+        [
+          -100.312705,
+          25.669487
+        ]
+      ]
+    },
+    {
+      "id": "450410840",
+      "name": "El Nuevo Mundo",
+      "coords": [
+        [
+          -100.313148,
+          25.669234
+        ],
+        [
+          -100.313207,
+          25.668962
+        ],
+        [
+          -100.31281,
+          25.668904
+        ],
+        [
+          -100.312845,
+          25.668743
+        ],
+        [
+          -100.313217,
+          25.668789
+        ],
+        [
+          -100.313294,
+          25.668372
+        ],
+        [
+          -100.313723,
+          25.668432
+        ],
+        [
+          -100.313569,
+          25.669271
+        ],
+        [
+          -100.313506,
+          25.669304
+        ],
+        [
+          -100.313148,
+          25.669234
+        ]
+      ]
+    },
+    {
+      "id": "450410848",
+      "coords": [
+        [
+          -100.31216,
+          25.669961
+        ],
+        [
+          -100.311875,
+          25.66993
+        ],
+        [
+          -100.311888,
+          25.669813
+        ],
+        [
+          -100.311895,
+          25.669757
+        ],
+        [
+          -100.311924,
+          25.669498
+        ],
+        [
+          -100.311931,
+          25.669444
+        ],
+        [
+          -100.311967,
+          25.66945
+        ],
+        [
+          -100.312186,
+          25.669481
+        ],
+        [
+          -100.312219,
+          25.669487
+        ],
+        [
+          -100.31216,
+          25.669961
+        ]
+      ]
+    },
+    {
+      "id": "450410850",
+      "coords": [
+        [
+          -100.311967,
+          25.66945
+        ],
+        [
+          -100.311976,
+          25.669409
+        ],
+        [
+          -100.312024,
+          25.669124
+        ],
+        [
+          -100.312235,
+          25.669155
+        ],
+        [
+          -100.312192,
+          25.669442
+        ],
+        [
+          -100.312186,
+          25.669481
+        ],
+        [
+          -100.311967,
+          25.66945
+        ]
+      ]
+    },
+    {
+      "id": "450410855",
+      "coords": [
+        [
+          -100.311934,
+          25.669414
+        ],
+        [
+          -100.311627,
+          25.669368
+        ],
+        [
+          -100.311668,
+          25.669082
+        ],
+        [
+          -100.311977,
+          25.66912
+        ],
+        [
+          -100.311934,
+          25.669414
+        ]
+      ]
+    },
+    {
+      "id": "450410857",
+      "coords": [
+        [
+          -100.311924,
+          25.669498
+        ],
+        [
+          -100.311619,
+          25.669452
+        ],
+        [
+          -100.311627,
+          25.669368
+        ],
+        [
+          -100.311934,
+          25.669414
+        ],
+        [
+          -100.311931,
+          25.669444
+        ],
+        [
+          -100.311924,
+          25.669498
+        ]
+      ]
+    },
+    {
+      "id": "450410859",
+      "coords": [
+        [
+          -100.311888,
+          25.669813
+        ],
+        [
+          -100.311581,
+          25.669769
+        ],
+        [
+          -100.311599,
+          25.669628
+        ],
+        [
+          -100.31182,
+          25.669672
+        ],
+        [
+          -100.311818,
+          25.669749
+        ],
+        [
+          -100.311895,
+          25.669757
+        ],
+        [
+          -100.311888,
+          25.669813
+        ]
+      ]
+    },
+    {
+      "id": "450410861",
+      "coords": [
+        [
+          -100.311875,
+          25.66993
+        ],
+        [
+          -100.311554,
+          25.669895
+        ],
+        [
+          -100.311581,
+          25.669769
+        ],
+        [
+          -100.311888,
+          25.669813
+        ],
+        [
+          -100.311875,
+          25.66993
+        ]
+      ]
+    },
+    {
+      "id": "450410865",
+      "coords": [
+        [
+          -100.312777,
+          25.670017
+        ],
+        [
+          -100.312625,
+          25.67
+        ],
+        [
+          -100.312656,
+          25.669808
+        ],
+        [
+          -100.3128,
+          25.669827
+        ],
+        [
+          -100.312777,
+          25.670017
+        ]
+      ]
+    },
+    {
+      "id": "450410866",
+      "coords": [
+        [
+          -100.313276,
+          25.67082
+        ],
+        [
+          -100.312886,
+          25.670795
+        ],
+        [
+          -100.312898,
+          25.670732
+        ],
+        [
+          -100.312557,
+          25.670699
+        ],
+        [
+          -100.312569,
+          25.670597
+        ],
+        [
+          -100.312783,
+          25.67057
+        ],
+        [
+          -100.313094,
+          25.670531
+        ],
+        [
+          -100.313153,
+          25.670524
+        ],
+        [
+          -100.313329,
+          25.670501
+        ],
+        [
+          -100.313276,
+          25.67082
+        ]
+      ]
+    },
+    {
+      "id": "450410867",
+      "coords": [
+        [
+          -100.313153,
+          25.670524
+        ],
+        [
+          -100.313201,
+          25.670234
+        ],
+        [
+          -100.313145,
+          25.670224
+        ],
+        [
+          -100.313158,
+          25.670142
+        ],
+        [
+          -100.313397,
+          25.670174
+        ],
+        [
+          -100.313329,
+          25.670501
+        ],
+        [
+          -100.313153,
+          25.670524
+        ]
+      ]
+    },
+    {
+      "id": "450410871",
+      "coords": [
+        [
+          -100.312756,
+          25.671083
+        ],
+        [
+          -100.312504,
+          25.671063
+        ],
+        [
+          -100.312515,
+          25.670945
+        ],
+        [
+          -100.312751,
+          25.670959
+        ],
+        [
+          -100.312756,
+          25.671083
+        ]
+      ]
+    },
+    {
+      "id": "450410874",
+      "coords": [
+        [
+          -100.311957,
+          25.671053
+        ],
+        [
+          -100.312389,
+          25.67108
+        ],
+        [
+          -100.312397,
+          25.671017
+        ],
+        [
+          -100.311961,
+          25.670989
+        ],
+        [
+          -100.311957,
+          25.671053
+        ]
+      ]
+    },
+    {
+      "id": "450410877",
+      "coords": [
+        [
+          -100.312414,
+          25.670863
+        ],
+        [
+          -100.312454,
+          25.670468
+        ],
+        [
+          -100.312115,
+          25.670416
+        ],
+        [
+          -100.312101,
+          25.670528
+        ],
+        [
+          -100.312075,
+          25.670732
+        ],
+        [
+          -100.311981,
+          25.670785
+        ],
+        [
+          -100.311976,
+          25.670831
+        ],
+        [
+          -100.312414,
+          25.670863
+        ]
+      ]
+    },
+    {
+      "id": "450410878",
+      "coords": [
+        [
+          -100.312101,
+          25.670528
+        ],
+        [
+          -100.312004,
+          25.670513
+        ],
+        [
+          -100.311491,
+          25.670495
+        ],
+        [
+          -100.311504,
+          25.670377
+        ],
+        [
+          -100.311946,
+          25.670391
+        ],
+        [
+          -100.312115,
+          25.670416
+        ],
+        [
+          -100.312101,
+          25.670528
+        ]
+      ]
+    },
+    {
+      "id": "450410881",
+      "coords": [
+        [
+          -100.311672,
+          25.67073
+        ],
+        [
+          -100.31146,
+          25.670711
+        ],
+        [
+          -100.311463,
+          25.670673
+        ],
+        [
+          -100.311469,
+          25.670635
+        ],
+        [
+          -100.311678,
+          25.670648
+        ],
+        [
+          -100.311675,
+          25.670692
+        ],
+        [
+          -100.311672,
+          25.67073
+        ]
+      ]
+    },
+    {
+      "id": "450410882",
+      "coords": [
+        [
+          -100.311469,
+          25.670635
+        ],
+        [
+          -100.311491,
+          25.670495
+        ],
+        [
+          -100.312004,
+          25.670513
+        ],
+        [
+          -100.312101,
+          25.670528
+        ],
+        [
+          -100.312088,
+          25.670618
+        ],
+        [
+          -100.311707,
+          25.670596
+        ],
+        [
+          -100.311704,
+          25.67065
+        ],
+        [
+          -100.311469,
+          25.670635
+        ]
+      ]
+    },
+    {
+      "id": "450410884",
+      "coords": [
+        [
+          -100.311815,
+          25.670282
+        ],
+        [
+          -100.311842,
+          25.67
+        ],
+        [
+          -100.311548,
+          25.669972
+        ],
+        [
+          -100.311516,
+          25.670277
+        ],
+        [
+          -100.311815,
+          25.670282
+        ]
+      ]
+    },
+    {
+      "id": "450410885",
+      "coords": [
+        [
+          -100.312036,
+          25.6703
+        ],
+        [
+          -100.312057,
+          25.670041
+        ],
+        [
+          -100.311955,
+          25.670035
+        ],
+        [
+          -100.311933,
+          25.670295
+        ],
+        [
+          -100.312036,
+          25.6703
+        ]
+      ]
+    },
+    {
+      "id": "450410886",
+      "coords": [
+        [
+          -100.312144,
+          25.670309
+        ],
+        [
+          -100.31215,
+          25.670235
+        ],
+        [
+          -100.312172,
+          25.670042
+        ],
+        [
+          -100.312123,
+          25.670043
+        ],
+        [
+          -100.312101,
+          25.670304
+        ],
+        [
+          -100.312144,
+          25.670309
+        ]
+      ]
+    },
+    {
+      "id": "450410888",
+      "coords": [
+        [
+          -100.312312,
+          25.670255
+        ],
+        [
+          -100.312345,
+          25.670054
+        ],
+        [
+          -100.312172,
+          25.670042
+        ],
+        [
+          -100.31215,
+          25.670235
+        ],
+        [
+          -100.312312,
+          25.670255
+        ]
+      ]
+    },
+    {
+      "id": "450410889",
+      "coords": [
+        [
+          -100.312513,
+          25.670248
+        ],
+        [
+          -100.312383,
+          25.670234
+        ],
+        [
+          -100.312405,
+          25.670062
+        ],
+        [
+          -100.312534,
+          25.670075
+        ],
+        [
+          -100.312513,
+          25.670248
+        ]
+      ]
+    },
+    {
+      "id": "450410890",
+      "coords": [
+        [
+          -100.3125,
+          25.670357
+        ],
+        [
+          -100.312303,
+          25.670336
+        ],
+        [
+          -100.312312,
+          25.670255
+        ],
+        [
+          -100.31251,
+          25.670276
+        ],
+        [
+          -100.3125,
+          25.670357
+        ]
+      ]
+    },
+    {
+      "id": "450410892",
+      "name": "Centro Recreativo El Nuevo Mundo",
+      "coords": [
+        [
+          -100.313066,
+          25.670391
+        ],
+        [
+          -100.31281,
+          25.670364
+        ],
+        [
+          -100.312819,
+          25.670289
+        ],
+        [
+          -100.312833,
+          25.670166
+        ],
+        [
+          -100.312875,
+          25.670171
+        ],
+        [
+          -100.313093,
+          25.670198
+        ],
+        [
+          -100.313066,
+          25.670391
+        ]
+      ]
+    },
+    {
+      "id": "450410896",
+      "coords": [
+        [
+          -100.312819,
+          25.670289
+        ],
+        [
+          -100.312753,
+          25.67028
+        ],
+        [
+          -100.312773,
+          25.670104
+        ],
+        [
+          -100.312838,
+          25.670114
+        ],
+        [
+          -100.312819,
+          25.670289
+        ]
+      ]
+    },
+    {
+      "id": "450410897",
+      "name": "Oxxo",
+      "coords": [
+        [
+          -100.312808,
+          25.671378
+        ],
+        [
+          -100.312714,
+          25.671368
+        ],
+        [
+          -100.312659,
+          25.671402
+        ],
+        [
+          -100.312652,
+          25.671452
+        ],
+        [
+          -100.312645,
+          25.671535
+        ],
+        [
+          -100.312779,
+          25.671546
+        ],
+        [
+          -100.312808,
+          25.671378
+        ]
+      ]
+    },
+    {
+      "id": "450410900",
+      "coords": [
+        [
+          -100.312747,
+          25.671775
+        ],
+        [
+          -100.312572,
+          25.671768
+        ],
+        [
+          -100.312593,
+          25.671445
+        ],
+        [
+          -100.312652,
+          25.671452
+        ],
+        [
+          -100.312645,
+          25.671535
+        ],
+        [
+          -100.312779,
+          25.671546
+        ],
+        [
+          -100.312747,
+          25.671775
+        ]
+      ]
+    },
+    {
+      "id": "450410903",
+      "coords": [
+        [
+          -100.312308,
+          25.671634
+        ],
+        [
+          -100.312344,
+          25.671443
+        ],
+        [
+          -100.312271,
+          25.671441
+        ],
+        [
+          -100.31225,
+          25.671631
+        ],
+        [
+          -100.312308,
+          25.671634
+        ]
+      ]
+    },
+    {
+      "id": "450410920",
+      "coords": [
+        [
+          -100.31156,
+          25.672046
+        ],
+        [
+          -100.311714,
+          25.672056
+        ],
+        [
+          -100.31174,
+          25.671799
+        ],
+        [
+          -100.311588,
+          25.671797
+        ],
+        [
+          -100.31156,
+          25.672046
+        ]
+      ]
+    },
+    {
+      "id": "450410922",
+      "coords": [
+        [
+          -100.312242,
+          25.672214
+        ],
+        [
+          -100.311964,
+          25.672198
+        ],
+        [
+          -100.311987,
+          25.672037
+        ],
+        [
+          -100.312017,
+          25.671819
+        ],
+        [
+          -100.312115,
+          25.671824
+        ],
+        [
+          -100.312112,
+          25.671867
+        ],
+        [
+          -100.312286,
+          25.671884
+        ],
+        [
+          -100.312242,
+          25.672214
+        ]
+      ]
+    },
+    {
+      "id": "450410924",
+      "coords": [
+        [
+          -100.311987,
+          25.672037
+        ],
+        [
+          -100.311888,
+          25.672026
+        ],
+        [
+          -100.311915,
+          25.671808
+        ],
+        [
+          -100.312017,
+          25.671819
+        ],
+        [
+          -100.311987,
+          25.672037
+        ]
+      ]
+    },
+    {
+      "id": "450490427",
+      "coords": [
+        [
+          -100.310919,
+          25.668316
+        ],
+        [
+          -100.310986,
+          25.667988
+        ],
+        [
+          -100.31075,
+          25.667949
+        ],
+        [
+          -100.310682,
+          25.66828
+        ],
+        [
+          -100.310919,
+          25.668316
+        ]
+      ]
+    },
+    {
+      "id": "450490428",
+      "coords": [
+        [
+          -100.310986,
+          25.667988
+        ],
+        [
+          -100.311211,
+          25.668028
+        ],
+        [
+          -100.311178,
+          25.668185
+        ],
+        [
+          -100.311153,
+          25.668181
+        ],
+        [
+          -100.311118,
+          25.668347
+        ],
+        [
+          -100.310919,
+          25.668316
+        ],
+        [
+          -100.310986,
+          25.667988
+        ]
+      ]
+    },
+    {
+      "id": "450490429",
+      "coords": [
+        [
+          -100.311641,
+          25.668313
+        ],
+        [
+          -100.311665,
+          25.668102
+        ],
+        [
+          -100.311296,
+          25.668027
+        ],
+        [
+          -100.311274,
+          25.668197
+        ],
+        [
+          -100.311261,
+          25.668275
+        ],
+        [
+          -100.311641,
+          25.668313
+        ]
+      ]
+    },
+    {
+      "id": "450490430",
+      "coords": [
+        [
+          -100.311589,
+          25.668619
+        ],
+        [
+          -100.311641,
+          25.668313
+        ],
+        [
+          -100.311261,
+          25.668275
+        ],
+        [
+          -100.31121,
+          25.668572
+        ],
+        [
+          -100.311589,
+          25.668619
+        ]
+      ]
+    },
+    {
+      "id": "525053837",
+      "coords": [
+        [
+          -100.31146,
+          25.670711
+        ],
+        [
+          -100.311435,
+          25.671016
+        ],
+        [
+          -100.311624,
+          25.671034
+        ],
+        [
+          -100.311621,
+          25.670971
+        ],
+        [
+          -100.311847,
+          25.670858
+        ],
+        [
+          -100.31186,
+          25.670749
+        ],
+        [
+          -100.31146,
+          25.670711
+        ]
+      ]
+    },
+    {
+      "id": "546200344",
+      "coords": [
+        [
+          -100.313126,
+          25.668574
+        ],
+        [
+          -100.31317,
+          25.668351
+        ],
+        [
+          -100.312972,
+          25.668315
+        ],
+        [
+          -100.312895,
+          25.668624
+        ],
+        [
+          -100.313,
+          25.668643
+        ],
+        [
+          -100.313016,
+          25.668555
+        ],
+        [
+          -100.313126,
+          25.668574
+        ]
+      ]
+    },
+    {
+      "id": "591026811",
+      "coords": [
+        [
+          -100.313601,
+          25.671128
+        ],
+        [
+          -100.313655,
+          25.670666
+        ],
+        [
+          -100.31344,
+          25.670629
+        ],
+        [
+          -100.313381,
+          25.671115
+        ],
+        [
+          -100.313601,
+          25.671128
+        ]
+      ]
+    },
+    {
+      "id": "591026812",
+      "coords": [
+        [
+          -100.313834,
+          25.670354
+        ],
+        [
+          -100.313639,
+          25.670334
+        ],
+        [
+          -100.313653,
+          25.670196
+        ],
+        [
+          -100.313852,
+          25.670219
+        ],
+        [
+          -100.313834,
+          25.670354
+        ]
+      ]
+    },
+    {
+      "id": "688463602",
+      "name": "gepp (pepsico)",
+      "coords": [
+        [
+          -100.308596,
+          25.668465
+        ],
+        [
+          -100.308551,
+          25.668492
+        ],
+        [
+          -100.308351,
+          25.66845
+        ],
+        [
+          -100.308419,
+          25.668181
+        ],
+        [
+          -100.308645,
+          25.668232
+        ],
+        [
+          -100.308615,
+          25.66835
+        ],
+        [
+          -100.308631,
+          25.66839
+        ],
+        [
+          -100.308568,
+          25.66843
+        ],
+        [
+          -100.308596,
+          25.668465
+        ]
+      ]
+    },
+    {
+      "id": "688463605",
+      "name": "Baroma",
+      "coords": [
+        [
+          -100.30876,
+          25.667918
+        ],
+        [
+          -100.308347,
+          25.667841
+        ],
+        [
+          -100.308372,
+          25.667708
+        ],
+        [
+          -100.308727,
+          25.667773
+        ],
+        [
+          -100.308711,
+          25.667842
+        ],
+        [
+          -100.308771,
+          25.667855
+        ],
+        [
+          -100.30876,
+          25.667918
+        ]
+      ]
+    },
+    {
+      "id": "688463606",
+      "coords": [
+        [
+          -100.308727,
+          25.667773
+        ],
+        [
+          -100.308372,
+          25.667708
+        ],
+        [
+          -100.308393,
+          25.667594
+        ],
+        [
+          -100.30875,
+          25.667661
+        ],
+        [
+          -100.308727,
+          25.667773
+        ]
+      ]
+    },
+    {
+      "id": "688463611",
+      "name": "Escuela de Notarios",
+      "coords": [
+        [
+          -100.308384,
+          25.66883
+        ],
+        [
+          -100.308181,
+          25.668789
+        ],
+        [
+          -100.308302,
+          25.668531
+        ],
+        [
+          -100.30844,
+          25.668556
+        ],
+        [
+          -100.308384,
+          25.66883
+        ]
+      ]
+    },
+    {
+      "id": "779425728",
+      "name": "Biblioteca Central del Estado Fray Servando Teresa de Mier",
+      "coords": [
+        [
+          -100.309052,
+          25.670157
+        ],
+        [
+          -100.308672,
+          25.670104
+        ],
+        [
+          -100.308724,
+          25.669801
+        ],
+        [
+          -100.309105,
+          25.669854
+        ],
+        [
+          -100.309052,
+          25.670157
+        ]
+      ]
+    },
+    {
+      "id": "1262675366",
+      "coords": [
+        [
+          -100.310646,
+          25.670775
+        ],
+        [
+          -100.310601,
+          25.670697
+        ],
+        [
+          -100.310213,
+          25.670865
+        ],
+        [
+          -100.310592,
+          25.670955
+        ],
+        [
+          -100.310628,
+          25.670835
+        ],
+        [
+          -100.310646,
+          25.670775
+        ]
+      ]
+    },
+    {
+      "id": "1262675391",
+      "coords": [
+        [
+          -100.311107,
+          25.669466
+        ],
+        [
+          -100.310969,
+          25.669284
+        ],
+        [
+          -100.310945,
+          25.669252
+        ],
+        [
+          -100.311175,
+          25.669111
+        ],
+        [
+          -100.311107,
+          25.669466
+        ]
+      ]
+    },
+    {
+      "id": "1262675402",
+      "coords": [
+        [
+          -100.31111,
+          25.669584
+        ],
+        [
+          -100.310893,
+          25.669295
+        ],
+        [
+          -100.310566,
+          25.669501
+        ],
+        [
+          -100.311101,
+          25.669582
+        ],
+        [
+          -100.31111,
+          25.669584
+        ]
+      ]
+    },
+    {
+      "id": "1263084517",
+      "coords": [
+        [
+          -100.309338,
+          25.669165
+        ],
+        [
+          -100.30903,
+          25.669112
+        ],
+        [
+          -100.308982,
+          25.669339
+        ],
+        [
+          -100.309293,
+          25.66939
+        ],
+        [
+          -100.309338,
+          25.669165
+        ]
+      ]
+    },
+    {
+      "id": "1263084524",
+      "coords": [
+        [
+          -100.310019,
+          25.669593
+        ],
+        [
+          -100.309773,
+          25.669552
+        ],
+        [
+          -100.309767,
+          25.669584
+        ],
+        [
+          -100.310013,
+          25.669625
+        ],
+        [
+          -100.310016,
+          25.669611
+        ],
+        [
+          -100.310019,
+          25.669593
+        ]
+      ]
+    },
+    {
+      "id": "1263084525",
+      "coords": [
+        [
+          -100.310034,
+          25.669644
+        ],
+        [
+          -100.310004,
+          25.669639
+        ],
+        [
+          -100.309941,
+          25.669629
+        ],
+        [
+          -100.309877,
+          25.669665
+        ],
+        [
+          -100.309818,
+          25.669656
+        ],
+        [
+          -100.309805,
+          25.669632
+        ],
+        [
+          -100.309766,
+          25.669625
+        ],
+        [
+          -100.30972,
+          25.669617
+        ],
+        [
+          -100.309784,
+          25.669705
+        ],
+        [
+          -100.309897,
+          25.669722
+        ],
+        [
+          -100.310034,
+          25.669644
+        ]
+      ]
+    },
+    {
+      "id": "1268455773",
+      "coords": [
+        [
+          -100.314525,
+          25.66811
+        ],
+        [
+          -100.314532,
+          25.668042
+        ],
+        [
+          -100.314539,
+          25.667976
+        ],
+        [
+          -100.314439,
+          25.667964
+        ],
+        [
+          -100.314421,
+          25.66809
+        ],
+        [
+          -100.314525,
+          25.66811
+        ]
+      ]
+    }
+  ],
+  "parks": [
+    {
+      "id": "379465558",
+      "name": "Parque Ciudadano",
+      "coords": [
+        [
+          -100.311457,
+          25.669533
+        ],
+        [
+          -100.311528,
+          25.669113
+        ],
+        [
+          -100.311211,
+          25.66907
+        ],
+        [
+          -100.31114,
+          25.66949
+        ],
+        [
+          -100.311457,
+          25.669533
+        ]
+      ]
+    },
+    {
+      "id": "406670435",
+      "coords": [
+        [
+          -100.310075,
+          25.671187
+        ],
+        [
+          -100.310092,
+          25.67109
+        ],
+        [
+          -100.309989,
+          25.671076
+        ],
+        [
+          -100.309972,
+          25.671172
+        ],
+        [
+          -100.310075,
+          25.671187
+        ]
+      ]
+    },
+    {
+      "id": "406670436",
+      "coords": [
+        [
+          -100.310097,
+          25.671006
+        ],
+        [
+          -100.310144,
+          25.670772
+        ],
+        [
+          -100.310108,
+          25.670766
+        ],
+        [
+          -100.31006,
+          25.670782
+        ],
+        [
+          -100.310057,
+          25.6708
+        ],
+        [
+          -100.310001,
+          25.67084
+        ],
+        [
+          -100.310035,
+          25.670918
+        ],
+        [
+          -100.310058,
+          25.670921
+        ],
+        [
+          -100.310097,
+          25.671006
+        ]
+      ]
+    },
+    {
+      "id": "406670444",
+      "coords": [
+        [
+          -100.310141,
+          25.670726
+        ],
+        [
+          -100.310151,
+          25.670679
+        ],
+        [
+          -100.310129,
+          25.670665
+        ],
+        [
+          -100.310079,
+          25.67068
+        ],
+        [
+          -100.310066,
+          25.670746
+        ],
+        [
+          -100.310141,
+          25.670726
+        ]
+      ]
+    },
+    {
+      "id": "406670445",
+      "coords": [
+        [
+          -100.310175,
+          25.670619
+        ],
+        [
+          -100.310228,
+          25.670372
+        ],
+        [
+          -100.310151,
+          25.670295
+        ],
+        [
+          -100.310101,
+          25.670552
+        ],
+        [
+          -100.310175,
+          25.670619
+        ]
+      ]
+    },
+    {
+      "id": "406670446",
+      "coords": [
+        [
+          -100.310279,
+          25.670157
+        ],
+        [
+          -100.310329,
+          25.66993
+        ],
+        [
+          -100.310306,
+          25.669891
+        ],
+        [
+          -100.31022,
+          25.669925
+        ],
+        [
+          -100.310172,
+          25.670152
+        ],
+        [
+          -100.310203,
+          25.670182
+        ],
+        [
+          -100.310279,
+          25.670157
+        ]
+      ]
+    },
+    {
+      "id": "434481409",
+      "coords": [
+        [
+          -100.314411,
+          25.672352
+        ],
+        [
+          -100.314366,
+          25.672346
+        ],
+        [
+          -100.313953,
+          25.67229
+        ],
+        [
+          -100.31392,
+          25.672286
+        ],
+        [
+          -100.313941,
+          25.672114
+        ],
+        [
+          -100.3139,
+          25.672056
+        ],
+        [
+          -100.313906,
+          25.672006
+        ],
+        [
+          -100.313946,
+          25.671951
+        ],
+        [
+          -100.314011,
+          25.671937
+        ],
+        [
+          -100.314468,
+          25.67197
+        ],
+        [
+          -100.314411,
+          25.672352
+        ]
+      ]
+    },
+    {
+      "id": "779413285",
+      "name": "Paseo Santa Lucía",
+      "coords": [
+        [
+          -100.298281,
+          25.672733
+        ],
+        [
+          -100.298567,
+          25.672553
+        ],
+        [
+          -100.298678,
+          25.672508
+        ],
+        [
+          -100.299305,
+          25.672514
+        ],
+        [
+          -100.299453,
+          25.672516
+        ],
+        [
+          -100.299946,
+          25.672521
+        ],
+        [
+          -100.300012,
+          25.67252
+        ],
+        [
+          -100.300268,
+          25.672589
+        ],
+        [
+          -100.30042,
+          25.672644
+        ],
+        [
+          -100.300412,
+          25.672714
+        ],
+        [
+          -100.300676,
+          25.672709
+        ],
+        [
+          -100.301052,
+          25.672673
+        ],
+        [
+          -100.301322,
+          25.672602
+        ],
+        [
+          -100.301597,
+          25.672526
+        ],
+        [
+          -100.301871,
+          25.672411
+        ],
+        [
+          -100.302129,
+          25.67231
+        ],
+        [
+          -100.302078,
+          25.67222
+        ],
+        [
+          -100.302389,
+          25.672054
+        ],
+        [
+          -100.30264,
+          25.671866
+        ],
+        [
+          -100.302642,
+          25.671708
+        ],
+        [
+          -100.302689,
+          25.671616
+        ],
+        [
+          -100.302683,
+          25.671492
+        ],
+        [
+          -100.302876,
+          25.67143
+        ],
+        [
+          -100.303049,
+          25.671372
+        ],
+        [
+          -100.303114,
+          25.671356
+        ],
+        [
+          -100.303463,
+          25.671298
+        ],
+        [
+          -100.303462,
+          25.67127
+        ],
+        [
+          -100.303565,
+          25.671256
+        ],
+        [
+          -100.303584,
+          25.671274
+        ],
+        [
+          -100.304081,
+          25.67115
+        ],
+        [
+          -100.304175,
+          25.671131
+        ],
+        [
+          -100.30426,
+          25.671127
+        ],
+        [
+          -100.30457,
+          25.671011
+        ],
+        [
+          -100.304564,
+          25.670972
+        ],
+        [
+          -100.304629,
+          25.670935
+        ],
+        [
+          -100.305044,
+          25.670736
+        ],
+        [
+          -100.305074,
+          25.67078
+        ],
+        [
+          -100.305098,
+          25.670811
+        ],
+        [
+          -100.305125,
+          25.670834
+        ],
+        [
+          -100.305155,
+          25.670852
+        ],
+        [
+          -100.305193,
+          25.670867
+        ],
+        [
+          -100.305233,
+          25.670875
+        ],
+        [
+          -100.305301,
+          25.670871
+        ],
+        [
+          -100.305339,
+          25.67086
+        ],
+        [
+          -100.305373,
+          25.670843
+        ],
+        [
+          -100.305424,
+          25.670799
+        ],
+        [
+          -100.305454,
+          25.670746
+        ],
+        [
+          -100.305464,
+          25.670693
+        ],
+        [
+          -100.305459,
+          25.670647
+        ],
+        [
+          -100.305648,
+          25.670651
+        ],
+        [
+          -100.305767,
+          25.67097
+        ],
+        [
+          -100.305828,
+          25.67104
+        ],
+        [
+          -100.305945,
+          25.6711
+        ],
+        [
+          -100.306089,
+          25.671203
+        ],
+        [
+          -100.306061,
+          25.671237
+        ],
+        [
+          -100.305869,
+          25.671993
+        ],
+        [
+          -100.306939,
+          25.672064
+        ],
+        [
+          -100.307944,
+          25.672142
+        ],
+        [
+          -100.307969,
+          25.672079
+        ],
+        [
+          -100.308072,
+          25.671957
+        ],
+        [
+          -100.308138,
+          25.671869
+        ],
+        [
+          -100.308181,
+          25.671763
+        ],
+        [
+          -100.308242,
+          25.671416
+        ],
+        [
+          -100.30822,
+          25.671123
+        ],
+        [
+          -100.308092,
+          25.671116
+        ],
+        [
+          -100.307644,
+          25.671086
+        ],
+        [
+          -100.306924,
+          25.671036
+        ],
+        [
+          -100.306905,
+          25.671034
+        ],
+        [
+          -100.30696,
+          25.670553
+        ],
+        [
+          -100.306597,
+          25.670503
+        ],
+        [
+          -100.306248,
+          25.670961
+        ],
+        [
+          -100.306086,
+          25.670874
+        ],
+        [
+          -100.306086,
+          25.670768
+        ],
+        [
+          -100.306058,
+          25.670609
+        ],
+        [
+          -100.305988,
+          25.670536
+        ],
+        [
+          -100.306014,
+          25.670427
+        ],
+        [
+          -100.305745,
+          25.670383
+        ],
+        [
+          -100.305687,
+          25.670389
+        ],
+        [
+          -100.305587,
+          25.67043
+        ],
+        [
+          -100.305139,
+          25.670366
+        ],
+        [
+          -100.304974,
+          25.670344
+        ],
+        [
+          -100.304917,
+          25.670598
+        ],
+        [
+          -100.304719,
+          25.670662
+        ],
+        [
+          -100.304441,
+          25.670803
+        ],
+        [
+          -100.304208,
+          25.670907
+        ],
+        [
+          -100.303461,
+          25.671059
+        ],
+        [
+          -100.303262,
+          25.671046
+        ],
+        [
+          -100.303053,
+          25.671077
+        ],
+        [
+          -100.30297,
+          25.671082
+        ],
+        [
+          -100.302935,
+          25.670987
+        ],
+        [
+          -100.302927,
+          25.670962
+        ],
+        [
+          -100.302739,
+          25.671005
+        ],
+        [
+          -100.302724,
+          25.671037
+        ],
+        [
+          -100.302758,
+          25.67114
+        ],
+        [
+          -100.302655,
+          25.67118
+        ],
+        [
+          -100.302569,
+          25.671234
+        ],
+        [
+          -100.302282,
+          25.67156
+        ],
+        [
+          -100.302064,
+          25.671781
+        ],
+        [
+          -100.301755,
+          25.671989
+        ],
+        [
+          -100.301196,
+          25.672194
+        ],
+        [
+          -100.30089,
+          25.672313
+        ],
+        [
+          -100.300477,
+          25.672341
+        ],
+        [
+          -100.300337,
+          25.672305
+        ],
+        [
+          -100.300107,
+          25.672224
+        ],
+        [
+          -100.299685,
+          25.672208
+        ],
+        [
+          -100.299329,
+          25.672197
+        ],
+        [
+          -100.298684,
+          25.672185
+        ],
+        [
+          -100.298614,
+          25.672182
+        ],
+        [
+          -100.298342,
+          25.672225
+        ],
+        [
+          -100.298281,
+          25.672733
+        ]
+      ]
+    },
+    {
+      "id": "930746768",
+      "coords": [
+        [
+          -100.30916,
+          25.671764
+        ],
+        [
+          -100.309187,
+          25.67163
+        ],
+        [
+          -100.309163,
+          25.671602
+        ],
+        [
+          -100.309108,
+          25.671594
+        ],
+        [
+          -100.309079,
+          25.671612
+        ],
+        [
+          -100.309052,
+          25.671746
+        ],
+        [
+          -100.309075,
+          25.671775
+        ],
+        [
+          -100.309129,
+          25.671783
+        ],
+        [
+          -100.30916,
+          25.671764
+        ]
+      ]
+    },
+    {
+      "id": "1208611018",
+      "coords": [
+        [
+          -100.307778,
+          25.67135
+        ],
+        [
+          -100.307795,
+          25.671136
+        ],
+        [
+          -100.30807,
+          25.671153
+        ],
+        [
+          -100.308033,
+          25.671206
+        ],
+        [
+          -100.307976,
+          25.671268
+        ],
+        [
+          -100.307911,
+          25.671319
+        ],
+        [
+          -100.307843,
+          25.671352
+        ],
+        [
+          -100.307778,
+          25.67135
+        ]
+      ]
+    },
+    {
+      "id": "1262593704",
+      "coords": [
+        [
+          -100.307996,
+          25.672026
+        ],
+        [
+          -100.307975,
+          25.671945
+        ],
+        [
+          -100.307944,
+          25.671876
+        ],
+        [
+          -100.307993,
+          25.671829
+        ],
+        [
+          -100.308024,
+          25.671758
+        ],
+        [
+          -100.308165,
+          25.671779
+        ],
+        [
+          -100.308132,
+          25.671861
+        ],
+        [
+          -100.308069,
+          25.671951
+        ],
+        [
+          -100.307996,
+          25.672026
+        ]
+      ]
+    },
+    {
+      "id": "1262593705",
+      "coords": [
+        [
+          -100.308221,
+          25.671406
+        ],
+        [
+          -100.308123,
+          25.671395
+        ],
+        [
+          -100.308122,
+          25.671301
+        ],
+        [
+          -100.308193,
+          25.671109
+        ],
+        [
+          -100.308206,
+          25.671109
+        ],
+        [
+          -100.308208,
+          25.671156
+        ],
+        [
+          -100.308221,
+          25.671406
+        ]
+      ]
+    },
+    {
+      "id": "1262626324",
+      "coords": [
+        [
+          -100.309738,
+          25.671855
+        ],
+        [
+          -100.309765,
+          25.671721
+        ],
+        [
+          -100.309741,
+          25.671693
+        ],
+        [
+          -100.309686,
+          25.671685
+        ],
+        [
+          -100.309657,
+          25.671703
+        ],
+        [
+          -100.30963,
+          25.671837
+        ],
+        [
+          -100.309652,
+          25.671866
+        ],
+        [
+          -100.309707,
+          25.671874
+        ],
+        [
+          -100.309738,
+          25.671855
+        ]
+      ]
+    },
+    {
+      "id": "1262626325",
+      "coords": [
+        [
+          -100.309545,
+          25.671404
+        ],
+        [
+          -100.309395,
+          25.671382
+        ],
+        [
+          -100.309365,
+          25.671404
+        ],
+        [
+          -100.309357,
+          25.671453
+        ],
+        [
+          -100.309377,
+          25.671479
+        ],
+        [
+          -100.309527,
+          25.671501
+        ],
+        [
+          -100.309558,
+          25.67148
+        ],
+        [
+          -100.309566,
+          25.671431
+        ],
+        [
+          -100.309545,
+          25.671404
+        ]
+      ]
+    },
+    {
+      "id": "1262626339",
+      "coords": [
+        [
+          -100.309091,
+          25.671041
+        ],
+        [
+          -100.309108,
+          25.670944
+        ],
+        [
+          -100.309004,
+          25.670929
+        ],
+        [
+          -100.308987,
+          25.671026
+        ],
+        [
+          -100.309091,
+          25.671041
+        ]
+      ]
+    },
+    {
+      "id": "1262675369",
+      "coords": [
+        [
+          -100.310728,
+          25.670324
+        ],
+        [
+          -100.31076,
+          25.67031
+        ],
+        [
+          -100.3108,
+          25.670045
+        ],
+        [
+          -100.310562,
+          25.67016
+        ],
+        [
+          -100.310677,
+          25.670175
+        ],
+        [
+          -100.310709,
+          25.670239
+        ],
+        [
+          -100.31068,
+          25.670252
+        ],
+        [
+          -100.310728,
+          25.670324
+        ]
+      ]
+    },
+    {
+      "id": "1262675371",
+      "coords": [
+        [
+          -100.310413,
+          25.670189
+        ],
+        [
+          -100.310343,
+          25.670077
+        ],
+        [
+          -100.310318,
+          25.670202
+        ],
+        [
+          -100.310366,
+          25.670208
+        ],
+        [
+          -100.310413,
+          25.670189
+        ]
+      ]
+    },
+    {
+      "id": "1262675372",
+      "coords": [
+        [
+          -100.310372,
+          25.669907
+        ],
+        [
+          -100.310435,
+          25.669918
+        ],
+        [
+          -100.310819,
+          25.669948
+        ],
+        [
+          -100.31081,
+          25.670002
+        ],
+        [
+          -100.310644,
+          25.670076
+        ],
+        [
+          -100.310347,
+          25.670034
+        ],
+        [
+          -100.310372,
+          25.669907
+        ]
+      ]
+    },
+    {
+      "id": "1263084522",
+      "coords": [
+        [
+          -100.310486,
+          25.669481
+        ],
+        [
+          -100.310449,
+          25.669503
+        ],
+        [
+          -100.310395,
+          25.66979
+        ],
+        [
+          -100.311005,
+          25.669834
+        ],
+        [
+          -100.310435,
+          25.669745
+        ],
+        [
+          -100.310486,
+          25.669481
+        ]
+      ]
+    },
+    {
+      "id": "1263084526",
+      "coords": [
+        [
+          -100.310364,
+          25.669718
+        ],
+        [
+          -100.310398,
+          25.669553
+        ],
+        [
+          -100.310384,
+          25.669537
+        ],
+        [
+          -100.310295,
+          25.669592
+        ],
+        [
+          -100.310282,
+          25.669652
+        ],
+        [
+          -100.310341,
+          25.669728
+        ],
+        [
+          -100.310364,
+          25.669718
+        ]
+      ]
+    },
+    {
+      "id": "1263084527",
+      "coords": [
+        [
+          -100.310319,
+          25.669785
+        ],
+        [
+          -100.310311,
+          25.669826
+        ],
+        [
+          -100.31029,
+          25.669838
+        ],
+        [
+          -100.310264,
+          25.66981
+        ],
+        [
+          -100.310267,
+          25.669789
+        ],
+        [
+          -100.310299,
+          25.66977
+        ],
+        [
+          -100.310319,
+          25.669785
+        ]
+      ]
+    },
+    {
+      "id": "1263084528",
+      "coords": [
+        [
+          -100.310211,
+          25.670266
+        ],
+        [
+          -100.310219,
+          25.670232
+        ],
+        [
+          -100.310201,
+          25.670211
+        ],
+        [
+          -100.310175,
+          25.670224
+        ],
+        [
+          -100.310167,
+          25.670258
+        ],
+        [
+          -100.310186,
+          25.670278
+        ],
+        [
+          -100.310211,
+          25.670266
+        ]
+      ]
+    },
+    {
+      "id": "1263084529",
+      "coords": [
+        [
+          -100.310141,
+          25.670632
+        ],
+        [
+          -100.310101,
+          25.670596
+        ],
+        [
+          -100.310095,
+          25.670627
+        ],
+        [
+          -100.31011,
+          25.670639
+        ],
+        [
+          -100.310141,
+          25.670632
+        ]
+      ]
+    },
+    {
+      "id": "1263084530",
+      "coords": [
+        [
+          -100.309274,
+          25.669632
+        ],
+        [
+          -100.309302,
+          25.669486
+        ],
+        [
+          -100.309337,
+          25.669468
+        ],
+        [
+          -100.309379,
+          25.669494
+        ],
+        [
+          -100.309352,
+          25.669623
+        ],
+        [
+          -100.309286,
+          25.669653
+        ],
+        [
+          -100.309274,
+          25.669632
+        ]
+      ]
+    },
+    {
+      "id": "1263084531",
+      "coords": [
+        [
+          -100.309281,
+          25.669705
+        ],
+        [
+          -100.309271,
+          25.669746
+        ],
+        [
+          -100.309286,
+          25.669764
+        ],
+        [
+          -100.309322,
+          25.669747
+        ],
+        [
+          -100.309327,
+          25.669727
+        ],
+        [
+          -100.309305,
+          25.669698
+        ],
+        [
+          -100.309281,
+          25.669705
+        ]
+      ]
+    },
+    {
+      "id": "1263084532",
+      "coords": [
+        [
+          -100.309187,
+          25.670021
+        ],
+        [
+          -100.309227,
+          25.669822
+        ],
+        [
+          -100.309252,
+          25.669798
+        ],
+        [
+          -100.309309,
+          25.669857
+        ],
+        [
+          -100.309269,
+          25.670047
+        ],
+        [
+          -100.309229,
+          25.670064
+        ],
+        [
+          -100.309187,
+          25.670021
+        ]
+      ]
+    },
+    {
+      "id": "1263084533",
+      "coords": [
+        [
+          -100.309208,
+          25.670141
+        ],
+        [
+          -100.309215,
+          25.670107
+        ],
+        [
+          -100.309241,
+          25.670093
+        ],
+        [
+          -100.309259,
+          25.670114
+        ],
+        [
+          -100.309252,
+          25.670148
+        ],
+        [
+          -100.309227,
+          25.67016
+        ],
+        [
+          -100.309208,
+          25.670141
+        ]
+      ]
+    },
+    {
+      "id": "1263084534",
+      "coords": [
+        [
+          -100.309096,
+          25.670473
+        ],
+        [
+          -100.309141,
+          25.670225
+        ],
+        [
+          -100.309244,
+          25.670177
+        ],
+        [
+          -100.309191,
+          25.670434
+        ],
+        [
+          -100.309096,
+          25.670473
+        ]
+      ]
+    },
+    {
+      "id": "1263084535",
+      "coords": [
+        [
+          -100.309094,
+          25.670548
+        ],
+        [
+          -100.309104,
+          25.670502
+        ],
+        [
+          -100.30913,
+          25.670496
+        ],
+        [
+          -100.30917,
+          25.670527
+        ],
+        [
+          -100.309154,
+          25.670592
+        ],
+        [
+          -100.309094,
+          25.670548
+        ]
+      ]
+    },
+    {
+      "id": "1263084536",
+      "coords": [
+        [
+          -100.309018,
+          25.67085
+        ],
+        [
+          -100.309071,
+          25.670618
+        ],
+        [
+          -100.309107,
+          25.670625
+        ],
+        [
+          -100.309145,
+          25.670655
+        ],
+        [
+          -100.30914,
+          25.670673
+        ],
+        [
+          -100.309176,
+          25.670729
+        ],
+        [
+          -100.309112,
+          25.67079
+        ],
+        [
+          -100.309089,
+          25.670785
+        ],
+        [
+          -100.309018,
+          25.67085
+        ]
+      ]
+    },
+    {
+      "id": "1263303480",
+      "name": "Parque Hundido",
+      "coords": [
+        [
+          -100.309588,
+          25.669667
+        ],
+        [
+          -100.309625,
+          25.669644
+        ],
+        [
+          -100.3095,
+          25.669484
+        ],
+        [
+          -100.309438,
+          25.669474
+        ],
+        [
+          -100.309214,
+          25.670617
+        ],
+        [
+          -100.309298,
+          25.67063
+        ],
+        [
+          -100.309381,
+          25.670644
+        ],
+        [
+          -100.30984,
+          25.670717
+        ],
+        [
+          -100.309925,
+          25.67073
+        ],
+        [
+          -100.310016,
+          25.670745
+        ],
+        [
+          -100.31024,
+          25.669603
+        ],
+        [
+          -100.310132,
+          25.669586
+        ],
+        [
+          -100.310034,
+          25.669644
+        ],
+        [
+          -100.310078,
+          25.669706
+        ],
+        [
+          -100.309919,
+          25.6698
+        ],
+        [
+          -100.309657,
+          25.669755
+        ],
+        [
+          -100.309588,
+          25.669667
+        ]
+      ]
+    },
+    {
+      "id": "1263303481",
+      "coords": [
+        [
+          -100.30972,
+          25.669617
+        ],
+        [
+          -100.309738,
+          25.669521
+        ],
+        [
+          -100.309596,
+          25.669497
+        ],
+        [
+          -100.309677,
+          25.669609
+        ],
+        [
+          -100.30972,
+          25.669617
+        ]
+      ]
+    },
+    {
+      "id": "1263303482",
+      "coords": [
+        [
+          -100.309614,
+          25.67093
+        ],
+        [
+          -100.309505,
+          25.670913
+        ],
+        [
+          -100.309489,
+          25.670886
+        ],
+        [
+          -100.309569,
+          25.670788
+        ],
+        [
+          -100.309601,
+          25.670792
+        ],
+        [
+          -100.309641,
+          25.670909
+        ],
+        [
+          -100.309614,
+          25.67093
+        ]
+      ]
+    },
+    {
+      "id": "1263303483",
+      "coords": [
+        [
+          -100.309695,
+          25.670915
+        ],
+        [
+          -100.309663,
+          25.670829
+        ],
+        [
+          -100.309729,
+          25.670764
+        ],
+        [
+          -100.309781,
+          25.670772
+        ],
+        [
+          -100.309813,
+          25.670821
+        ],
+        [
+          -100.309765,
+          25.670862
+        ],
+        [
+          -100.309749,
+          25.67086
+        ],
+        [
+          -100.309695,
+          25.670915
+        ]
+      ]
+    },
+    {
+      "id": "1263303484",
+      "coords": [
+        [
+          -100.309941,
+          25.670859
+        ],
+        [
+          -100.309888,
+          25.67085
+        ],
+        [
+          -100.309872,
+          25.670819
+        ],
+        [
+          -100.309899,
+          25.670794
+        ],
+        [
+          -100.309951,
+          25.670802
+        ],
+        [
+          -100.309967,
+          25.670833
+        ],
+        [
+          -100.309941,
+          25.670859
+        ]
+      ]
+    },
+    {
+      "id": "1263303485",
+      "coords": [
+        [
+          -100.309448,
+          25.670879
+        ],
+        [
+          -100.309509,
+          25.670806
+        ],
+        [
+          -100.30947,
+          25.670726
+        ],
+        [
+          -100.309419,
+          25.670718
+        ],
+        [
+          -100.30937,
+          25.670755
+        ],
+        [
+          -100.3094,
+          25.670808
+        ],
+        [
+          -100.309416,
+          25.67081
+        ],
+        [
+          -100.309448,
+          25.670879
+        ]
+      ]
+    },
+    {
+      "id": "1263303486",
+      "coords": [
+        [
+          -100.309288,
+          25.670766
+        ],
+        [
+          -100.309236,
+          25.670758
+        ],
+        [
+          -100.30922,
+          25.670726
+        ],
+        [
+          -100.309247,
+          25.670701
+        ],
+        [
+          -100.309299,
+          25.670709
+        ],
+        [
+          -100.309315,
+          25.670741
+        ],
+        [
+          -100.309288,
+          25.670766
+        ]
+      ]
+    },
+    {
+      "id": "1264931005",
+      "coords": [
+        [
+          -100.308313,
+          25.670762
+        ],
+        [
+          -100.308351,
+          25.670965
+        ],
+        [
+          -100.308415,
+          25.671222
+        ],
+        [
+          -100.308442,
+          25.67144
+        ],
+        [
+          -100.308308,
+          25.671419
+        ],
+        [
+          -100.308305,
+          25.671282
+        ],
+        [
+          -100.308281,
+          25.671077
+        ],
+        [
+          -100.308265,
+          25.670998
+        ],
+        [
+          -100.30829,
+          25.670891
+        ],
+        [
+          -100.308313,
+          25.670762
+        ]
+      ]
+    },
+    {
+      "id": "1264931006",
+      "coords": [
+        [
+          -100.308707,
+          25.671486
+        ],
+        [
+          -100.308762,
+          25.671365
+        ],
+        [
+          -100.308837,
+          25.671259
+        ],
+        [
+          -100.308928,
+          25.671167
+        ],
+        [
+          -100.308992,
+          25.67108
+        ],
+        [
+          -100.309044,
+          25.671087
+        ],
+        [
+          -100.309015,
+          25.671179
+        ],
+        [
+          -100.308905,
+          25.67152
+        ],
+        [
+          -100.308707,
+          25.671486
+        ]
+      ]
+    },
+    {
+      "id": "1264931007",
+      "coords": [
+        [
+          -100.308757,
+          25.672426
+        ],
+        [
+          -100.308746,
+          25.672285
+        ],
+        [
+          -100.308724,
+          25.672165
+        ],
+        [
+          -100.30869,
+          25.672059
+        ],
+        [
+          -100.30866,
+          25.671968
+        ],
+        [
+          -100.30864,
+          25.671866
+        ],
+        [
+          -100.308822,
+          25.671895
+        ],
+        [
+          -100.308757,
+          25.672426
+        ]
+      ]
+    }
+  ]
+}

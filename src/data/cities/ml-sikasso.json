@@ -1,0 +1,9055 @@
+{
+  "id": "ml-sikasso",
+  "name": "Sikasso Centre",
+  "city": "Sikasso",
+  "country": "Mali",
+  "countryCode": "ML",
+  "drivingSide": "right",
+  "bbox": [
+    -5.6715,
+    11.3145,
+    -5.6635,
+    11.3205
+  ],
+  "description": "Southern Mali crossroads grid with lively two-wheelers and trade trucks.",
+  "trafficProfile": {
+    "spawnRatePerMin": 30,
+    "mix": {
+      "car": 0.32,
+      "motorcycle": 0.46,
+      "van": 0.14,
+      "truck": 0.08
+    },
+    "aggressiveness": 0.56,
+    "baseSpeedKmh": 36
+  },
+  "center": [
+    -5.6675,
+    11.3175
+  ],
+  "nodes": [
+    {
+      "id": "2117186676",
+      "lon": -5.667374,
+      "lat": 11.315714,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "3163534828",
+      "lon": -5.667666,
+      "lat": 11.316074,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2117186678",
+      "lon": -5.668253,
+      "lat": 11.31677,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "3163544155",
+      "lon": -5.669914,
+      "lat": 11.320907,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2224292948",
+      "lon": -5.67099,
+      "lat": 11.320051,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "2224292196",
+      "lon": -5.67176,
+      "lat": 11.319422,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "10857498053",
+      "lon": -5.663392,
+      "lat": 11.317433,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "10067015843",
+      "lon": -5.664378,
+      "lat": 11.316937,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2223813133",
+      "lon": -5.665955,
+      "lat": 11.316135,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "2224292727",
+      "lon": -5.66647,
+      "lat": 11.315878,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292839",
+      "lon": -5.666597,
+      "lat": 11.31581,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292443",
+      "lon": -5.666855,
+      "lat": 11.31566,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6080233820",
+      "lon": -5.667112,
+      "lat": 11.31554,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224233124",
+      "lon": -5.67186,
+      "lat": 11.316371,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2224232748",
+      "lon": -5.671414,
+      "lat": 11.316429,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "4429331123",
+      "lon": -5.670809,
+      "lat": 11.316519,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224291601",
+      "lon": -5.667947,
+      "lat": 11.320526,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "2224291963",
+      "lon": -5.669976,
+      "lat": 11.318844,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "10815391811",
+      "lon": -5.667228,
+      "lat": 11.318788,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292908",
+      "lon": -5.663136,
+      "lat": 11.319872,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "3164641988",
+      "lon": -5.664512,
+      "lat": 11.31967,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292415",
+      "lon": -5.665228,
+      "lat": 11.319596,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292618",
+      "lon": -5.666239,
+      "lat": 11.319782,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "10067015834",
+      "lon": -5.666172,
+      "lat": 11.316392,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224291631",
+      "lon": -5.666146,
+      "lat": 11.316435,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292894",
+      "lon": -5.665165,
+      "lat": 11.318238,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224291654",
+      "lon": -5.665049,
+      "lat": 11.318499,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "2224291652",
+      "lon": -5.668414,
+      "lat": 11.31465,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292158",
+      "lon": -5.668493,
+      "lat": 11.315336,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "9378402782",
+      "lon": -5.667142,
+      "lat": 11.31407,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "2223812987",
+      "lon": -5.668241,
+      "lat": 11.31453,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4429331111",
+      "lon": -5.670164,
+      "lat": 11.314474,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292654",
+      "lon": -5.666789,
+      "lat": 11.319308,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224291966",
+      "lon": -5.667156,
+      "lat": 11.318982,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292589",
+      "lon": -5.666365,
+      "lat": 11.318623,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "10815391812",
+      "lon": -5.66712,
+      "lat": 11.318874,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4850797592",
+      "lon": -5.665641,
+      "lat": 11.315613,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224291831",
+      "lon": -5.665472,
+      "lat": 11.31557,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "3163534757",
+      "lon": -5.665347,
+      "lat": 11.315452,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224291678",
+      "lon": -5.665375,
+      "lat": 11.31463,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224292277",
+      "lon": -5.665487,
+      "lat": 11.314127,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2702501169",
+      "lon": -5.667296,
+      "lat": 11.31534,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "2702501171",
+      "lon": -5.667251,
+      "lat": 11.315372,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6080233805",
+      "lon": -5.667228,
+      "lat": 11.315461,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6080233806",
+      "lon": -5.667275,
+      "lat": 11.315534,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6080233802",
+      "lon": -5.667302,
+      "lat": 11.315548,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6080233803",
+      "lon": -5.667393,
+      "lat": 11.315542,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6080233812",
+      "lon": -5.667446,
+      "lat": 11.315485,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6080233811",
+      "lon": -5.667443,
+      "lat": 11.315393,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "9378402786",
+      "lon": -5.667351,
+      "lat": 11.315331,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "6080233814",
+      "lon": -5.66699,
+      "lat": 11.314012,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2224291611",
+      "lon": -5.668193,
+      "lat": 11.318139,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2117186679",
+      "lon": -5.668119,
+      "lat": 11.319167,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "10062227766",
+      "lon": -5.665308,
+      "lat": 11.315641,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "3163534788",
+      "lon": -5.663946,
+      "lat": 11.315899,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "10082534974",
+      "lon": -5.669915,
+      "lat": 11.315803,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "3163534598",
+      "lon": -5.664412,
+      "lat": 11.31411,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "3163534651",
+      "lon": -5.664406,
+      "lat": 11.314638,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "3164641989",
+      "lon": -5.664521,
+      "lat": 11.320111,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2224292352",
+      "lon": -5.66507,
+      "lat": 11.318813,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "2224292332",
+      "lon": -5.663491,
+      "lat": 11.319048,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2224292985",
+      "lon": -5.663292,
+      "lat": 11.31463,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "10082534976",
+      "lon": -5.669501,
+      "lat": 11.315222,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "605505134",
+      "lon": -5.670364,
+      "lat": 11.316165,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4429331118",
+      "lon": -5.670469,
+      "lat": 11.316256,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4429331114",
+      "lon": -5.670344,
+      "lat": 11.315128,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "4429331110",
+      "lon": -5.670258,
+      "lat": 11.314385,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2224292102",
+      "lon": -5.670155,
+      "lat": 11.314397,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "1042718979",
+      "lon": -5.670241,
+      "lat": 11.31514,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "4429331117",
+      "lon": -5.670423,
+      "lat": 11.315779,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "2224233153",
+      "lon": -5.67032,
+      "lat": 11.315788,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224291801",
+      "lon": -5.671551,
+      "lat": 11.320664,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "10082552833",
+      "lon": -5.671311,
+      "lat": 11.316946,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "4429331126",
+      "lon": -5.671508,
+      "lat": 11.317108,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "2702501172",
+      "lon": -5.667615,
+      "lat": 11.315422,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "2224233121",
+      "lon": -5.67117,
+      "lat": 11.314282,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2223813061",
+      "lon": -5.671252,
+      "lat": 11.315022,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "2224233155",
+      "lon": -5.671335,
+      "lat": 11.315649,
+      "hasSignalTag": false,
+      "degree": 4
+    },
+    {
+      "id": "10067015844",
+      "lon": -5.664333,
+      "lat": 11.317898,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "10067015853",
+      "lon": -5.668271,
+      "lat": 11.314437,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "10082552835",
+      "lon": -5.670459,
+      "lat": 11.317871,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "3162609194",
+      "lon": -5.666224,
+      "lat": 11.320857,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2224291670",
+      "lon": -5.667116,
+      "lat": 11.320106,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "2224292770",
+      "lon": -5.666148,
+      "lat": 11.320701,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "10815391813",
+      "lon": -5.6673,
+      "lat": 11.31881,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "10815391814",
+      "lon": -5.667245,
+      "lat": 11.319011,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "10815391815",
+      "lon": -5.667351,
+      "lat": 11.318927,
+      "hasSignalTag": false,
+      "degree": 3
+    },
+    {
+      "id": "10815391825",
+      "lon": -5.667127,
+      "lat": 11.318944,
+      "hasSignalTag": false,
+      "degree": 2
+    },
+    {
+      "id": "2224233065",
+      "lon": -5.671787,
+      "lat": 11.315592,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "2223813340",
+      "lon": -5.671707,
+      "lat": 11.314976,
+      "hasSignalTag": false,
+      "degree": 1
+    },
+    {
+      "id": "10857498055",
+      "lon": -5.665052,
+      "lat": 11.31855,
+      "hasSignalTag": false,
+      "degree": 2
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg_1",
+      "from": "2117186676",
+      "to": "3163534828",
+      "name": "Route de Kléla",
+      "highway": "secondary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667374,
+          11.315714
+        ],
+        [
+          -5.667643,
+          11.31604
+        ],
+        [
+          -5.667666,
+          11.316074
+        ]
+      ]
+    },
+    {
+      "id": "seg_2",
+      "from": "3163534828",
+      "to": "2117186678",
+      "name": "Route de Kléla",
+      "highway": "secondary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667666,
+          11.316074
+        ],
+        [
+          -5.668253,
+          11.31677
+        ]
+      ]
+    },
+    {
+      "id": "seg_3",
+      "from": "3163544155",
+      "to": "2224292948",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.669914,
+          11.320907
+        ],
+        [
+          -5.670536,
+          11.320407
+        ],
+        [
+          -5.67099,
+          11.320051
+        ]
+      ]
+    },
+    {
+      "id": "seg_4",
+      "from": "2224292948",
+      "to": "2224292196",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.67099,
+          11.320051
+        ],
+        [
+          -5.67176,
+          11.319422
+        ]
+      ]
+    },
+    {
+      "id": "seg_5",
+      "from": "10857498053",
+      "to": "10067015843",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.663392,
+          11.317433
+        ],
+        [
+          -5.663444,
+          11.317405
+        ],
+        [
+          -5.664378,
+          11.316937
+        ]
+      ]
+    },
+    {
+      "id": "seg_6",
+      "from": "10067015843",
+      "to": "2223813133",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.664378,
+          11.316937
+        ],
+        [
+          -5.665955,
+          11.316135
+        ]
+      ]
+    },
+    {
+      "id": "seg_7",
+      "from": "2223813133",
+      "to": "2224292727",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665955,
+          11.316135
+        ],
+        [
+          -5.66647,
+          11.315878
+        ]
+      ]
+    },
+    {
+      "id": "seg_8",
+      "from": "2224292727",
+      "to": "2224292839",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.66647,
+          11.315878
+        ],
+        [
+          -5.666597,
+          11.31581
+        ]
+      ]
+    },
+    {
+      "id": "seg_9",
+      "from": "2224292839",
+      "to": "2224292443",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666597,
+          11.31581
+        ],
+        [
+          -5.666855,
+          11.31566
+        ]
+      ]
+    },
+    {
+      "id": "seg_10",
+      "from": "2224292443",
+      "to": "6080233820",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666855,
+          11.31566
+        ],
+        [
+          -5.667112,
+          11.31554
+        ]
+      ]
+    },
+    {
+      "id": "seg_11",
+      "from": "2224233124",
+      "to": "2224232748",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.67186,
+          11.316371
+        ],
+        [
+          -5.671414,
+          11.316429
+        ]
+      ]
+    },
+    {
+      "id": "seg_12",
+      "from": "2224232748",
+      "to": "4429331123",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.671414,
+          11.316429
+        ],
+        [
+          -5.670809,
+          11.316519
+        ]
+      ]
+    },
+    {
+      "id": "seg_13",
+      "from": "2224291601",
+      "to": "2224291963",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667947,
+          11.320526
+        ],
+        [
+          -5.66882,
+          11.319801
+        ],
+        [
+          -5.669976,
+          11.318844
+        ]
+      ]
+    },
+    {
+      "id": "seg_14",
+      "from": "10815391811",
+      "to": "2224292839",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667228,
+          11.318788
+        ],
+        [
+          -5.667314,
+          11.317581
+        ],
+        [
+          -5.667106,
+          11.316635
+        ],
+        [
+          -5.667082,
+          11.316569
+        ],
+        [
+          -5.667037,
+          11.316507
+        ],
+        [
+          -5.666768,
+          11.316195
+        ],
+        [
+          -5.666642,
+          11.315991
+        ],
+        [
+          -5.666597,
+          11.31581
+        ]
+      ]
+    },
+    {
+      "id": "seg_15",
+      "from": "2224292908",
+      "to": "3164641988",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.663136,
+          11.319872
+        ],
+        [
+          -5.664512,
+          11.31967
+        ]
+      ]
+    },
+    {
+      "id": "seg_16",
+      "from": "3164641988",
+      "to": "2224292415",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.664512,
+          11.31967
+        ],
+        [
+          -5.665009,
+          11.319598
+        ],
+        [
+          -5.665228,
+          11.319596
+        ]
+      ]
+    },
+    {
+      "id": "seg_17",
+      "from": "2224292415",
+      "to": "2224292618",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665228,
+          11.319596
+        ],
+        [
+          -5.666239,
+          11.319782
+        ]
+      ]
+    },
+    {
+      "id": "seg_18",
+      "from": "2224292727",
+      "to": "10067015834",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.66647,
+          11.315878
+        ],
+        [
+          -5.666172,
+          11.316392
+        ]
+      ]
+    },
+    {
+      "id": "seg_19",
+      "from": "10067015834",
+      "to": "2224291631",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666172,
+          11.316392
+        ],
+        [
+          -5.666146,
+          11.316435
+        ]
+      ]
+    },
+    {
+      "id": "seg_20",
+      "from": "2224291631",
+      "to": "2224292894",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666146,
+          11.316435
+        ],
+        [
+          -5.665165,
+          11.318238
+        ]
+      ]
+    },
+    {
+      "id": "seg_21",
+      "from": "2224292894",
+      "to": "2224291654",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665165,
+          11.318238
+        ],
+        [
+          -5.665049,
+          11.318499
+        ]
+      ]
+    },
+    {
+      "id": "seg_22",
+      "from": "2224291652",
+      "to": "2224292158",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.668414,
+          11.31465
+        ],
+        [
+          -5.668493,
+          11.315336
+        ]
+      ]
+    },
+    {
+      "id": "seg_23",
+      "from": "9378402782",
+      "to": "2223812987",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667142,
+          11.31407
+        ],
+        [
+          -5.667228,
+          11.314046
+        ],
+        [
+          -5.667307,
+          11.314052
+        ],
+        [
+          -5.668241,
+          11.31453
+        ]
+      ]
+    },
+    {
+      "id": "seg_24",
+      "from": "2223812987",
+      "to": "2224291652",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.668241,
+          11.31453
+        ],
+        [
+          -5.668414,
+          11.31465
+        ]
+      ]
+    },
+    {
+      "id": "seg_25",
+      "from": "2224291652",
+      "to": "4429331111",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.668414,
+          11.31465
+        ],
+        [
+          -5.669097,
+          11.314596
+        ],
+        [
+          -5.670164,
+          11.314474
+        ]
+      ]
+    },
+    {
+      "id": "seg_26",
+      "from": "2224292618",
+      "to": "2224292654",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666239,
+          11.319782
+        ],
+        [
+          -5.666789,
+          11.319308
+        ]
+      ]
+    },
+    {
+      "id": "seg_27",
+      "from": "2224292654",
+      "to": "2224291966",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666789,
+          11.319308
+        ],
+        [
+          -5.667156,
+          11.318982
+        ]
+      ]
+    },
+    {
+      "id": "seg_28",
+      "from": "2224292894",
+      "to": "2224292589",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665165,
+          11.318238
+        ],
+        [
+          -5.666365,
+          11.318623
+        ]
+      ]
+    },
+    {
+      "id": "seg_29",
+      "from": "2224292589",
+      "to": "10815391812",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666365,
+          11.318623
+        ],
+        [
+          -5.66712,
+          11.318874
+        ]
+      ]
+    },
+    {
+      "id": "seg_30",
+      "from": "2224291631",
+      "to": "2224292589",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666146,
+          11.316435
+        ],
+        [
+          -5.666435,
+          11.31771
+        ],
+        [
+          -5.666424,
+          11.318102
+        ],
+        [
+          -5.666365,
+          11.318623
+        ]
+      ]
+    },
+    {
+      "id": "seg_31",
+      "from": "2224292443",
+      "to": "4850797592",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666855,
+          11.31566
+        ],
+        [
+          -5.666403,
+          11.315756
+        ],
+        [
+          -5.66619,
+          11.315747
+        ],
+        [
+          -5.665641,
+          11.315613
+        ]
+      ]
+    },
+    {
+      "id": "seg_32",
+      "from": "4850797592",
+      "to": "2224291831",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665641,
+          11.315613
+        ],
+        [
+          -5.665472,
+          11.31557
+        ]
+      ]
+    },
+    {
+      "id": "seg_33",
+      "from": "2224291831",
+      "to": "3163534757",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665472,
+          11.31557
+        ],
+        [
+          -5.665405,
+          11.315528
+        ],
+        [
+          -5.665347,
+          11.315452
+        ]
+      ]
+    },
+    {
+      "id": "seg_34",
+      "from": "3163534757",
+      "to": "2224291678",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665347,
+          11.315452
+        ],
+        [
+          -5.665349,
+          11.31482
+        ],
+        [
+          -5.665375,
+          11.31463
+        ]
+      ]
+    },
+    {
+      "id": "seg_35",
+      "from": "2224291678",
+      "to": "2224292277",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665375,
+          11.31463
+        ],
+        [
+          -5.665465,
+          11.31436
+        ],
+        [
+          -5.665487,
+          11.314127
+        ]
+      ]
+    },
+    {
+      "id": "seg_36",
+      "from": "2702501169",
+      "to": "2702501171",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667296,
+          11.31534
+        ],
+        [
+          -5.667271,
+          11.315353
+        ],
+        [
+          -5.667251,
+          11.315372
+        ]
+      ]
+    },
+    {
+      "id": "seg_37",
+      "from": "2702501171",
+      "to": "6080233805",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667251,
+          11.315372
+        ],
+        [
+          -5.667235,
+          11.315399
+        ],
+        [
+          -5.667227,
+          11.31543
+        ],
+        [
+          -5.667228,
+          11.315461
+        ]
+      ]
+    },
+    {
+      "id": "seg_38",
+      "from": "6080233805",
+      "to": "6080233806",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667228,
+          11.315461
+        ],
+        [
+          -5.667236,
+          11.315489
+        ],
+        [
+          -5.667253,
+          11.315514
+        ],
+        [
+          -5.667275,
+          11.315534
+        ]
+      ]
+    },
+    {
+      "id": "seg_39",
+      "from": "6080233806",
+      "to": "6080233802",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667275,
+          11.315534
+        ],
+        [
+          -5.667302,
+          11.315548
+        ]
+      ]
+    },
+    {
+      "id": "seg_40",
+      "from": "6080233802",
+      "to": "6080233803",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667302,
+          11.315548
+        ],
+        [
+          -5.667324,
+          11.315553
+        ],
+        [
+          -5.667348,
+          11.315554
+        ],
+        [
+          -5.667371,
+          11.31555
+        ],
+        [
+          -5.667393,
+          11.315542
+        ]
+      ]
+    },
+    {
+      "id": "seg_41",
+      "from": "6080233803",
+      "to": "6080233812",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667393,
+          11.315542
+        ],
+        [
+          -5.667415,
+          11.315527
+        ],
+        [
+          -5.667433,
+          11.315508
+        ],
+        [
+          -5.667446,
+          11.315485
+        ]
+      ]
+    },
+    {
+      "id": "seg_42",
+      "from": "6080233812",
+      "to": "6080233811",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667446,
+          11.315485
+        ],
+        [
+          -5.667454,
+          11.315454
+        ],
+        [
+          -5.667453,
+          11.315423
+        ],
+        [
+          -5.667443,
+          11.315393
+        ]
+      ]
+    },
+    {
+      "id": "seg_43",
+      "from": "6080233811",
+      "to": "9378402786",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667443,
+          11.315393
+        ],
+        [
+          -5.66743,
+          11.315373
+        ],
+        [
+          -5.667414,
+          11.315357
+        ],
+        [
+          -5.667395,
+          11.315344
+        ],
+        [
+          -5.667373,
+          11.315335
+        ],
+        [
+          -5.667351,
+          11.315331
+        ]
+      ]
+    },
+    {
+      "id": "seg_44",
+      "from": "9378402786",
+      "to": "2702501169",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667351,
+          11.315331
+        ],
+        [
+          -5.667323,
+          11.315332
+        ],
+        [
+          -5.667296,
+          11.31534
+        ]
+      ]
+    },
+    {
+      "id": "seg_45",
+      "from": "6080233814",
+      "to": "2702501171",
+      "name": "Route de Zégoua",
+      "highway": "primary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.66699,
+          11.314012
+        ],
+        [
+          -5.667056,
+          11.314105
+        ],
+        [
+          -5.667112,
+          11.314219
+        ],
+        [
+          -5.66715,
+          11.314367
+        ],
+        [
+          -5.667229,
+          11.314848
+        ],
+        [
+          -5.667245,
+          11.315138
+        ],
+        [
+          -5.667247,
+          11.315215
+        ],
+        [
+          -5.667251,
+          11.315372
+        ]
+      ]
+    },
+    {
+      "id": "seg_46",
+      "from": "2117186678",
+      "to": "2224291611",
+      "name": "Route de Kléla",
+      "highway": "secondary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.668253,
+          11.31677
+        ],
+        [
+          -5.668242,
+          11.317024
+        ],
+        [
+          -5.668193,
+          11.318139
+        ]
+      ]
+    },
+    {
+      "id": "seg_47",
+      "from": "2224291611",
+      "to": "2117186679",
+      "name": "Route de Kléla",
+      "highway": "secondary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.668193,
+          11.318139
+        ],
+        [
+          -5.668119,
+          11.319167
+        ]
+      ]
+    },
+    {
+      "id": "seg_48",
+      "from": "2117186679",
+      "to": "2224291601",
+      "name": "Route de Kléla",
+      "highway": "secondary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.668119,
+          11.319167
+        ],
+        [
+          -5.667947,
+          11.320526
+        ]
+      ]
+    },
+    {
+      "id": "seg_49",
+      "from": "2224291831",
+      "to": "10062227766",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665472,
+          11.31557
+        ],
+        [
+          -5.665308,
+          11.315641
+        ]
+      ]
+    },
+    {
+      "id": "seg_50",
+      "from": "10062227766",
+      "to": "3163534788",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665308,
+          11.315641
+        ],
+        [
+          -5.665289,
+          11.315649
+        ],
+        [
+          -5.664308,
+          11.316157
+        ],
+        [
+          -5.664271,
+          11.316168
+        ],
+        [
+          -5.664242,
+          11.316155
+        ],
+        [
+          -5.664223,
+          11.316131
+        ],
+        [
+          -5.664042,
+          11.315912
+        ],
+        [
+          -5.664006,
+          11.315885
+        ],
+        [
+          -5.663979,
+          11.315883
+        ],
+        [
+          -5.663946,
+          11.315899
+        ]
+      ]
+    },
+    {
+      "id": "seg_51",
+      "from": "3163534828",
+      "to": "10082534974",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667666,
+          11.316074
+        ],
+        [
+          -5.668135,
+          11.316016
+        ],
+        [
+          -5.668611,
+          11.315959
+        ],
+        [
+          -5.668895,
+          11.315924
+        ],
+        [
+          -5.669915,
+          11.315803
+        ]
+      ]
+    },
+    {
+      "id": "seg_52",
+      "from": "3163534598",
+      "to": "3163534651",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.664412,
+          11.31411
+        ],
+        [
+          -5.664406,
+          11.314638
+        ]
+      ]
+    },
+    {
+      "id": "seg_53",
+      "from": "3164641988",
+      "to": "3164641989",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.664512,
+          11.31967
+        ],
+        [
+          -5.664563,
+          11.319982
+        ],
+        [
+          -5.664562,
+          11.320031
+        ],
+        [
+          -5.66455,
+          11.320076
+        ],
+        [
+          -5.664521,
+          11.320111
+        ]
+      ]
+    },
+    {
+      "id": "seg_54",
+      "from": "2224292352",
+      "to": "2224292332",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.66507,
+          11.318813
+        ],
+        [
+          -5.663491,
+          11.319048
+        ]
+      ]
+    },
+    {
+      "id": "seg_55",
+      "from": "2224291678",
+      "to": "3163534651",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665375,
+          11.31463
+        ],
+        [
+          -5.664406,
+          11.314638
+        ]
+      ]
+    },
+    {
+      "id": "seg_56",
+      "from": "3163534651",
+      "to": "2224292985",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.664406,
+          11.314638
+        ],
+        [
+          -5.663292,
+          11.31463
+        ]
+      ]
+    },
+    {
+      "id": "seg_57",
+      "from": "10082534976",
+      "to": "10082534974",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.669501,
+          11.315222
+        ],
+        [
+          -5.669529,
+          11.315487
+        ],
+        [
+          -5.669915,
+          11.315803
+        ]
+      ]
+    },
+    {
+      "id": "seg_58",
+      "from": "10082534974",
+      "to": "605505134",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.669915,
+          11.315803
+        ],
+        [
+          -5.670364,
+          11.316165
+        ]
+      ]
+    },
+    {
+      "id": "seg_59",
+      "from": "605505134",
+      "to": "4429331118",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670364,
+          11.316165
+        ],
+        [
+          -5.670469,
+          11.316256
+        ]
+      ]
+    },
+    {
+      "id": "seg_60",
+      "from": "4429331118",
+      "to": "4429331123",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670469,
+          11.316256
+        ],
+        [
+          -5.670809,
+          11.316519
+        ]
+      ]
+    },
+    {
+      "id": "seg_61",
+      "from": "4429331114",
+      "to": "4429331110",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670344,
+          11.315128
+        ],
+        [
+          -5.670258,
+          11.314385
+        ]
+      ]
+    },
+    {
+      "id": "seg_62",
+      "from": "2224292102",
+      "to": "4429331111",
+      "name": "Rue du Marché",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670155,
+          11.314397
+        ],
+        [
+          -5.670164,
+          11.314474
+        ]
+      ]
+    },
+    {
+      "id": "seg_63",
+      "from": "4429331111",
+      "to": "1042718979",
+      "name": "Rue du Marché",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670164,
+          11.314474
+        ],
+        [
+          -5.670241,
+          11.31514
+        ]
+      ]
+    },
+    {
+      "id": "seg_64",
+      "from": "4429331118",
+      "to": "4429331117",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670469,
+          11.316256
+        ],
+        [
+          -5.670423,
+          11.315779
+        ]
+      ]
+    },
+    {
+      "id": "seg_65",
+      "from": "4429331117",
+      "to": "4429331114",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670423,
+          11.315779
+        ],
+        [
+          -5.670344,
+          11.315128
+        ]
+      ]
+    },
+    {
+      "id": "seg_66",
+      "from": "1042718979",
+      "to": "2224233153",
+      "name": "Rue du Marché",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670241,
+          11.31514
+        ],
+        [
+          -5.67032,
+          11.315788
+        ]
+      ]
+    },
+    {
+      "id": "seg_67",
+      "from": "2224233153",
+      "to": "605505134",
+      "name": "Rue du Marché",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.67032,
+          11.315788
+        ],
+        [
+          -5.670364,
+          11.316165
+        ]
+      ]
+    },
+    {
+      "id": "seg_68",
+      "from": "2117186678",
+      "to": "2224291963",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.668253,
+          11.31677
+        ],
+        [
+          -5.668438,
+          11.316983
+        ],
+        [
+          -5.669009,
+          11.317641
+        ],
+        [
+          -5.669182,
+          11.317839
+        ],
+        [
+          -5.669976,
+          11.318844
+        ]
+      ]
+    },
+    {
+      "id": "seg_69",
+      "from": "2224291963",
+      "to": "2224292948",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.669976,
+          11.318844
+        ],
+        [
+          -5.67099,
+          11.320051
+        ]
+      ]
+    },
+    {
+      "id": "seg_70",
+      "from": "2224292948",
+      "to": "2224291801",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.67099,
+          11.320051
+        ],
+        [
+          -5.671551,
+          11.320664
+        ]
+      ]
+    },
+    {
+      "id": "seg_71",
+      "from": "4429331123",
+      "to": "10082552833",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670809,
+          11.316519
+        ],
+        [
+          -5.671311,
+          11.316946
+        ]
+      ]
+    },
+    {
+      "id": "seg_72",
+      "from": "10082552833",
+      "to": "4429331126",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.671311,
+          11.316946
+        ],
+        [
+          -5.671508,
+          11.317108
+        ]
+      ]
+    },
+    {
+      "id": "seg_73",
+      "from": "4850797592",
+      "to": "2223813133",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665641,
+          11.315613
+        ],
+        [
+          -5.665955,
+          11.316135
+        ]
+      ]
+    },
+    {
+      "id": "seg_74",
+      "from": "2223813133",
+      "to": "10067015834",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665955,
+          11.316135
+        ],
+        [
+          -5.666172,
+          11.316392
+        ]
+      ]
+    },
+    {
+      "id": "seg_75",
+      "from": "6080233802",
+      "to": "2117186676",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667302,
+          11.315548
+        ],
+        [
+          -5.667374,
+          11.315714
+        ]
+      ]
+    },
+    {
+      "id": "seg_76",
+      "from": "2117186676",
+      "to": "6080233803",
+      "name": "secondary road",
+      "highway": "secondary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667374,
+          11.315714
+        ],
+        [
+          -5.667374,
+          11.315606
+        ],
+        [
+          -5.667393,
+          11.315542
+        ]
+      ]
+    },
+    {
+      "id": "seg_77",
+      "from": "6080233820",
+      "to": "6080233806",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667112,
+          11.31554
+        ],
+        [
+          -5.667275,
+          11.315534
+        ]
+      ]
+    },
+    {
+      "id": "seg_78",
+      "from": "2702501172",
+      "to": "6080233811",
+      "name": "primary road",
+      "highway": "primary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667615,
+          11.315422
+        ],
+        [
+          -5.667443,
+          11.315393
+        ]
+      ]
+    },
+    {
+      "id": "seg_79",
+      "from": "6080233812",
+      "to": "2702501172",
+      "name": "primary road",
+      "highway": "primary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667446,
+          11.315485
+        ],
+        [
+          -5.667615,
+          11.315422
+        ]
+      ]
+    },
+    {
+      "id": "seg_80",
+      "from": "2224292654",
+      "to": "2224292352",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666789,
+          11.319308
+        ],
+        [
+          -5.665141,
+          11.318799
+        ],
+        [
+          -5.66507,
+          11.318813
+        ]
+      ]
+    },
+    {
+      "id": "seg_81",
+      "from": "9378402786",
+      "to": "9378402782",
+      "name": "Route de Zégoua",
+      "highway": "primary",
+      "oneway": 1,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.667351,
+          11.315331
+        ],
+        [
+          -5.667333,
+          11.315283
+        ],
+        [
+          -5.66732,
+          11.315228
+        ],
+        [
+          -5.66731,
+          11.314844
+        ],
+        [
+          -5.667268,
+          11.314551
+        ],
+        [
+          -5.667239,
+          11.314355
+        ],
+        [
+          -5.667214,
+          11.31424
+        ],
+        [
+          -5.667142,
+          11.31407
+        ]
+      ]
+    },
+    {
+      "id": "seg_82",
+      "from": "3163534757",
+      "to": "10062227766",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665347,
+          11.315452
+        ],
+        [
+          -5.665341,
+          11.315574
+        ],
+        [
+          -5.665325,
+          11.315608
+        ],
+        [
+          -5.665308,
+          11.315641
+        ]
+      ]
+    },
+    {
+      "id": "seg_83",
+      "from": "2224233121",
+      "to": "2223813061",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.67117,
+          11.314282
+        ],
+        [
+          -5.671252,
+          11.315022
+        ]
+      ]
+    },
+    {
+      "id": "seg_84",
+      "from": "2223813061",
+      "to": "2224233155",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.671252,
+          11.315022
+        ],
+        [
+          -5.671335,
+          11.315649
+        ]
+      ]
+    },
+    {
+      "id": "seg_85",
+      "from": "2224233155",
+      "to": "2224232748",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.671335,
+          11.315649
+        ],
+        [
+          -5.671414,
+          11.316429
+        ]
+      ]
+    },
+    {
+      "id": "seg_86",
+      "from": "2224232748",
+      "to": "4429331126",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.671414,
+          11.316429
+        ],
+        [
+          -5.671508,
+          11.317108
+        ]
+      ]
+    },
+    {
+      "id": "seg_87",
+      "from": "10067015843",
+      "to": "10067015844",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.664378,
+          11.316937
+        ],
+        [
+          -5.664333,
+          11.317898
+        ]
+      ]
+    },
+    {
+      "id": "seg_88",
+      "from": "2223812987",
+      "to": "10067015853",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.668241,
+          11.31453
+        ],
+        [
+          -5.668271,
+          11.314437
+        ]
+      ]
+    },
+    {
+      "id": "seg_89",
+      "from": "10082552833",
+      "to": "10082552835",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.671311,
+          11.316946
+        ],
+        [
+          -5.671049,
+          11.317278
+        ],
+        [
+          -5.670459,
+          11.317871
+        ]
+      ]
+    },
+    {
+      "id": "seg_90",
+      "from": "3162609194",
+      "to": "2224291670",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666224,
+          11.320857
+        ],
+        [
+          -5.667081,
+          11.320156
+        ],
+        [
+          -5.667116,
+          11.320106
+        ]
+      ]
+    },
+    {
+      "id": "seg_91",
+      "from": "2224292770",
+      "to": "2224292618",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.666148,
+          11.320701
+        ],
+        [
+          -5.666247,
+          11.320096
+        ],
+        [
+          -5.666239,
+          11.319782
+        ]
+      ]
+    },
+    {
+      "id": "seg_92",
+      "from": "10815391813",
+      "to": "2224291611",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.6673,
+          11.31881
+        ],
+        [
+          -5.668193,
+          11.318139
+        ]
+      ]
+    },
+    {
+      "id": "seg_93",
+      "from": "2224291670",
+      "to": "10815391814",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667116,
+          11.320106
+        ],
+        [
+          -5.667135,
+          11.320056
+        ],
+        [
+          -5.667245,
+          11.319011
+        ]
+      ]
+    },
+    {
+      "id": "seg_94",
+      "from": "10815391815",
+      "to": "2117186679",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667351,
+          11.318927
+        ],
+        [
+          -5.668119,
+          11.319167
+        ]
+      ]
+    },
+    {
+      "id": "seg_95",
+      "from": "10815391825",
+      "to": "2224291966",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667127,
+          11.318944
+        ],
+        [
+          -5.667147,
+          11.318974
+        ],
+        [
+          -5.667156,
+          11.318982
+        ]
+      ]
+    },
+    {
+      "id": "seg_96",
+      "from": "2224291966",
+      "to": "10815391814",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667156,
+          11.318982
+        ],
+        [
+          -5.667209,
+          11.319009
+        ],
+        [
+          -5.667245,
+          11.319011
+        ]
+      ]
+    },
+    {
+      "id": "seg_97",
+      "from": "10815391814",
+      "to": "10815391815",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667245,
+          11.319011
+        ],
+        [
+          -5.667281,
+          11.319001
+        ],
+        [
+          -5.667312,
+          11.318979
+        ],
+        [
+          -5.667351,
+          11.318927
+        ]
+      ]
+    },
+    {
+      "id": "seg_98",
+      "from": "10815391815",
+      "to": "10815391813",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667351,
+          11.318927
+        ],
+        [
+          -5.667343,
+          11.318873
+        ],
+        [
+          -5.667327,
+          11.318838
+        ],
+        [
+          -5.6673,
+          11.31881
+        ]
+      ]
+    },
+    {
+      "id": "seg_99",
+      "from": "10815391813",
+      "to": "10815391811",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.6673,
+          11.31881
+        ],
+        [
+          -5.667266,
+          11.318793
+        ],
+        [
+          -5.667228,
+          11.318788
+        ]
+      ]
+    },
+    {
+      "id": "seg_100",
+      "from": "10815391811",
+      "to": "10815391812",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667228,
+          11.318788
+        ],
+        [
+          -5.66719,
+          11.318796
+        ],
+        [
+          -5.667158,
+          11.318814
+        ],
+        [
+          -5.667134,
+          11.318841
+        ],
+        [
+          -5.66712,
+          11.318874
+        ]
+      ]
+    },
+    {
+      "id": "seg_101",
+      "from": "10815391812",
+      "to": "10815391825",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.66712,
+          11.318874
+        ],
+        [
+          -5.667118,
+          11.31891
+        ],
+        [
+          -5.667127,
+          11.318944
+        ]
+      ]
+    },
+    {
+      "id": "seg_102",
+      "from": "2224233153",
+      "to": "4429331117",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.67032,
+          11.315788
+        ],
+        [
+          -5.670423,
+          11.315779
+        ]
+      ]
+    },
+    {
+      "id": "seg_103",
+      "from": "4429331117",
+      "to": "2224233155",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.670423,
+          11.315779
+        ],
+        [
+          -5.671335,
+          11.315649
+        ]
+      ]
+    },
+    {
+      "id": "seg_104",
+      "from": "2224233155",
+      "to": "2224233065",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.671335,
+          11.315649
+        ],
+        [
+          -5.671787,
+          11.315592
+        ]
+      ]
+    },
+    {
+      "id": "seg_105",
+      "from": "2223813340",
+      "to": "2223813061",
+      "name": "Avenue Loury",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.671707,
+          11.314976
+        ],
+        [
+          -5.671252,
+          11.315022
+        ]
+      ]
+    },
+    {
+      "id": "seg_106",
+      "from": "2223813061",
+      "to": "4429331114",
+      "name": "Avenue Loury",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.671252,
+          11.315022
+        ],
+        [
+          -5.670344,
+          11.315128
+        ]
+      ]
+    },
+    {
+      "id": "seg_107",
+      "from": "4429331114",
+      "to": "1042718979",
+      "name": "Avenue Loury",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.670344,
+          11.315128
+        ],
+        [
+          -5.670241,
+          11.31514
+        ]
+      ]
+    },
+    {
+      "id": "seg_108",
+      "from": "1042718979",
+      "to": "10082534976",
+      "name": "Avenue Loury",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.670241,
+          11.31514
+        ],
+        [
+          -5.669501,
+          11.315222
+        ]
+      ]
+    },
+    {
+      "id": "seg_109",
+      "from": "10082534976",
+      "to": "2224292158",
+      "name": "Avenue Loury",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.669501,
+          11.315222
+        ],
+        [
+          -5.668806,
+          11.315301
+        ],
+        [
+          -5.66853,
+          11.315332
+        ],
+        [
+          -5.668493,
+          11.315336
+        ]
+      ]
+    },
+    {
+      "id": "seg_110",
+      "from": "2224292158",
+      "to": "2702501172",
+      "name": "Avenue Loury",
+      "highway": "primary",
+      "oneway": 0,
+      "lanes": 2,
+      "coords": [
+        [
+          -5.668493,
+          11.315336
+        ],
+        [
+          -5.668065,
+          11.315376
+        ],
+        [
+          -5.667764,
+          11.315406
+        ],
+        [
+          -5.667615,
+          11.315422
+        ]
+      ]
+    },
+    {
+      "id": "seg_111",
+      "from": "10857498055",
+      "to": "2224292352",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665052,
+          11.31855
+        ],
+        [
+          -5.665056,
+          11.318612
+        ],
+        [
+          -5.66507,
+          11.318813
+        ]
+      ]
+    },
+    {
+      "id": "seg_112",
+      "from": "2224292352",
+      "to": "2224292415",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.66507,
+          11.318813
+        ],
+        [
+          -5.665228,
+          11.319596
+        ]
+      ]
+    },
+    {
+      "id": "seg_113",
+      "from": "2224291654",
+      "to": "10857498055",
+      "name": "residential road",
+      "highway": "residential",
+      "oneway": 0,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.665049,
+          11.318499
+        ],
+        [
+          -5.665052,
+          11.31855
+        ]
+      ]
+    },
+    {
+      "id": "seg_114",
+      "from": "6080233805",
+      "to": "6080233820",
+      "name": "tertiary road",
+      "highway": "tertiary",
+      "oneway": 1,
+      "lanes": 1,
+      "coords": [
+        [
+          -5.667228,
+          11.315461
+        ],
+        [
+          -5.667112,
+          11.31554
+        ]
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "310855175",
+      "coords": [
+        [
+          -5.667976,
+          11.315095
+        ],
+        [
+          -5.667549,
+          11.315149
+        ],
+        [
+          -5.667534,
+          11.315034
+        ],
+        [
+          -5.667961,
+          11.31498
+        ],
+        [
+          -5.667976,
+          11.315095
+        ]
+      ]
+    },
+    {
+      "id": "310855176",
+      "coords": [
+        [
+          -5.667501,
+          11.316092
+        ],
+        [
+          -5.667264,
+          11.316267
+        ],
+        [
+          -5.667248,
+          11.316247
+        ],
+        [
+          -5.667137,
+          11.31633
+        ],
+        [
+          -5.667075,
+          11.316249
+        ],
+        [
+          -5.667159,
+          11.316187
+        ],
+        [
+          -5.66719,
+          11.316227
+        ],
+        [
+          -5.667217,
+          11.316207
+        ],
+        [
+          -5.667183,
+          11.316161
+        ],
+        [
+          -5.66742,
+          11.315987
+        ],
+        [
+          -5.667501,
+          11.316092
+        ]
+      ]
+    },
+    {
+      "id": "310855177",
+      "coords": [
+        [
+          -5.668369,
+          11.315781
+        ],
+        [
+          -5.668374,
+          11.315842
+        ],
+        [
+          -5.668342,
+          11.315844
+        ],
+        [
+          -5.66834,
+          11.315819
+        ],
+        [
+          -5.668264,
+          11.315825
+        ],
+        [
+          -5.668266,
+          11.315852
+        ],
+        [
+          -5.668219,
+          11.315856
+        ],
+        [
+          -5.668217,
+          11.315828
+        ],
+        [
+          -5.66813,
+          11.315834
+        ],
+        [
+          -5.668127,
+          11.315798
+        ],
+        [
+          -5.668369,
+          11.315781
+        ]
+      ]
+    },
+    {
+      "id": "310855178",
+      "coords": [
+        [
+          -5.669684,
+          11.31513
+        ],
+        [
+          -5.668545,
+          11.31525
+        ],
+        [
+          -5.668526,
+          11.315081
+        ],
+        [
+          -5.668542,
+          11.315077
+        ],
+        [
+          -5.668507,
+          11.314696
+        ],
+        [
+          -5.668701,
+          11.314679
+        ],
+        [
+          -5.668715,
+          11.314772
+        ],
+        [
+          -5.668571,
+          11.314785
+        ],
+        [
+          -5.668606,
+          11.315103
+        ],
+        [
+          -5.668749,
+          11.315088
+        ],
+        [
+          -5.668729,
+          11.314906
+        ],
+        [
+          -5.669101,
+          11.314867
+        ],
+        [
+          -5.669086,
+          11.314733
+        ],
+        [
+          -5.66926,
+          11.314715
+        ],
+        [
+          -5.669294,
+          11.315034
+        ],
+        [
+          -5.669313,
+          11.315032
+        ],
+        [
+          -5.669271,
+          11.314648
+        ],
+        [
+          -5.669628,
+          11.314611
+        ],
+        [
+          -5.669684,
+          11.31513
+        ]
+      ]
+    },
+    {
+      "id": "310855180",
+      "coords": [
+        [
+          -5.665038,
+          11.315439
+        ],
+        [
+          -5.664976,
+          11.315438
+        ],
+        [
+          -5.664977,
+          11.315395
+        ],
+        [
+          -5.664857,
+          11.315394
+        ],
+        [
+          -5.664856,
+          11.315413
+        ],
+        [
+          -5.66482,
+          11.315412
+        ],
+        [
+          -5.66482,
+          11.315421
+        ],
+        [
+          -5.664769,
+          11.315421
+        ],
+        [
+          -5.664769,
+          11.315411
+        ],
+        [
+          -5.664729,
+          11.315411
+        ],
+        [
+          -5.66473,
+          11.315384
+        ],
+        [
+          -5.664618,
+          11.315383
+        ],
+        [
+          -5.664618,
+          11.315424
+        ],
+        [
+          -5.664553,
+          11.315423
+        ],
+        [
+          -5.664554,
+          11.315349
+        ],
+        [
+          -5.664387,
+          11.315347
+        ],
+        [
+          -5.664388,
+          11.315247
+        ],
+        [
+          -5.664456,
+          11.315248
+        ],
+        [
+          -5.664459,
+          11.315052
+        ],
+        [
+          -5.664348,
+          11.31505
+        ],
+        [
+          -5.664347,
+          11.315125
+        ],
+        [
+          -5.664418,
+          11.315126
+        ],
+        [
+          -5.664417,
+          11.315207
+        ],
+        [
+          -5.664247,
+          11.315205
+        ],
+        [
+          -5.66425,
+          11.314974
+        ],
+        [
+          -5.664831,
+          11.314981
+        ],
+        [
+          -5.664832,
+          11.314916
+        ],
+        [
+          -5.664983,
+          11.314918
+        ],
+        [
+          -5.664978,
+          11.315296
+        ],
+        [
+          -5.664996,
+          11.315296
+        ],
+        [
+          -5.664995,
+          11.315385
+        ],
+        [
+          -5.665038,
+          11.315385
+        ],
+        [
+          -5.665038,
+          11.315439
+        ]
+      ]
+    },
+    {
+      "id": "310855186",
+      "coords": [
+        [
+          -5.668974,
+          11.318119
+        ],
+        [
+          -5.668925,
+          11.318158
+        ],
+        [
+          -5.668893,
+          11.31812
+        ],
+        [
+          -5.668942,
+          11.318081
+        ],
+        [
+          -5.668974,
+          11.318119
+        ]
+      ]
+    },
+    {
+      "id": "310855188",
+      "coords": [
+        [
+          -5.668992,
+          11.314786
+        ],
+        [
+          -5.668735,
+          11.314813
+        ],
+        [
+          -5.668721,
+          11.314691
+        ],
+        [
+          -5.668978,
+          11.314664
+        ],
+        [
+          -5.668992,
+          11.314786
+        ]
+      ]
+    },
+    {
+      "id": "310855189",
+      "coords": [
+        [
+          -5.669019,
+          11.314553
+        ],
+        [
+          -5.668717,
+          11.314575
+        ],
+        [
+          -5.668696,
+          11.314428
+        ],
+        [
+          -5.668932,
+          11.314415
+        ],
+        [
+          -5.668905,
+          11.314026
+        ],
+        [
+          -5.668989,
+          11.314018
+        ],
+        [
+          -5.669031,
+          11.314408
+        ],
+        [
+          -5.669006,
+          11.31441
+        ],
+        [
+          -5.669019,
+          11.314553
+        ]
+      ]
+    },
+    {
+      "id": "310855191",
+      "coords": [
+        [
+          -5.668831,
+          11.315642
+        ],
+        [
+          -5.66861,
+          11.315663
+        ],
+        [
+          -5.668587,
+          11.315416
+        ],
+        [
+          -5.668808,
+          11.315396
+        ],
+        [
+          -5.668831,
+          11.315642
+        ]
+      ]
+    },
+    {
+      "id": "310855197",
+      "coords": [
+        [
+          -5.668368,
+          11.31657
+        ],
+        [
+          -5.668316,
+          11.316579
+        ],
+        [
+          -5.668324,
+          11.316636
+        ],
+        [
+          -5.668265,
+          11.316644
+        ],
+        [
+          -5.668241,
+          11.316492
+        ],
+        [
+          -5.668185,
+          11.316499
+        ],
+        [
+          -5.66816,
+          11.31629
+        ],
+        [
+          -5.668321,
+          11.316272
+        ],
+        [
+          -5.668332,
+          11.316442
+        ],
+        [
+          -5.668354,
+          11.316442
+        ],
+        [
+          -5.668368,
+          11.31657
+        ]
+      ]
+    },
+    {
+      "id": "310855198",
+      "coords": [
+        [
+          -5.668471,
+          11.315824
+        ],
+        [
+          -5.668417,
+          11.315828
+        ],
+        [
+          -5.668377,
+          11.315469
+        ],
+        [
+          -5.668428,
+          11.315468
+        ],
+        [
+          -5.668471,
+          11.315824
+        ]
+      ]
+    },
+    {
+      "id": "310855200",
+      "coords": [
+        [
+          -5.66706,
+          11.318196
+        ],
+        [
+          -5.666982,
+          11.318194
+        ],
+        [
+          -5.666983,
+          11.318128
+        ],
+        [
+          -5.667062,
+          11.31813
+        ],
+        [
+          -5.66706,
+          11.318196
+        ]
+      ]
+    },
+    {
+      "id": "310855201",
+      "coords": [
+        [
+          -5.668577,
+          11.315905
+        ],
+        [
+          -5.668509,
+          11.315912
+        ],
+        [
+          -5.668504,
+          11.315856
+        ],
+        [
+          -5.668467,
+          11.315464
+        ],
+        [
+          -5.668515,
+          11.315457
+        ],
+        [
+          -5.668577,
+          11.315905
+        ]
+      ]
+    },
+    {
+      "id": "310855203",
+      "coords": [
+        [
+          -5.668871,
+          11.315862
+        ],
+        [
+          -5.668636,
+          11.315886
+        ],
+        [
+          -5.668614,
+          11.315677
+        ],
+        [
+          -5.668849,
+          11.315654
+        ],
+        [
+          -5.668871,
+          11.315862
+        ]
+      ]
+    },
+    {
+      "id": "310855205",
+      "coords": [
+        [
+          -5.669183,
+          11.318321
+        ],
+        [
+          -5.669112,
+          11.318376
+        ],
+        [
+          -5.668956,
+          11.318184
+        ],
+        [
+          -5.669027,
+          11.318129
+        ],
+        [
+          -5.669183,
+          11.318321
+        ]
+      ]
+    },
+    {
+      "id": "310855208",
+      "coords": [
+        [
+          -5.6679,
+          11.314625
+        ],
+        [
+          -5.667889,
+          11.314394
+        ],
+        [
+          -5.668005,
+          11.314455
+        ],
+        [
+          -5.667996,
+          11.314474
+        ],
+        [
+          -5.668196,
+          11.314575
+        ],
+        [
+          -5.66816,
+          11.31465
+        ],
+        [
+          -5.667994,
+          11.314576
+        ],
+        [
+          -5.667997,
+          11.314617
+        ],
+        [
+          -5.6679,
+          11.314625
+        ]
+      ]
+    },
+    {
+      "id": "310855211",
+      "coords": [
+        [
+          -5.667203,
+          11.318196
+        ],
+        [
+          -5.667078,
+          11.318192
+        ],
+        [
+          -5.66708,
+          11.31813
+        ],
+        [
+          -5.667205,
+          11.318135
+        ],
+        [
+          -5.667203,
+          11.318196
+        ]
+      ]
+    },
+    {
+      "id": "310855212",
+      "coords": [
+        [
+          -5.667106,
+          11.317921
+        ],
+        [
+          -5.666892,
+          11.31791
+        ],
+        [
+          -5.666896,
+          11.317837
+        ],
+        [
+          -5.66711,
+          11.317848
+        ],
+        [
+          -5.667106,
+          11.317921
+        ]
+      ]
+    },
+    {
+      "id": "310855213",
+      "coords": [
+        [
+          -5.667371,
+          11.315963
+        ],
+        [
+          -5.667179,
+          11.316111
+        ],
+        [
+          -5.667091,
+          11.316001
+        ],
+        [
+          -5.667283,
+          11.315853
+        ],
+        [
+          -5.667371,
+          11.315963
+        ]
+      ]
+    },
+    {
+      "id": "310855214",
+      "coords": [
+        [
+          -5.664387,
+          11.314605
+        ],
+        [
+          -5.664111,
+          11.3146
+        ],
+        [
+          -5.664113,
+          11.314493
+        ],
+        [
+          -5.664148,
+          11.314494
+        ],
+        [
+          -5.664148,
+          11.314505
+        ],
+        [
+          -5.664389,
+          11.31451
+        ],
+        [
+          -5.664387,
+          11.314605
+        ]
+      ]
+    },
+    {
+      "id": "310855215",
+      "coords": [
+        [
+          -5.667794,
+          11.317163
+        ],
+        [
+          -5.667717,
+          11.317222
+        ],
+        [
+          -5.667584,
+          11.317056
+        ],
+        [
+          -5.667661,
+          11.316997
+        ],
+        [
+          -5.667794,
+          11.317163
+        ]
+      ]
+    },
+    {
+      "id": "310855218",
+      "coords": [
+        [
+          -5.668119,
+          11.315005
+        ],
+        [
+          -5.668048,
+          11.315011
+        ],
+        [
+          -5.668012,
+          11.314637
+        ],
+        [
+          -5.668083,
+          11.314631
+        ],
+        [
+          -5.668119,
+          11.315005
+        ]
+      ]
+    },
+    {
+      "id": "310855220",
+      "coords": [
+        [
+          -5.66692,
+          11.318193
+        ],
+        [
+          -5.666855,
+          11.318189
+        ],
+        [
+          -5.666872,
+          11.317934
+        ],
+        [
+          -5.666937,
+          11.317938
+        ],
+        [
+          -5.66692,
+          11.318193
+        ]
+      ]
+    },
+    {
+      "id": "310855222",
+      "coords": [
+        [
+          -5.668509,
+          11.315912
+        ],
+        [
+          -5.668137,
+          11.315947
+        ],
+        [
+          -5.668132,
+          11.315883
+        ],
+        [
+          -5.668504,
+          11.315856
+        ],
+        [
+          -5.668509,
+          11.315912
+        ]
+      ]
+    },
+    {
+      "id": "310855224",
+      "coords": [
+        [
+          -5.667697,
+          11.314594
+        ],
+        [
+          -5.667501,
+          11.314614
+        ],
+        [
+          -5.667491,
+          11.314521
+        ],
+        [
+          -5.667687,
+          11.314501
+        ],
+        [
+          -5.667697,
+          11.314594
+        ]
+      ]
+    },
+    {
+      "id": "310855230",
+      "coords": [
+        [
+          -5.668711,
+          11.31656
+        ],
+        [
+          -5.668691,
+          11.316562
+        ],
+        [
+          -5.668697,
+          11.316633
+        ],
+        [
+          -5.668613,
+          11.316641
+        ],
+        [
+          -5.668611,
+          11.316619
+        ],
+        [
+          -5.668451,
+          11.316639
+        ],
+        [
+          -5.668445,
+          11.316587
+        ],
+        [
+          -5.668423,
+          11.316589
+        ],
+        [
+          -5.668412,
+          11.316484
+        ],
+        [
+          -5.668498,
+          11.316476
+        ],
+        [
+          -5.668492,
+          11.31642
+        ],
+        [
+          -5.668652,
+          11.316404
+        ],
+        [
+          -5.668658,
+          11.31646
+        ],
+        [
+          -5.668699,
+          11.316455
+        ],
+        [
+          -5.668711,
+          11.31656
+        ]
+      ]
+    },
+    {
+      "id": "310855231",
+      "coords": [
+        [
+          -5.668768,
+          11.317805
+        ],
+        [
+          -5.668948,
+          11.318025
+        ],
+        [
+          -5.668866,
+          11.31809
+        ],
+        [
+          -5.668755,
+          11.317955
+        ],
+        [
+          -5.668528,
+          11.318134
+        ],
+        [
+          -5.668639,
+          11.318269
+        ],
+        [
+          -5.668546,
+          11.318343
+        ],
+        [
+          -5.668366,
+          11.318123
+        ],
+        [
+          -5.668768,
+          11.317805
+        ]
+      ]
+    },
+    {
+      "id": "310925910",
+      "coords": [
+        [
+          -5.670273,
+          11.320196
+        ],
+        [
+          -5.670116,
+          11.32032
+        ],
+        [
+          -5.670059,
+          11.320251
+        ],
+        [
+          -5.670111,
+          11.320209
+        ],
+        [
+          -5.670105,
+          11.320202
+        ],
+        [
+          -5.670166,
+          11.320153
+        ],
+        [
+          -5.670172,
+          11.32016
+        ],
+        [
+          -5.670188,
+          11.320147
+        ],
+        [
+          -5.670182,
+          11.320141
+        ],
+        [
+          -5.670209,
+          11.320119
+        ],
+        [
+          -5.670273,
+          11.320196
+        ]
+      ]
+    },
+    {
+      "id": "310925912",
+      "coords": [
+        [
+          -5.670421,
+          11.318705
+        ],
+        [
+          -5.670465,
+          11.318669
+        ],
+        [
+          -5.670496,
+          11.318706
+        ],
+        [
+          -5.670559,
+          11.318654
+        ],
+        [
+          -5.670596,
+          11.318698
+        ],
+        [
+          -5.670549,
+          11.318736
+        ],
+        [
+          -5.670661,
+          11.318868
+        ],
+        [
+          -5.670708,
+          11.318829
+        ],
+        [
+          -5.670736,
+          11.318862
+        ],
+        [
+          -5.670688,
+          11.318901
+        ],
+        [
+          -5.670719,
+          11.318937
+        ],
+        [
+          -5.67066,
+          11.318985
+        ],
+        [
+          -5.670421,
+          11.318705
+        ]
+      ]
+    },
+    {
+      "id": "310925913",
+      "coords": [
+        [
+          -5.669348,
+          11.319946
+        ],
+        [
+          -5.669257,
+          11.319832
+        ],
+        [
+          -5.669297,
+          11.319802
+        ],
+        [
+          -5.669306,
+          11.319813
+        ],
+        [
+          -5.669358,
+          11.319773
+        ],
+        [
+          -5.669361,
+          11.319777
+        ],
+        [
+          -5.669431,
+          11.319724
+        ],
+        [
+          -5.669419,
+          11.319709
+        ],
+        [
+          -5.669445,
+          11.319689
+        ],
+        [
+          -5.669502,
+          11.319761
+        ],
+        [
+          -5.66945,
+          11.319801
+        ],
+        [
+          -5.669484,
+          11.319843
+        ],
+        [
+          -5.669348,
+          11.319946
+        ]
+      ]
+    },
+    {
+      "id": "310925914",
+      "coords": [
+        [
+          -5.670359,
+          11.319971
+        ],
+        [
+          -5.670332,
+          11.319941
+        ],
+        [
+          -5.670316,
+          11.319955
+        ],
+        [
+          -5.670256,
+          11.319888
+        ],
+        [
+          -5.670272,
+          11.319874
+        ],
+        [
+          -5.670261,
+          11.319861
+        ],
+        [
+          -5.670329,
+          11.319802
+        ],
+        [
+          -5.670315,
+          11.319787
+        ],
+        [
+          -5.670387,
+          11.319726
+        ],
+        [
+          -5.670409,
+          11.319751
+        ],
+        [
+          -5.670421,
+          11.319741
+        ],
+        [
+          -5.670478,
+          11.319805
+        ],
+        [
+          -5.670467,
+          11.319815
+        ],
+        [
+          -5.670499,
+          11.31985
+        ],
+        [
+          -5.670359,
+          11.319971
+        ]
+      ]
+    },
+    {
+      "id": "310925919",
+      "coords": [
+        [
+          -5.669761,
+          11.318779
+        ],
+        [
+          -5.669812,
+          11.318847
+        ],
+        [
+          -5.669564,
+          11.319026
+        ],
+        [
+          -5.669513,
+          11.318958
+        ],
+        [
+          -5.669761,
+          11.318779
+        ]
+      ]
+    },
+    {
+      "id": "310925920",
+      "coords": [
+        [
+          -5.670559,
+          11.319002
+        ],
+        [
+          -5.670604,
+          11.319056
+        ],
+        [
+          -5.670453,
+          11.319177
+        ],
+        [
+          -5.670408,
+          11.319123
+        ],
+        [
+          -5.670559,
+          11.319002
+        ]
+      ]
+    },
+    {
+      "id": "310925924",
+      "coords": [
+        [
+          -5.67091,
+          11.31858
+        ],
+        [
+          -5.670747,
+          11.318676
+        ],
+        [
+          -5.670725,
+          11.318639
+        ],
+        [
+          -5.670887,
+          11.318543
+        ],
+        [
+          -5.67091,
+          11.31858
+        ]
+      ]
+    },
+    {
+      "id": "310925927",
+      "coords": [
+        [
+          -5.669189,
+          11.319828
+        ],
+        [
+          -5.669231,
+          11.319873
+        ],
+        [
+          -5.669192,
+          11.319908
+        ],
+        [
+          -5.66915,
+          11.319863
+        ],
+        [
+          -5.669189,
+          11.319828
+        ]
+      ]
+    },
+    {
+      "id": "310925933",
+      "coords": [
+        [
+          -5.670624,
+          11.31856
+        ],
+        [
+          -5.670557,
+          11.318595
+        ],
+        [
+          -5.670518,
+          11.318524
+        ],
+        [
+          -5.670585,
+          11.318488
+        ],
+        [
+          -5.670624,
+          11.31856
+        ]
+      ]
+    },
+    {
+      "id": "310925935",
+      "coords": [
+        [
+          -5.670735,
+          11.318726
+        ],
+        [
+          -5.670675,
+          11.318758
+        ],
+        [
+          -5.670648,
+          11.31871
+        ],
+        [
+          -5.670707,
+          11.318678
+        ],
+        [
+          -5.670735,
+          11.318726
+        ]
+      ]
+    },
+    {
+      "id": "310925951",
+      "coords": [
+        [
+          -5.669659,
+          11.318723
+        ],
+        [
+          -5.66946,
+          11.318886
+        ],
+        [
+          -5.669405,
+          11.318822
+        ],
+        [
+          -5.669604,
+          11.318659
+        ],
+        [
+          -5.669659,
+          11.318723
+        ]
+      ]
+    },
+    {
+      "id": "310925952",
+      "coords": [
+        [
+          -5.670795,
+          11.318894
+        ],
+        [
+          -5.67075,
+          11.318843
+        ],
+        [
+          -5.670885,
+          11.318727
+        ],
+        [
+          -5.670931,
+          11.318778
+        ],
+        [
+          -5.670795,
+          11.318894
+        ]
+      ]
+    },
+    {
+      "id": "310925956",
+      "coords": [
+        [
+          -5.670157,
+          11.318671
+        ],
+        [
+          -5.670242,
+          11.318594
+        ],
+        [
+          -5.670283,
+          11.318637
+        ],
+        [
+          -5.670198,
+          11.318714
+        ],
+        [
+          -5.670157,
+          11.318671
+        ]
+      ]
+    },
+    {
+      "id": "310925958",
+      "coords": [
+        [
+          -5.669417,
+          11.320495
+        ],
+        [
+          -5.669499,
+          11.320425
+        ],
+        [
+          -5.669578,
+          11.320514
+        ],
+        [
+          -5.669496,
+          11.320584
+        ],
+        [
+          -5.669417,
+          11.320495
+        ]
+      ]
+    },
+    {
+      "id": "310925964",
+      "coords": [
+        [
+          -5.669918,
+          11.319495
+        ],
+        [
+          -5.669943,
+          11.31953
+        ],
+        [
+          -5.669913,
+          11.319551
+        ],
+        [
+          -5.669888,
+          11.319516
+        ],
+        [
+          -5.669918,
+          11.319495
+        ]
+      ]
+    },
+    {
+      "id": "310925966",
+      "coords": [
+        [
+          -5.669579,
+          11.318557
+        ],
+        [
+          -5.669353,
+          11.318748
+        ],
+        [
+          -5.669292,
+          11.318678
+        ],
+        [
+          -5.669518,
+          11.318487
+        ],
+        [
+          -5.669579,
+          11.318557
+        ]
+      ]
+    },
+    {
+      "id": "310925971",
+      "coords": [
+        [
+          -5.670891,
+          11.318494
+        ],
+        [
+          -5.670725,
+          11.318613
+        ],
+        [
+          -5.670672,
+          11.318542
+        ],
+        [
+          -5.670838,
+          11.318423
+        ],
+        [
+          -5.670891,
+          11.318494
+        ]
+      ]
+    },
+    {
+      "id": "310925972",
+      "coords": [
+        [
+          -5.67106,
+          11.318722
+        ],
+        [
+          -5.671023,
+          11.318751
+        ],
+        [
+          -5.671011,
+          11.318736
+        ],
+        [
+          -5.671048,
+          11.318707
+        ],
+        [
+          -5.67106,
+          11.318722
+        ]
+      ]
+    },
+    {
+      "id": "310925975",
+      "coords": [
+        [
+          -5.669058,
+          11.320191
+        ],
+        [
+          -5.668976,
+          11.320099
+        ],
+        [
+          -5.669093,
+          11.319998
+        ],
+        [
+          -5.669175,
+          11.320089
+        ],
+        [
+          -5.669058,
+          11.320191
+        ]
+      ]
+    },
+    {
+      "id": "310925980",
+      "coords": [
+        [
+          -5.669682,
+          11.320432
+        ],
+        [
+          -5.669876,
+          11.320278
+        ],
+        [
+          -5.669917,
+          11.320328
+        ],
+        [
+          -5.669723,
+          11.320482
+        ],
+        [
+          -5.669682,
+          11.320432
+        ]
+      ]
+    },
+    {
+      "id": "310925984",
+      "coords": [
+        [
+          -5.669965,
+          11.319544
+        ],
+        [
+          -5.669935,
+          11.319567
+        ],
+        [
+          -5.669921,
+          11.31955
+        ],
+        [
+          -5.669951,
+          11.319527
+        ],
+        [
+          -5.669965,
+          11.319544
+        ]
+      ]
+    },
+    {
+      "id": "310925988",
+      "coords": [
+        [
+          -5.670767,
+          11.318681
+        ],
+        [
+          -5.67091,
+          11.31858
+        ],
+        [
+          -5.670954,
+          11.318656
+        ],
+        [
+          -5.670812,
+          11.318755
+        ],
+        [
+          -5.670767,
+          11.318681
+        ]
+      ]
+    },
+    {
+      "id": "310925990",
+      "coords": [
+        [
+          -5.668994,
+          11.319871
+        ],
+        [
+          -5.668955,
+          11.319824
+        ],
+        [
+          -5.669013,
+          11.319778
+        ],
+        [
+          -5.669051,
+          11.319825
+        ],
+        [
+          -5.668994,
+          11.319871
+        ]
+      ]
+    },
+    {
+      "id": "310925993",
+      "coords": [
+        [
+          -5.669969,
+          11.318964
+        ],
+        [
+          -5.670006,
+          11.319011
+        ],
+        [
+          -5.669934,
+          11.319067
+        ],
+        [
+          -5.669897,
+          11.31902
+        ],
+        [
+          -5.669969,
+          11.318964
+        ]
+      ]
+    },
+    {
+      "id": "310925996",
+      "coords": [
+        [
+          -5.669748,
+          11.320476
+        ],
+        [
+          -5.669829,
+          11.320412
+        ],
+        [
+          -5.669857,
+          11.320447
+        ],
+        [
+          -5.669776,
+          11.320511
+        ],
+        [
+          -5.669748,
+          11.320476
+        ]
+      ]
+    },
+    {
+      "id": "310925998",
+      "coords": [
+        [
+          -5.669097,
+          11.319953
+        ],
+        [
+          -5.669073,
+          11.319925
+        ],
+        [
+          -5.669103,
+          11.319901
+        ],
+        [
+          -5.669126,
+          11.319928
+        ],
+        [
+          -5.669097,
+          11.319953
+        ]
+      ]
+    },
+    {
+      "id": "310926002",
+      "coords": [
+        [
+          -5.670497,
+          11.318496
+        ],
+        [
+          -5.670354,
+          11.318605
+        ],
+        [
+          -5.670308,
+          11.318546
+        ],
+        [
+          -5.670451,
+          11.318437
+        ],
+        [
+          -5.670497,
+          11.318496
+        ]
+      ]
+    },
+    {
+      "id": "310926005",
+      "coords": [
+        [
+          -5.669318,
+          11.3204
+        ],
+        [
+          -5.669405,
+          11.320332
+        ],
+        [
+          -5.669485,
+          11.320431
+        ],
+        [
+          -5.669398,
+          11.320499
+        ],
+        [
+          -5.669318,
+          11.3204
+        ]
+      ]
+    },
+    {
+      "id": "310926010",
+      "coords": [
+        [
+          -5.669515,
+          11.320077
+        ],
+        [
+          -5.669539,
+          11.320113
+        ],
+        [
+          -5.669502,
+          11.320137
+        ],
+        [
+          -5.669477,
+          11.320101
+        ],
+        [
+          -5.669515,
+          11.320077
+        ]
+      ]
+    },
+    {
+      "id": "310926018",
+      "coords": [
+        [
+          -5.670998,
+          11.318751
+        ],
+        [
+          -5.670962,
+          11.318776
+        ],
+        [
+          -5.670944,
+          11.318752
+        ],
+        [
+          -5.67098,
+          11.318727
+        ],
+        [
+          -5.670998,
+          11.318751
+        ]
+      ]
+    },
+    {
+      "id": "310926020",
+      "coords": [
+        [
+          -5.670121,
+          11.318681
+        ],
+        [
+          -5.670165,
+          11.31873
+        ],
+        [
+          -5.670106,
+          11.31878
+        ],
+        [
+          -5.670062,
+          11.318731
+        ],
+        [
+          -5.670121,
+          11.318681
+        ]
+      ]
+    },
+    {
+      "id": "310926022",
+      "coords": [
+        [
+          -5.669369,
+          11.319597
+        ],
+        [
+          -5.669273,
+          11.319667
+        ],
+        [
+          -5.66923,
+          11.31961
+        ],
+        [
+          -5.669326,
+          11.31954
+        ],
+        [
+          -5.669369,
+          11.319597
+        ]
+      ]
+    },
+    {
+      "id": "310926029",
+      "coords": [
+        [
+          -5.670295,
+          11.318703
+        ],
+        [
+          -5.670339,
+          11.318761
+        ],
+        [
+          -5.670187,
+          11.318872
+        ],
+        [
+          -5.670143,
+          11.318814
+        ],
+        [
+          -5.670295,
+          11.318703
+        ]
+      ]
+    },
+    {
+      "id": "310926032",
+      "coords": [
+        [
+          -5.66995,
+          11.319472
+        ],
+        [
+          -5.669975,
+          11.319507
+        ],
+        [
+          -5.669948,
+          11.319525
+        ],
+        [
+          -5.669923,
+          11.31949
+        ],
+        [
+          -5.66995,
+          11.319472
+        ]
+      ]
+    },
+    {
+      "id": "310926039",
+      "coords": [
+        [
+          -5.669681,
+          11.318626
+        ],
+        [
+          -5.669649,
+          11.318651
+        ],
+        [
+          -5.669614,
+          11.318608
+        ],
+        [
+          -5.669646,
+          11.318583
+        ],
+        [
+          -5.669681,
+          11.318626
+        ]
+      ]
+    },
+    {
+      "id": "310926040",
+      "coords": [
+        [
+          -5.670338,
+          11.318971
+        ],
+        [
+          -5.67039,
+          11.319021
+        ],
+        [
+          -5.670347,
+          11.319064
+        ],
+        [
+          -5.670294,
+          11.319014
+        ],
+        [
+          -5.670338,
+          11.318971
+        ]
+      ]
+    },
+    {
+      "id": "310926042",
+      "coords": [
+        [
+          -5.67102,
+          11.318657
+        ],
+        [
+          -5.671044,
+          11.318687
+        ],
+        [
+          -5.67102,
+          11.318705
+        ],
+        [
+          -5.670996,
+          11.318675
+        ],
+        [
+          -5.67102,
+          11.318657
+        ]
+      ]
+    },
+    {
+      "id": "310926043",
+      "coords": [
+        [
+          -5.66917,
+          11.320011
+        ],
+        [
+          -5.669266,
+          11.319932
+        ],
+        [
+          -5.669318,
+          11.319994
+        ],
+        [
+          -5.669223,
+          11.320072
+        ],
+        [
+          -5.66917,
+          11.320011
+        ]
+      ]
+    },
+    {
+      "id": "310926047",
+      "coords": [
+        [
+          -5.669351,
+          11.319635
+        ],
+        [
+          -5.669426,
+          11.319721
+        ],
+        [
+          -5.669363,
+          11.319773
+        ],
+        [
+          -5.669288,
+          11.319688
+        ],
+        [
+          -5.669351,
+          11.319635
+        ]
+      ]
+    },
+    {
+      "id": "310926048",
+      "coords": [
+        [
+          -5.670338,
+          11.32041
+        ],
+        [
+          -5.670252,
+          11.320479
+        ],
+        [
+          -5.670197,
+          11.320413
+        ],
+        [
+          -5.670283,
+          11.320344
+        ],
+        [
+          -5.670338,
+          11.32041
+        ]
+      ]
+    },
+    {
+      "id": "310926051",
+      "coords": [
+        [
+          -5.670494,
+          11.318805
+        ],
+        [
+          -5.670592,
+          11.318917
+        ],
+        [
+          -5.670569,
+          11.318936
+        ],
+        [
+          -5.670471,
+          11.318825
+        ],
+        [
+          -5.670494,
+          11.318805
+        ]
+      ]
+    },
+    {
+      "id": "310926053",
+      "coords": [
+        [
+          -5.669235,
+          11.319876
+        ],
+        [
+          -5.669271,
+          11.319919
+        ],
+        [
+          -5.669173,
+          11.319998
+        ],
+        [
+          -5.669137,
+          11.319955
+        ],
+        [
+          -5.669235,
+          11.319876
+        ]
+      ]
+    },
+    {
+      "id": "310926056",
+      "coords": [
+        [
+          -5.670609,
+          11.319189
+        ],
+        [
+          -5.670662,
+          11.319253
+        ],
+        [
+          -5.670602,
+          11.319301
+        ],
+        [
+          -5.670549,
+          11.319237
+        ],
+        [
+          -5.670609,
+          11.319189
+        ]
+      ]
+    },
+    {
+      "id": "310926064",
+      "coords": [
+        [
+          -5.670864,
+          11.319071
+        ],
+        [
+          -5.670679,
+          11.319211
+        ],
+        [
+          -5.670656,
+          11.319182
+        ],
+        [
+          -5.670666,
+          11.319174
+        ],
+        [
+          -5.670628,
+          11.319126
+        ],
+        [
+          -5.670803,
+          11.318994
+        ],
+        [
+          -5.670864,
+          11.319071
+        ]
+      ]
+    },
+    {
+      "id": "310926065",
+      "coords": [
+        [
+          -5.670383,
+          11.320043
+        ],
+        [
+          -5.670426,
+          11.320011
+        ],
+        [
+          -5.670445,
+          11.320036
+        ],
+        [
+          -5.670453,
+          11.32003
+        ],
+        [
+          -5.67047,
+          11.320052
+        ],
+        [
+          -5.670419,
+          11.320089
+        ],
+        [
+          -5.670383,
+          11.320043
+        ]
+      ]
+    },
+    {
+      "id": "310926072",
+      "coords": [
+        [
+          -5.6702,
+          11.320516
+        ],
+        [
+          -5.670021,
+          11.320636
+        ],
+        [
+          -5.669969,
+          11.320561
+        ],
+        [
+          -5.670084,
+          11.320484
+        ],
+        [
+          -5.670094,
+          11.320498
+        ],
+        [
+          -5.670139,
+          11.320468
+        ],
+        [
+          -5.670162,
+          11.3205
+        ],
+        [
+          -5.67018,
+          11.320488
+        ],
+        [
+          -5.6702,
+          11.320516
+        ]
+      ]
+    },
+    {
+      "id": "310926073",
+      "coords": [
+        [
+          -5.671133,
+          11.319323
+        ],
+        [
+          -5.670903,
+          11.319503
+        ],
+        [
+          -5.670847,
+          11.319434
+        ],
+        [
+          -5.670908,
+          11.319386
+        ],
+        [
+          -5.670889,
+          11.319363
+        ],
+        [
+          -5.670961,
+          11.319306
+        ],
+        [
+          -5.670917,
+          11.319252
+        ],
+        [
+          -5.671014,
+          11.319176
+        ],
+        [
+          -5.671133,
+          11.319323
+        ]
+      ]
+    },
+    {
+      "id": "310926074",
+      "coords": [
+        [
+          -5.670101,
+          11.319317
+        ],
+        [
+          -5.669934,
+          11.319447
+        ],
+        [
+          -5.66985,
+          11.319343
+        ],
+        [
+          -5.669889,
+          11.319312
+        ],
+        [
+          -5.669867,
+          11.319286
+        ],
+        [
+          -5.66992,
+          11.319245
+        ],
+        [
+          -5.669938,
+          11.319268
+        ],
+        [
+          -5.670014,
+          11.319209
+        ],
+        [
+          -5.670101,
+          11.319317
+        ]
+      ]
+    },
+    {
+      "id": "310926078",
+      "coords": [
+        [
+          -5.670677,
+          11.320145
+        ],
+        [
+          -5.670512,
+          11.320284
+        ],
+        [
+          -5.670482,
+          11.320248
+        ],
+        [
+          -5.670504,
+          11.32023
+        ],
+        [
+          -5.670498,
+          11.320223
+        ],
+        [
+          -5.670617,
+          11.320124
+        ],
+        [
+          -5.670605,
+          11.320109
+        ],
+        [
+          -5.670628,
+          11.320089
+        ],
+        [
+          -5.670677,
+          11.320145
+        ]
+      ]
+    },
+    {
+      "id": "310957137",
+      "coords": [
+        [
+          -5.670924,
+          11.314909
+        ],
+        [
+          -5.670764,
+          11.314927
+        ],
+        [
+          -5.670756,
+          11.314854
+        ],
+        [
+          -5.670916,
+          11.314837
+        ],
+        [
+          -5.670924,
+          11.314909
+        ]
+      ]
+    },
+    {
+      "id": "310957143",
+      "coords": [
+        [
+          -5.671573,
+          11.316304
+        ],
+        [
+          -5.671498,
+          11.316308
+        ],
+        [
+          -5.671489,
+          11.316148
+        ],
+        [
+          -5.671564,
+          11.316144
+        ],
+        [
+          -5.671573,
+          11.316304
+        ]
+      ]
+    },
+    {
+      "id": "310957149",
+      "coords": [
+        [
+          -5.670664,
+          11.314595
+        ],
+        [
+          -5.67056,
+          11.314611
+        ],
+        [
+          -5.670542,
+          11.314498
+        ],
+        [
+          -5.670646,
+          11.314482
+        ],
+        [
+          -5.670664,
+          11.314595
+        ]
+      ]
+    },
+    {
+      "id": "310959627",
+      "coords": [
+        [
+          -5.668932,
+          11.318746
+        ],
+        [
+          -5.668616,
+          11.318395
+        ],
+        [
+          -5.668679,
+          11.31834
+        ],
+        [
+          -5.668996,
+          11.318692
+        ],
+        [
+          -5.668932,
+          11.318746
+        ]
+      ]
+    },
+    {
+      "id": "310959636",
+      "coords": [
+        [
+          -5.668148,
+          11.319822
+        ],
+        [
+          -5.6681,
+          11.319822
+        ],
+        [
+          -5.6681,
+          11.319773
+        ],
+        [
+          -5.668149,
+          11.319773
+        ],
+        [
+          -5.668148,
+          11.319822
+        ]
+      ]
+    },
+    {
+      "id": "310959639",
+      "coords": [
+        [
+          -5.668684,
+          11.318832
+        ],
+        [
+          -5.668517,
+          11.318964
+        ],
+        [
+          -5.668437,
+          11.318865
+        ],
+        [
+          -5.668604,
+          11.318734
+        ],
+        [
+          -5.668684,
+          11.318832
+        ]
+      ]
+    },
+    {
+      "id": "310959643",
+      "coords": [
+        [
+          -5.668677,
+          11.320476
+        ],
+        [
+          -5.668801,
+          11.320374
+        ],
+        [
+          -5.668833,
+          11.320412
+        ],
+        [
+          -5.668709,
+          11.320513
+        ],
+        [
+          -5.668677,
+          11.320476
+        ]
+      ]
+    },
+    {
+      "id": "310959646",
+      "coords": [
+        [
+          -5.66868,
+          11.320201
+        ],
+        [
+          -5.668575,
+          11.320285
+        ],
+        [
+          -5.668512,
+          11.32021
+        ],
+        [
+          -5.668617,
+          11.320125
+        ],
+        [
+          -5.66868,
+          11.320201
+        ]
+      ]
+    },
+    {
+      "id": "310959652",
+      "coords": [
+        [
+          -5.66819,
+          11.320481
+        ],
+        [
+          -5.66823,
+          11.32045
+        ],
+        [
+          -5.668251,
+          11.320476
+        ],
+        [
+          -5.668211,
+          11.320507
+        ],
+        [
+          -5.66819,
+          11.320481
+        ]
+      ]
+    },
+    {
+      "id": "310959691",
+      "coords": [
+        [
+          -5.668085,
+          11.320291
+        ],
+        [
+          -5.668108,
+          11.320293
+        ],
+        [
+          -5.668105,
+          11.320322
+        ],
+        [
+          -5.668082,
+          11.32032
+        ],
+        [
+          -5.668085,
+          11.320291
+        ]
+      ]
+    },
+    {
+      "id": "310959694",
+      "coords": [
+        [
+          -5.668331,
+          11.31891
+        ],
+        [
+          -5.668298,
+          11.318872
+        ],
+        [
+          -5.668321,
+          11.318854
+        ],
+        [
+          -5.668353,
+          11.318891
+        ],
+        [
+          -5.668331,
+          11.31891
+        ]
+      ]
+    },
+    {
+      "id": "310959729",
+      "coords": [
+        [
+          -5.668647,
+          11.320035
+        ],
+        [
+          -5.668723,
+          11.319974
+        ],
+        [
+          -5.668761,
+          11.320019
+        ],
+        [
+          -5.668685,
+          11.320081
+        ],
+        [
+          -5.668647,
+          11.320035
+        ]
+      ]
+    },
+    {
+      "id": "310959730",
+      "coords": [
+        [
+          -5.668393,
+          11.320389
+        ],
+        [
+          -5.668476,
+          11.320493
+        ],
+        [
+          -5.668421,
+          11.320534
+        ],
+        [
+          -5.668338,
+          11.32043
+        ],
+        [
+          -5.668393,
+          11.320389
+        ]
+      ]
+    },
+    {
+      "id": "310959744",
+      "coords": [
+        [
+          -5.668236,
+          11.319073
+        ],
+        [
+          -5.668212,
+          11.319073
+        ],
+        [
+          -5.668214,
+          11.319006
+        ],
+        [
+          -5.668238,
+          11.319007
+        ],
+        [
+          -5.668236,
+          11.319073
+        ]
+      ]
+    },
+    {
+      "id": "310959762",
+      "coords": [
+        [
+          -5.668698,
+          11.318546
+        ],
+        [
+          -5.668663,
+          11.31858
+        ],
+        [
+          -5.668627,
+          11.318545
+        ],
+        [
+          -5.668662,
+          11.318511
+        ],
+        [
+          -5.668698,
+          11.318546
+        ]
+      ]
+    },
+    {
+      "id": "310959810",
+      "coords": [
+        [
+          -5.668795,
+          11.320363
+        ],
+        [
+          -5.668674,
+          11.320463
+        ],
+        [
+          -5.668613,
+          11.320391
+        ],
+        [
+          -5.668733,
+          11.320292
+        ],
+        [
+          -5.668795,
+          11.320363
+        ]
+      ]
+    },
+    {
+      "id": "310959839",
+      "coords": [
+        [
+          -5.668207,
+          11.320418
+        ],
+        [
+          -5.668228,
+          11.320446
+        ],
+        [
+          -5.66819,
+          11.320474
+        ],
+        [
+          -5.668169,
+          11.320446
+        ],
+        [
+          -5.668207,
+          11.320418
+        ]
+      ]
+    },
+    {
+      "id": "310959840",
+      "coords": [
+        [
+          -5.66843,
+          11.318896
+        ],
+        [
+          -5.668482,
+          11.318968
+        ],
+        [
+          -5.668405,
+          11.319022
+        ],
+        [
+          -5.668353,
+          11.318951
+        ],
+        [
+          -5.66843,
+          11.318896
+        ]
+      ]
+    },
+    {
+      "id": "310959849",
+      "coords": [
+        [
+          -5.668504,
+          11.31845
+        ],
+        [
+          -5.66859,
+          11.318546
+        ],
+        [
+          -5.668346,
+          11.318755
+        ],
+        [
+          -5.66826,
+          11.318658
+        ],
+        [
+          -5.668504,
+          11.31845
+        ]
+      ]
+    },
+    {
+      "id": "310959856",
+      "coords": [
+        [
+          -5.668091,
+          11.319962
+        ],
+        [
+          -5.668125,
+          11.319965
+        ],
+        [
+          -5.668123,
+          11.319998
+        ],
+        [
+          -5.668088,
+          11.319995
+        ],
+        [
+          -5.668091,
+          11.319962
+        ]
+      ]
+    },
+    {
+      "id": "310959892",
+      "coords": [
+        [
+          -5.668591,
+          11.320408
+        ],
+        [
+          -5.66863,
+          11.320451
+        ],
+        [
+          -5.668609,
+          11.320469
+        ],
+        [
+          -5.66857,
+          11.320427
+        ],
+        [
+          -5.668591,
+          11.320408
+        ]
+      ]
+    },
+    {
+      "id": "310959893",
+      "coords": [
+        [
+          -5.668286,
+          11.318753
+        ],
+        [
+          -5.668285,
+          11.31878
+        ],
+        [
+          -5.668246,
+          11.318777
+        ],
+        [
+          -5.668248,
+          11.31875
+        ],
+        [
+          -5.668286,
+          11.318753
+        ]
+      ]
+    },
+    {
+      "id": "310959902",
+      "coords": [
+        [
+          -5.668713,
+          11.318551
+        ],
+        [
+          -5.668905,
+          11.318771
+        ],
+        [
+          -5.668842,
+          11.318824
+        ],
+        [
+          -5.668649,
+          11.318605
+        ],
+        [
+          -5.668713,
+          11.318551
+        ]
+      ]
+    },
+    {
+      "id": "310959912",
+      "coords": [
+        [
+          -5.668374,
+          11.320379
+        ],
+        [
+          -5.668261,
+          11.320471
+        ],
+        [
+          -5.668204,
+          11.320404
+        ],
+        [
+          -5.668317,
+          11.320312
+        ],
+        [
+          -5.668374,
+          11.320379
+        ]
+      ]
+    },
+    {
+      "id": "310959918",
+      "coords": [
+        [
+          -5.668123,
+          11.319664
+        ],
+        [
+          -5.66816,
+          11.319665
+        ],
+        [
+          -5.668159,
+          11.319702
+        ],
+        [
+          -5.668151,
+          11.319702
+        ],
+        [
+          -5.668151,
+          11.319725
+        ],
+        [
+          -5.668121,
+          11.319724
+        ],
+        [
+          -5.668123,
+          11.319664
+        ]
+      ]
+    },
+    {
+      "id": "310959930",
+      "coords": [
+        [
+          -5.668446,
+          11.320277
+        ],
+        [
+          -5.668411,
+          11.320234
+        ],
+        [
+          -5.66843,
+          11.320219
+        ],
+        [
+          -5.668437,
+          11.320227
+        ],
+        [
+          -5.668471,
+          11.320201
+        ],
+        [
+          -5.668495,
+          11.320229
+        ],
+        [
+          -5.668469,
+          11.32025
+        ],
+        [
+          -5.668473,
+          11.320256
+        ],
+        [
+          -5.668446,
+          11.320277
+        ]
+      ]
+    },
+    {
+      "id": "315439829",
+      "coords": [
+        [
+          -5.665251,
+          11.314623
+        ],
+        [
+          -5.665161,
+          11.314622
+        ],
+        [
+          -5.665162,
+          11.314583
+        ],
+        [
+          -5.665251,
+          11.314583
+        ],
+        [
+          -5.665251,
+          11.314623
+        ]
+      ]
+    },
+    {
+      "id": "315439831",
+      "coords": [
+        [
+          -5.665145,
+          11.314629
+        ],
+        [
+          -5.665112,
+          11.314628
+        ],
+        [
+          -5.665114,
+          11.314577
+        ],
+        [
+          -5.665146,
+          11.314578
+        ],
+        [
+          -5.665145,
+          11.314629
+        ]
+      ]
+    },
+    {
+      "id": "315454922",
+      "coords": [
+        [
+          -5.665787,
+          11.318371
+        ],
+        [
+          -5.665734,
+          11.318346
+        ],
+        [
+          -5.665749,
+          11.318316
+        ],
+        [
+          -5.665802,
+          11.318341
+        ],
+        [
+          -5.665787,
+          11.318371
+        ]
+      ]
+    },
+    {
+      "id": "315454923",
+      "coords": [
+        [
+          -5.66636,
+          11.319109
+        ],
+        [
+          -5.66625,
+          11.319072
+        ],
+        [
+          -5.666273,
+          11.319005
+        ],
+        [
+          -5.666384,
+          11.319041
+        ],
+        [
+          -5.66636,
+          11.319109
+        ]
+      ]
+    },
+    {
+      "id": "315454924",
+      "coords": [
+        [
+          -5.666789,
+          11.316878
+        ],
+        [
+          -5.666731,
+          11.316893
+        ],
+        [
+          -5.666708,
+          11.316805
+        ],
+        [
+          -5.666766,
+          11.31679
+        ],
+        [
+          -5.666789,
+          11.316878
+        ]
+      ]
+    },
+    {
+      "id": "315454925",
+      "coords": [
+        [
+          -5.665924,
+          11.318416
+        ],
+        [
+          -5.665891,
+          11.318405
+        ],
+        [
+          -5.665905,
+          11.318366
+        ],
+        [
+          -5.665938,
+          11.318378
+        ],
+        [
+          -5.665924,
+          11.318416
+        ]
+      ]
+    },
+    {
+      "id": "315454926",
+      "coords": [
+        [
+          -5.667092,
+          11.31692
+        ],
+        [
+          -5.666971,
+          11.316951
+        ],
+        [
+          -5.666944,
+          11.316849
+        ],
+        [
+          -5.667065,
+          11.316819
+        ],
+        [
+          -5.667092,
+          11.31692
+        ]
+      ]
+    },
+    {
+      "id": "315454928",
+      "coords": [
+        [
+          -5.666769,
+          11.318966
+        ],
+        [
+          -5.666685,
+          11.318936
+        ],
+        [
+          -5.666722,
+          11.318839
+        ],
+        [
+          -5.666805,
+          11.318869
+        ],
+        [
+          -5.666769,
+          11.318966
+        ]
+      ]
+    },
+    {
+      "id": "315454930",
+      "coords": [
+        [
+          -5.666559,
+          11.316332
+        ],
+        [
+          -5.666456,
+          11.316358
+        ],
+        [
+          -5.666431,
+          11.316263
+        ],
+        [
+          -5.666535,
+          11.316237
+        ],
+        [
+          -5.666559,
+          11.316332
+        ]
+      ]
+    },
+    {
+      "id": "315454931",
+      "coords": [
+        [
+          -5.666208,
+          11.319487
+        ],
+        [
+          -5.666057,
+          11.319438
+        ],
+        [
+          -5.666092,
+          11.319337
+        ],
+        [
+          -5.666242,
+          11.319386
+        ],
+        [
+          -5.666208,
+          11.319487
+        ]
+      ]
+    },
+    {
+      "id": "315454932",
+      "coords": [
+        [
+          -5.666701,
+          11.319067
+        ],
+        [
+          -5.666646,
+          11.319046
+        ],
+        [
+          -5.666675,
+          11.31897
+        ],
+        [
+          -5.666731,
+          11.318991
+        ],
+        [
+          -5.666701,
+          11.319067
+        ]
+      ]
+    },
+    {
+      "id": "315454933",
+      "coords": [
+        [
+          -5.666289,
+          11.317346
+        ],
+        [
+          -5.666213,
+          11.317365
+        ],
+        [
+          -5.666187,
+          11.317268
+        ],
+        [
+          -5.666264,
+          11.317249
+        ],
+        [
+          -5.666289,
+          11.317346
+        ]
+      ]
+    },
+    {
+      "id": "315454934",
+      "coords": [
+        [
+          -5.666625,
+          11.319035
+        ],
+        [
+          -5.666519,
+          11.318998
+        ],
+        [
+          -5.666555,
+          11.3189
+        ],
+        [
+          -5.66666,
+          11.318937
+        ],
+        [
+          -5.666625,
+          11.319035
+        ]
+      ]
+    },
+    {
+      "id": "315454935",
+      "coords": [
+        [
+          -5.66704,
+          11.317683
+        ],
+        [
+          -5.666931,
+          11.317694
+        ],
+        [
+          -5.666901,
+          11.317561
+        ],
+        [
+          -5.667007,
+          11.317549
+        ],
+        [
+          -5.667017,
+          11.317622
+        ],
+        [
+          -5.667033,
+          11.317628
+        ],
+        [
+          -5.66704,
+          11.317683
+        ]
+      ]
+    },
+    {
+      "id": "315454936",
+      "coords": [
+        [
+          -5.665816,
+          11.318153
+        ],
+        [
+          -5.665721,
+          11.318211
+        ],
+        [
+          -5.665686,
+          11.318157
+        ],
+        [
+          -5.665781,
+          11.318099
+        ],
+        [
+          -5.665816,
+          11.318153
+        ]
+      ]
+    },
+    {
+      "id": "315454939",
+      "coords": [
+        [
+          -5.666803,
+          11.317318
+        ],
+        [
+          -5.666732,
+          11.317324
+        ],
+        [
+          -5.666725,
+          11.317251
+        ],
+        [
+          -5.666796,
+          11.317244
+        ],
+        [
+          -5.666803,
+          11.317318
+        ]
+      ]
+    },
+    {
+      "id": "315454942",
+      "coords": [
+        [
+          -5.666069,
+          11.319256
+        ],
+        [
+          -5.665987,
+          11.319229
+        ],
+        [
+          -5.666018,
+          11.31914
+        ],
+        [
+          -5.6661,
+          11.319168
+        ],
+        [
+          -5.666069,
+          11.319256
+        ]
+      ]
+    },
+    {
+      "id": "315454944",
+      "coords": [
+        [
+          -5.666346,
+          11.318837
+        ],
+        [
+          -5.666245,
+          11.318805
+        ],
+        [
+          -5.666275,
+          11.318715
+        ],
+        [
+          -5.666375,
+          11.318747
+        ],
+        [
+          -5.666346,
+          11.318837
+        ]
+      ]
+    },
+    {
+      "id": "315454945",
+      "coords": [
+        [
+          -5.665934,
+          11.319444
+        ],
+        [
+          -5.665828,
+          11.319413
+        ],
+        [
+          -5.665851,
+          11.319338
+        ],
+        [
+          -5.665957,
+          11.31937
+        ],
+        [
+          -5.665934,
+          11.319444
+        ]
+      ]
+    },
+    {
+      "id": "315455145",
+      "coords": [
+        [
+          -5.666113,
+          11.320075
+        ],
+        [
+          -5.666055,
+          11.32012
+        ],
+        [
+          -5.66601,
+          11.320064
+        ],
+        [
+          -5.666068,
+          11.320019
+        ],
+        [
+          -5.666113,
+          11.320075
+        ]
+      ]
+    },
+    {
+      "id": "315455146",
+      "coords": [
+        [
+          -5.66574,
+          11.320484
+        ],
+        [
+          -5.665661,
+          11.320545
+        ],
+        [
+          -5.665622,
+          11.320497
+        ],
+        [
+          -5.6657,
+          11.320436
+        ],
+        [
+          -5.66574,
+          11.320484
+        ]
+      ]
+    },
+    {
+      "id": "315455147",
+      "coords": [
+        [
+          -5.665543,
+          11.319078
+        ],
+        [
+          -5.665462,
+          11.319051
+        ],
+        [
+          -5.665493,
+          11.318961
+        ],
+        [
+          -5.665574,
+          11.318988
+        ],
+        [
+          -5.665543,
+          11.319078
+        ]
+      ]
+    },
+    {
+      "id": "315455148",
+      "coords": [
+        [
+          -5.66567,
+          11.319071
+        ],
+        [
+          -5.665598,
+          11.319047
+        ],
+        [
+          -5.665615,
+          11.318998
+        ],
+        [
+          -5.665687,
+          11.319022
+        ],
+        [
+          -5.66567,
+          11.319071
+        ]
+      ]
+    },
+    {
+      "id": "317228179",
+      "coords": [
+        [
+          -5.669941,
+          11.314833
+        ],
+        [
+          -5.669876,
+          11.314834
+        ],
+        [
+          -5.669882,
+          11.314901
+        ],
+        [
+          -5.669856,
+          11.314902
+        ],
+        [
+          -5.669857,
+          11.314941
+        ],
+        [
+          -5.669842,
+          11.31494
+        ],
+        [
+          -5.669847,
+          11.314968
+        ],
+        [
+          -5.669908,
+          11.314965
+        ],
+        [
+          -5.669924,
+          11.315067
+        ],
+        [
+          -5.669742,
+          11.315067
+        ],
+        [
+          -5.669714,
+          11.314791
+        ],
+        [
+          -5.669939,
+          11.31477
+        ],
+        [
+          -5.669941,
+          11.314833
+        ]
+      ]
+    },
+    {
+      "id": "317228180",
+      "coords": [
+        [
+          -5.671163,
+          11.315373
+        ],
+        [
+          -5.671152,
+          11.315274
+        ],
+        [
+          -5.67109,
+          11.315275
+        ],
+        [
+          -5.671091,
+          11.315371
+        ],
+        [
+          -5.671163,
+          11.315373
+        ]
+      ]
+    },
+    {
+      "id": "317228183",
+      "coords": [
+        [
+          -5.670914,
+          11.315324
+        ],
+        [
+          -5.670745,
+          11.315346
+        ],
+        [
+          -5.67073,
+          11.315201
+        ],
+        [
+          -5.670896,
+          11.315184
+        ],
+        [
+          -5.670914,
+          11.315324
+        ]
+      ]
+    },
+    {
+      "id": "317228187",
+      "coords": [
+        [
+          -5.671075,
+          11.315415
+        ],
+        [
+          -5.670994,
+          11.315423
+        ],
+        [
+          -5.67099,
+          11.31536
+        ],
+        [
+          -5.671074,
+          11.315357
+        ],
+        [
+          -5.671075,
+          11.315415
+        ]
+      ]
+    },
+    {
+      "id": "317228192",
+      "coords": [
+        [
+          -5.670777,
+          11.315649
+        ],
+        [
+          -5.670768,
+          11.315587
+        ],
+        [
+          -5.670557,
+          11.315613
+        ],
+        [
+          -5.670563,
+          11.315669
+        ],
+        [
+          -5.670777,
+          11.315649
+        ]
+      ]
+    },
+    {
+      "id": "317228193",
+      "coords": [
+        [
+          -5.670536,
+          11.315589
+        ],
+        [
+          -5.670547,
+          11.315677
+        ],
+        [
+          -5.670513,
+          11.315682
+        ],
+        [
+          -5.670499,
+          11.315592
+        ],
+        [
+          -5.670536,
+          11.315589
+        ]
+      ]
+    },
+    {
+      "id": "317228194",
+      "coords": [
+        [
+          -5.670739,
+          11.314953
+        ],
+        [
+          -5.670467,
+          11.314973
+        ],
+        [
+          -5.670464,
+          11.314874
+        ],
+        [
+          -5.670725,
+          11.314858
+        ],
+        [
+          -5.670739,
+          11.314953
+        ]
+      ]
+    },
+    {
+      "id": "317228195",
+      "coords": [
+        [
+          -5.670997,
+          11.315846
+        ],
+        [
+          -5.670801,
+          11.315859
+        ],
+        [
+          -5.670797,
+          11.315773
+        ],
+        [
+          -5.670982,
+          11.315763
+        ],
+        [
+          -5.670997,
+          11.315846
+        ]
+      ]
+    },
+    {
+      "id": "317228196",
+      "coords": [
+        [
+          -5.670068,
+          11.314715
+        ],
+        [
+          -5.669718,
+          11.314753
+        ],
+        [
+          -5.669696,
+          11.314556
+        ],
+        [
+          -5.670055,
+          11.314517
+        ],
+        [
+          -5.670068,
+          11.314715
+        ]
+      ]
+    },
+    {
+      "id": "317228199",
+      "coords": [
+        [
+          -5.670661,
+          11.315328
+        ],
+        [
+          -5.670646,
+          11.315205
+        ],
+        [
+          -5.670502,
+          11.315228
+        ],
+        [
+          -5.670517,
+          11.315354
+        ],
+        [
+          -5.670661,
+          11.315328
+        ]
+      ]
+    },
+    {
+      "id": "317228200",
+      "coords": [
+        [
+          -5.669965,
+          11.315546
+        ],
+        [
+          -5.66993,
+          11.31555
+        ],
+        [
+          -5.669937,
+          11.315615
+        ],
+        [
+          -5.669898,
+          11.315616
+        ],
+        [
+          -5.669871,
+          11.315383
+        ],
+        [
+          -5.669855,
+          11.315379
+        ],
+        [
+          -5.66985,
+          11.315315
+        ],
+        [
+          -5.669837,
+          11.315312
+        ],
+        [
+          -5.669836,
+          11.315283
+        ],
+        [
+          -5.669978,
+          11.315269
+        ],
+        [
+          -5.669986,
+          11.315363
+        ],
+        [
+          -5.669965,
+          11.315365
+        ],
+        [
+          -5.669968,
+          11.315397
+        ],
+        [
+          -5.669938,
+          11.3154
+        ],
+        [
+          -5.669936,
+          11.315378
+        ],
+        [
+          -5.669914,
+          11.315383
+        ],
+        [
+          -5.669919,
+          11.315488
+        ],
+        [
+          -5.669959,
+          11.315487
+        ],
+        [
+          -5.669965,
+          11.315546
+        ]
+      ]
+    },
+    {
+      "id": "317228201",
+      "coords": [
+        [
+          -5.670096,
+          11.315273
+        ],
+        [
+          -5.66999,
+          11.315287
+        ],
+        [
+          -5.670001,
+          11.315396
+        ],
+        [
+          -5.67009,
+          11.315396
+        ],
+        [
+          -5.670086,
+          11.315367
+        ],
+        [
+          -5.670104,
+          11.315367
+        ],
+        [
+          -5.670096,
+          11.315273
+        ]
+      ]
+    },
+    {
+      "id": "317228206",
+      "coords": [
+        [
+          -5.670816,
+          11.314631
+        ],
+        [
+          -5.67072,
+          11.314642
+        ],
+        [
+          -5.670707,
+          11.314571
+        ],
+        [
+          -5.670744,
+          11.314569
+        ],
+        [
+          -5.670744,
+          11.314588
+        ],
+        [
+          -5.670806,
+          11.314582
+        ],
+        [
+          -5.670816,
+          11.314631
+        ]
+      ]
+    },
+    {
+      "id": "634986993",
+      "coords": [
+        [
+          -5.670692,
+          11.318477
+        ],
+        [
+          -5.67063,
+          11.318394
+        ],
+        [
+          -5.670715,
+          11.318333
+        ],
+        [
+          -5.670777,
+          11.318416
+        ],
+        [
+          -5.670692,
+          11.318477
+        ]
+      ]
+    },
+    {
+      "id": "634986994",
+      "coords": [
+        [
+          -5.669372,
+          11.31763
+        ],
+        [
+          -5.669379,
+          11.317673
+        ],
+        [
+          -5.669324,
+          11.31768
+        ],
+        [
+          -5.669329,
+          11.317711
+        ],
+        [
+          -5.669267,
+          11.317714
+        ],
+        [
+          -5.669258,
+          11.317647
+        ],
+        [
+          -5.669372,
+          11.31763
+        ]
+      ]
+    },
+    {
+      "id": "634986995",
+      "coords": [
+        [
+          -5.669898,
+          11.317586
+        ],
+        [
+          -5.669859,
+          11.317617
+        ],
+        [
+          -5.669827,
+          11.317578
+        ],
+        [
+          -5.669866,
+          11.317547
+        ],
+        [
+          -5.669898,
+          11.317586
+        ]
+      ]
+    },
+    {
+      "id": "634986996",
+      "coords": [
+        [
+          -5.66971,
+          11.317757
+        ],
+        [
+          -5.669443,
+          11.317788
+        ],
+        [
+          -5.669429,
+          11.317669
+        ],
+        [
+          -5.669465,
+          11.317664
+        ],
+        [
+          -5.669471,
+          11.317717
+        ],
+        [
+          -5.669649,
+          11.317697
+        ],
+        [
+          -5.669642,
+          11.317632
+        ],
+        [
+          -5.669694,
+          11.317626
+        ],
+        [
+          -5.66971,
+          11.317757
+        ]
+      ]
+    },
+    {
+      "id": "634986997",
+      "coords": [
+        [
+          -5.66956,
+          11.317939
+        ],
+        [
+          -5.669526,
+          11.317903
+        ],
+        [
+          -5.6696,
+          11.317835
+        ],
+        [
+          -5.669634,
+          11.317871
+        ],
+        [
+          -5.66956,
+          11.317939
+        ]
+      ]
+    },
+    {
+      "id": "634986998",
+      "coords": [
+        [
+          -5.669706,
+          11.318194
+        ],
+        [
+          -5.669859,
+          11.318095
+        ],
+        [
+          -5.669907,
+          11.318167
+        ],
+        [
+          -5.669815,
+          11.318226
+        ],
+        [
+          -5.669801,
+          11.318205
+        ],
+        [
+          -5.669779,
+          11.31822
+        ],
+        [
+          -5.669793,
+          11.318241
+        ],
+        [
+          -5.669754,
+          11.318266
+        ],
+        [
+          -5.669706,
+          11.318194
+        ]
+      ]
+    },
+    {
+      "id": "634986999",
+      "coords": [
+        [
+          -5.670069,
+          11.318356
+        ],
+        [
+          -5.670019,
+          11.318281
+        ],
+        [
+          -5.670095,
+          11.318233
+        ],
+        [
+          -5.670081,
+          11.318212
+        ],
+        [
+          -5.670127,
+          11.318183
+        ],
+        [
+          -5.67014,
+          11.318204
+        ],
+        [
+          -5.670205,
+          11.318162
+        ],
+        [
+          -5.670255,
+          11.318237
+        ],
+        [
+          -5.670069,
+          11.318356
+        ]
+      ]
+    },
+    {
+      "id": "634987000",
+      "coords": [
+        [
+          -5.670144,
+          11.317964
+        ],
+        [
+          -5.670093,
+          11.318001
+        ],
+        [
+          -5.670046,
+          11.317938
+        ],
+        [
+          -5.670097,
+          11.317901
+        ],
+        [
+          -5.670144,
+          11.317964
+        ]
+      ]
+    },
+    {
+      "id": "634987001",
+      "coords": [
+        [
+          -5.670361,
+          11.318242
+        ],
+        [
+          -5.670276,
+          11.318137
+        ],
+        [
+          -5.670316,
+          11.318105
+        ],
+        [
+          -5.670401,
+          11.318211
+        ],
+        [
+          -5.670361,
+          11.318242
+        ]
+      ]
+    },
+    {
+      "id": "634987002",
+      "coords": [
+        [
+          -5.670695,
+          11.318013
+        ],
+        [
+          -5.670626,
+          11.317947
+        ],
+        [
+          -5.670687,
+          11.317886
+        ],
+        [
+          -5.670756,
+          11.317952
+        ],
+        [
+          -5.670695,
+          11.318013
+        ]
+      ]
+    },
+    {
+      "id": "634987003",
+      "coords": [
+        [
+          -5.670814,
+          11.317915
+        ],
+        [
+          -5.670767,
+          11.317874
+        ],
+        [
+          -5.67079,
+          11.317848
+        ],
+        [
+          -5.670837,
+          11.317889
+        ],
+        [
+          -5.670814,
+          11.317915
+        ]
+      ]
+    },
+    {
+      "id": "634987004",
+      "coords": [
+        [
+          -5.670939,
+          11.317701
+        ],
+        [
+          -5.670868,
+          11.317644
+        ],
+        [
+          -5.670934,
+          11.317567
+        ],
+        [
+          -5.671004,
+          11.317624
+        ],
+        [
+          -5.670939,
+          11.317701
+        ]
+      ]
+    },
+    {
+      "id": "634987005",
+      "coords": [
+        [
+          -5.67087,
+          11.31736
+        ],
+        [
+          -5.670832,
+          11.317396
+        ],
+        [
+          -5.670753,
+          11.317316
+        ],
+        [
+          -5.670791,
+          11.31728
+        ],
+        [
+          -5.67087,
+          11.31736
+        ]
+      ]
+    },
+    {
+      "id": "634987008",
+      "coords": [
+        [
+          -5.670037,
+          11.317318
+        ],
+        [
+          -5.670014,
+          11.317289
+        ],
+        [
+          -5.670054,
+          11.317259
+        ],
+        [
+          -5.670077,
+          11.317288
+        ],
+        [
+          -5.670037,
+          11.317318
+        ]
+      ]
+    },
+    {
+      "id": "634987009",
+      "coords": [
+        [
+          -5.670316,
+          11.317288
+        ],
+        [
+          -5.670223,
+          11.317357
+        ],
+        [
+          -5.670184,
+          11.317308
+        ],
+        [
+          -5.670168,
+          11.317321
+        ],
+        [
+          -5.670146,
+          11.317293
+        ],
+        [
+          -5.670256,
+          11.317211
+        ],
+        [
+          -5.670316,
+          11.317288
+        ]
+      ]
+    },
+    {
+      "id": "634987011",
+      "coords": [
+        [
+          -5.670166,
+          11.317083
+        ],
+        [
+          -5.670203,
+          11.31705
+        ],
+        [
+          -5.670237,
+          11.317087
+        ],
+        [
+          -5.670201,
+          11.31712
+        ],
+        [
+          -5.670166,
+          11.317083
+        ]
+      ]
+    },
+    {
+      "id": "634987012",
+      "coords": [
+        [
+          -5.670093,
+          11.316965
+        ],
+        [
+          -5.669887,
+          11.31701
+        ],
+        [
+          -5.669883,
+          11.316989
+        ],
+        [
+          -5.669831,
+          11.317
+        ],
+        [
+          -5.66981,
+          11.316907
+        ],
+        [
+          -5.669932,
+          11.316881
+        ],
+        [
+          -5.669926,
+          11.316852
+        ],
+        [
+          -5.670061,
+          11.316822
+        ],
+        [
+          -5.670093,
+          11.316965
+        ]
+      ]
+    },
+    {
+      "id": "634987014",
+      "coords": [
+        [
+          -5.67014,
+          11.316488
+        ],
+        [
+          -5.670073,
+          11.316484
+        ],
+        [
+          -5.670073,
+          11.316446
+        ],
+        [
+          -5.670017,
+          11.316444
+        ],
+        [
+          -5.670014,
+          11.316389
+        ],
+        [
+          -5.669994,
+          11.316389
+        ],
+        [
+          -5.669993,
+          11.316417
+        ],
+        [
+          -5.669953,
+          11.316415
+        ],
+        [
+          -5.669949,
+          11.316385
+        ],
+        [
+          -5.669833,
+          11.31639
+        ],
+        [
+          -5.669823,
+          11.316293
+        ],
+        [
+          -5.670078,
+          11.316277
+        ],
+        [
+          -5.670101,
+          11.316379
+        ],
+        [
+          -5.67014,
+          11.316375
+        ],
+        [
+          -5.67014,
+          11.316488
+        ]
+      ]
+    },
+    {
+      "id": "634987015",
+      "coords": [
+        [
+          -5.670284,
+          11.316666
+        ],
+        [
+          -5.670207,
+          11.316678
+        ],
+        [
+          -5.670186,
+          11.316545
+        ],
+        [
+          -5.670262,
+          11.316533
+        ],
+        [
+          -5.670284,
+          11.316666
+        ]
+      ]
+    },
+    {
+      "id": "634987016",
+      "coords": [
+        [
+          -5.670454,
+          11.316444
+        ],
+        [
+          -5.670283,
+          11.316294
+        ],
+        [
+          -5.670349,
+          11.316221
+        ],
+        [
+          -5.67052,
+          11.316372
+        ],
+        [
+          -5.670454,
+          11.316444
+        ]
+      ]
+    },
+    {
+      "id": "634987017",
+      "coords": [
+        [
+          -5.670431,
+          11.316611
+        ],
+        [
+          -5.670381,
+          11.316572
+        ],
+        [
+          -5.670425,
+          11.316511
+        ],
+        [
+          -5.670478,
+          11.316552
+        ],
+        [
+          -5.670431,
+          11.316611
+        ]
+      ]
+    },
+    {
+      "id": "634987019",
+      "coords": [
+        [
+          -5.670771,
+          11.31675
+        ],
+        [
+          -5.670737,
+          11.316707
+        ],
+        [
+          -5.670791,
+          11.316666
+        ],
+        [
+          -5.670825,
+          11.316709
+        ],
+        [
+          -5.670771,
+          11.31675
+        ]
+      ]
+    },
+    {
+      "id": "634987020",
+      "coords": [
+        [
+          -5.670847,
+          11.31677
+        ],
+        [
+          -5.670855,
+          11.316886
+        ],
+        [
+          -5.670797,
+          11.31689
+        ],
+        [
+          -5.670794,
+          11.316844
+        ],
+        [
+          -5.670632,
+          11.316855
+        ],
+        [
+          -5.670635,
+          11.316901
+        ],
+        [
+          -5.670581,
+          11.316905
+        ],
+        [
+          -5.670573,
+          11.316789
+        ],
+        [
+          -5.670847,
+          11.31677
+        ]
+      ]
+    },
+    {
+      "id": "634987021",
+      "coords": [
+        [
+          -5.670626,
+          11.317035
+        ],
+        [
+          -5.670493,
+          11.317145
+        ],
+        [
+          -5.670415,
+          11.317055
+        ],
+        [
+          -5.670548,
+          11.316945
+        ],
+        [
+          -5.670626,
+          11.317035
+        ]
+      ]
+    },
+    {
+      "id": "634987022",
+      "coords": [
+        [
+          -5.670641,
+          11.317033
+        ],
+        [
+          -5.670601,
+          11.316985
+        ],
+        [
+          -5.670693,
+          11.316911
+        ],
+        [
+          -5.670733,
+          11.316959
+        ],
+        [
+          -5.670641,
+          11.317033
+        ]
+      ]
+    },
+    {
+      "id": "634987023",
+      "coords": [
+        [
+          -5.670776,
+          11.31727
+        ],
+        [
+          -5.670691,
+          11.317178
+        ],
+        [
+          -5.670875,
+          11.317016
+        ],
+        [
+          -5.67096,
+          11.317108
+        ],
+        [
+          -5.670776,
+          11.31727
+        ]
+      ]
+    },
+    {
+      "id": "634987024",
+      "coords": [
+        [
+          -5.671124,
+          11.316977
+        ],
+        [
+          -5.671083,
+          11.317022
+        ],
+        [
+          -5.671022,
+          11.316969
+        ],
+        [
+          -5.671064,
+          11.316924
+        ],
+        [
+          -5.671124,
+          11.316977
+        ]
+      ]
+    },
+    {
+      "id": "634987025",
+      "coords": [
+        [
+          -5.671339,
+          11.317049
+        ],
+        [
+          -5.671305,
+          11.31702
+        ],
+        [
+          -5.671337,
+          11.316984
+        ],
+        [
+          -5.67137,
+          11.317013
+        ],
+        [
+          -5.671339,
+          11.317049
+        ]
+      ]
+    },
+    {
+      "id": "634987027",
+      "coords": [
+        [
+          -5.671494,
+          11.317246
+        ],
+        [
+          -5.671444,
+          11.317207
+        ],
+        [
+          -5.671483,
+          11.317157
+        ],
+        [
+          -5.671534,
+          11.317196
+        ],
+        [
+          -5.671494,
+          11.317246
+        ]
+      ]
+    },
+    {
+      "id": "634987028",
+      "coords": [
+        [
+          -5.67143,
+          11.317205
+        ],
+        [
+          -5.671358,
+          11.317146
+        ],
+        [
+          -5.671371,
+          11.317132
+        ],
+        [
+          -5.671324,
+          11.317093
+        ],
+        [
+          -5.671376,
+          11.317032
+        ],
+        [
+          -5.671495,
+          11.31713
+        ],
+        [
+          -5.67143,
+          11.317205
+        ]
+      ]
+    },
+    {
+      "id": "634987029",
+      "coords": [
+        [
+          -5.671441,
+          11.317295
+        ],
+        [
+          -5.671394,
+          11.31726
+        ],
+        [
+          -5.671426,
+          11.317218
+        ],
+        [
+          -5.671473,
+          11.317252
+        ],
+        [
+          -5.671441,
+          11.317295
+        ]
+      ]
+    },
+    {
+      "id": "634987030",
+      "coords": [
+        [
+          -5.671205,
+          11.317336
+        ],
+        [
+          -5.671151,
+          11.317292
+        ],
+        [
+          -5.671247,
+          11.317179
+        ],
+        [
+          -5.6713,
+          11.317222
+        ],
+        [
+          -5.671205,
+          11.317336
+        ]
+      ]
+    },
+    {
+      "id": "634987031",
+      "coords": [
+        [
+          -5.671132,
+          11.317461
+        ],
+        [
+          -5.671065,
+          11.317401
+        ],
+        [
+          -5.671089,
+          11.317375
+        ],
+        [
+          -5.671157,
+          11.317435
+        ],
+        [
+          -5.671132,
+          11.317461
+        ]
+      ]
+    },
+    {
+      "id": "634987032",
+      "coords": [
+        [
+          -5.671239,
+          11.31753
+        ],
+        [
+          -5.67116,
+          11.317455
+        ],
+        [
+          -5.671233,
+          11.317381
+        ],
+        [
+          -5.671312,
+          11.317456
+        ],
+        [
+          -5.671239,
+          11.31753
+        ]
+      ]
+    },
+    {
+      "id": "634987033",
+      "coords": [
+        [
+          -5.671511,
+          11.317491
+        ],
+        [
+          -5.671448,
+          11.317442
+        ],
+        [
+          -5.671537,
+          11.317331
+        ],
+        [
+          -5.671601,
+          11.317381
+        ],
+        [
+          -5.671511,
+          11.317491
+        ]
+      ]
+    },
+    {
+      "id": "634990912",
+      "coords": [
+        [
+          -5.668775,
+          11.316795
+        ],
+        [
+          -5.668873,
+          11.316681
+        ],
+        [
+          -5.668909,
+          11.316711
+        ],
+        [
+          -5.668921,
+          11.316696
+        ],
+        [
+          -5.668933,
+          11.316706
+        ],
+        [
+          -5.668949,
+          11.316687
+        ],
+        [
+          -5.669052,
+          11.316772
+        ],
+        [
+          -5.668988,
+          11.316845
+        ],
+        [
+          -5.668941,
+          11.316806
+        ],
+        [
+          -5.668921,
+          11.316828
+        ],
+        [
+          -5.6689,
+          11.316811
+        ],
+        [
+          -5.668856,
+          11.316862
+        ],
+        [
+          -5.668775,
+          11.316795
+        ]
+      ]
+    },
+    {
+      "id": "634990913",
+      "coords": [
+        [
+          -5.668558,
+          11.316995
+        ],
+        [
+          -5.668444,
+          11.316878
+        ],
+        [
+          -5.668493,
+          11.316834
+        ],
+        [
+          -5.668537,
+          11.316881
+        ],
+        [
+          -5.668677,
+          11.31676
+        ],
+        [
+          -5.668744,
+          11.316841
+        ],
+        [
+          -5.668558,
+          11.316995
+        ]
+      ]
+    },
+    {
+      "id": "634990914",
+      "coords": [
+        [
+          -5.669316,
+          11.317051
+        ],
+        [
+          -5.669169,
+          11.317064
+        ],
+        [
+          -5.669157,
+          11.316935
+        ],
+        [
+          -5.669305,
+          11.316923
+        ],
+        [
+          -5.669316,
+          11.317051
+        ]
+      ]
+    },
+    {
+      "id": "634990915",
+      "coords": [
+        [
+          -5.668934,
+          11.317326
+        ],
+        [
+          -5.668908,
+          11.317284
+        ],
+        [
+          -5.668959,
+          11.317253
+        ],
+        [
+          -5.668985,
+          11.317295
+        ],
+        [
+          -5.668934,
+          11.317326
+        ]
+      ]
+    },
+    {
+      "id": "634990916",
+      "coords": [
+        [
+          -5.668857,
+          11.31724
+        ],
+        [
+          -5.668804,
+          11.317144
+        ],
+        [
+          -5.669023,
+          11.317028
+        ],
+        [
+          -5.669076,
+          11.317124
+        ],
+        [
+          -5.668857,
+          11.31724
+        ]
+      ]
+    },
+    {
+      "id": "634990917",
+      "coords": [
+        [
+          -5.669242,
+          11.317067
+        ],
+        [
+          -5.669247,
+          11.317134
+        ],
+        [
+          -5.669175,
+          11.31714
+        ],
+        [
+          -5.669169,
+          11.317073
+        ],
+        [
+          -5.669242,
+          11.317067
+        ]
+      ]
+    },
+    {
+      "id": "634990918",
+      "coords": [
+        [
+          -5.66938,
+          11.3172
+        ],
+        [
+          -5.669392,
+          11.317293
+        ],
+        [
+          -5.669367,
+          11.317296
+        ],
+        [
+          -5.66937,
+          11.317319
+        ],
+        [
+          -5.669242,
+          11.317334
+        ],
+        [
+          -5.669239,
+          11.317311
+        ],
+        [
+          -5.669175,
+          11.317318
+        ],
+        [
+          -5.669164,
+          11.317226
+        ],
+        [
+          -5.66938,
+          11.3172
+        ]
+      ]
+    }
+  ],
+  "parks": [
+    {
+      "id": "310855166",
+      "coords": [
+        [
+          -5.665207,
+          11.314858
+        ],
+        [
+          -5.665193,
+          11.31471
+        ],
+        [
+          -5.663936,
+          11.314689
+        ],
+        [
+          -5.663934,
+          11.314765
+        ],
+        [
+          -5.664091,
+          11.31477
+        ],
+        [
+          -5.664094,
+          11.314723
+        ],
+        [
+          -5.664523,
+          11.314731
+        ],
+        [
+          -5.664522,
+          11.314759
+        ],
+        [
+          -5.664974,
+          11.314759
+        ],
+        [
+          -5.665041,
+          11.314782
+        ],
+        [
+          -5.665072,
+          11.314814
+        ],
+        [
+          -5.665111,
+          11.314857
+        ],
+        [
+          -5.665207,
+          11.314858
+        ]
+      ]
+    },
+    {
+      "id": "310855167",
+      "coords": [
+        [
+          -5.667976,
+          11.314877
+        ],
+        [
+          -5.667473,
+          11.314928
+        ],
+        [
+          -5.667449,
+          11.314706
+        ],
+        [
+          -5.667953,
+          11.314656
+        ],
+        [
+          -5.667976,
+          11.314877
+        ]
+      ]
+    },
+    {
+      "id": "968925962",
+      "coords": [
+        [
+          -5.663978,
+          11.315684
+        ],
+        [
+          -5.664302,
+          11.316076
+        ],
+        [
+          -5.664977,
+          11.315741
+        ],
+        [
+          -5.664979,
+          11.315576
+        ],
+        [
+          -5.664951,
+          11.315589
+        ],
+        [
+          -5.664948,
+          11.315686
+        ],
+        [
+          -5.664893,
+          11.315688
+        ],
+        [
+          -5.664872,
+          11.315719
+        ],
+        [
+          -5.664847,
+          11.315748
+        ],
+        [
+          -5.664803,
+          11.315764
+        ],
+        [
+          -5.664747,
+          11.315765
+        ],
+        [
+          -5.664703,
+          11.315748
+        ],
+        [
+          -5.664673,
+          11.315717
+        ],
+        [
+          -5.664664,
+          11.31569
+        ],
+        [
+          -5.664608,
+          11.315686
+        ],
+        [
+          -5.664605,
+          11.315583
+        ],
+        [
+          -5.664054,
+          11.315581
+        ],
+        [
+          -5.663978,
+          11.315684
+        ]
+      ]
+    },
+    {
+      "id": "968925963",
+      "coords": [
+        [
+          -5.66348,
+          11.315069
+        ],
+        [
+          -5.663327,
+          11.315069
+        ],
+        [
+          -5.66316,
+          11.31484
+        ],
+        [
+          -5.663203,
+          11.314683
+        ],
+        [
+          -5.663746,
+          11.314694
+        ],
+        [
+          -5.663746,
+          11.314729
+        ],
+        [
+          -5.663808,
+          11.314729
+        ],
+        [
+          -5.663804,
+          11.314967
+        ],
+        [
+          -5.663738,
+          11.314966
+        ],
+        [
+          -5.663731,
+          11.314837
+        ],
+        [
+          -5.663507,
+          11.314831
+        ],
+        [
+          -5.663501,
+          11.315031
+        ],
+        [
+          -5.66348,
+          11.315069
+        ]
+      ]
+    },
+    {
+      "id": "968925964",
+      "coords": [
+        [
+          -5.664332,
+          11.314908
+        ],
+        [
+          -5.664327,
+          11.314795
+        ],
+        [
+          -5.664075,
+          11.314804
+        ],
+        [
+          -5.664036,
+          11.314848
+        ],
+        [
+          -5.664034,
+          11.315453
+        ],
+        [
+          -5.664081,
+          11.315517
+        ],
+        [
+          -5.664644,
+          11.315534
+        ],
+        [
+          -5.664644,
+          11.315441
+        ],
+        [
+          -5.664445,
+          11.315435
+        ],
+        [
+          -5.664445,
+          11.315375
+        ],
+        [
+          -5.664344,
+          11.315374
+        ],
+        [
+          -5.664346,
+          11.315225
+        ],
+        [
+          -5.664218,
+          11.315223
+        ],
+        [
+          -5.664221,
+          11.314908
+        ],
+        [
+          -5.664332,
+          11.314908
+        ]
+      ]
+    },
+    {
+      "id": "1099671492",
+      "coords": [
+        [
+          -5.666575,
+          11.315762
+        ],
+        [
+          -5.665948,
+          11.316041
+        ],
+        [
+          -5.665722,
+          11.315681
+        ],
+        [
+          -5.666173,
+          11.315775
+        ],
+        [
+          -5.66638,
+          11.315783
+        ],
+        [
+          -5.666449,
+          11.315778
+        ],
+        [
+          -5.666575,
+          11.315762
+        ]
+      ]
+    },
+    {
+      "id": "1101804163",
+      "coords": [
+        [
+          -5.667879,
+          11.314476
+        ],
+        [
+          -5.667429,
+          11.314508
+        ],
+        [
+          -5.66742,
+          11.31441
+        ],
+        [
+          -5.667267,
+          11.314416
+        ],
+        [
+          -5.667242,
+          11.314222
+        ],
+        [
+          -5.667331,
+          11.314142
+        ],
+        [
+          -5.667875,
+          11.314395
+        ],
+        [
+          -5.667879,
+          11.314476
+        ]
+      ]
+    },
+    {
+      "id": "1162904099",
+      "coords": [
+        [
+          -5.666133,
+          11.316284
+        ],
+        [
+          -5.666353,
+          11.315989
+        ],
+        [
+          -5.666018,
+          11.316152
+        ],
+        [
+          -5.666133,
+          11.316284
+        ]
+      ]
+    },
+    {
+      "id": "1422331850",
+      "name": "Rond-Point du Mamelon de Sikasso",
+      "coords": [
+        [
+          -5.667259,
+          11.315467
+        ],
+        [
+          -5.667272,
+          11.315491
+        ],
+        [
+          -5.667291,
+          11.31551
+        ],
+        [
+          -5.667315,
+          11.315521
+        ],
+        [
+          -5.667343,
+          11.315525
+        ],
+        [
+          -5.667369,
+          11.31552
+        ],
+        [
+          -5.667394,
+          11.315506
+        ],
+        [
+          -5.667412,
+          11.315485
+        ],
+        [
+          -5.667423,
+          11.315459
+        ],
+        [
+          -5.667424,
+          11.315431
+        ],
+        [
+          -5.667415,
+          11.315404
+        ],
+        [
+          -5.667398,
+          11.315382
+        ],
+        [
+          -5.667375,
+          11.315366
+        ],
+        [
+          -5.667347,
+          11.315359
+        ],
+        [
+          -5.667319,
+          11.315362
+        ],
+        [
+          -5.667293,
+          11.315373
+        ],
+        [
+          -5.667273,
+          11.315391
+        ],
+        [
+          -5.66726,
+          11.315415
+        ],
+        [
+          -5.667255,
+          11.315441
+        ],
+        [
+          -5.667259,
+          11.315467
+        ]
+      ]
+    }
+  ]
+}
