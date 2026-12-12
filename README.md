@@ -4,6 +4,8 @@
 
 Take command of real 3–5 block city districts, control traffic lights manually or with timer/congestion automation, deploy local traffic police officers, and keep independent vehicles flowing without gridlock or collisions.
 
+![Trap-Pik — Traffic Management Simulator](docs/screenshot.jpg)
+
 ---
 
 ## Features
