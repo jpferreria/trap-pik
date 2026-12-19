@@ -6,6 +6,9 @@ Take command of real 3–5 block city districts, control traffic lights manually
 
 ![Trap-Pik — Traffic Management Simulator](docs/screenshot.jpg)
 
+### Download
+- **macOS (Apple Silicon / arm64)**: [Download Trap-Pik_0.1.0_aarch64.dmg](https://github.com/jpferreria/trap-pik/raw/main/releases/Trap-Pik_0.1.0_aarch64.dmg) (`5.8 MB`)
+
 ---
 
 ## Features
@@ -129,6 +132,7 @@ Open `http://localhost:5173/` in your browser.
 
 Trap-Pik includes a **Tauri v2** native desktop shell in `src-tauri/` with **bundled native on-disk SQLite** (`rusqlite`, stored in `trap-pik.db` inside the OS app data directory).
 
+- **Pre-built macOS Installer**: [Trap-Pik_0.1.0_aarch64.dmg](https://github.com/jpferreria/trap-pik/raw/main/releases/Trap-Pik_0.1.0_aarch64.dmg) (`releases/Trap-Pik_0.1.0_aarch64.dmg`)
 - **Run native app in dev mode**:
   ```bash
   npm run desktop:dev
